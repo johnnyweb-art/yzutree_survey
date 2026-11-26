@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#123e32"><title>樹木資訊 Tree Info｜元智校園樹木盤查</title><link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+:root{--green:#123e32;--lime:#dcf273;--muted:#687c75;--line:#dfe7e3;font-family:Inter,"Noto Sans TC","Microsoft JhengHei",sans-serif;color:#203a33;background:#f4f7f6;line-height:1.6}
+body{margin:0}main{max-width:560px;margin:0 auto;padding:18px 16px 32px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--green);text-decoration:none;margin-bottom:14px}.brand b{background:var(--green);color:var(--lime);font-family:serif;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:1.5rem}
+.hero{background:var(--green);color:#fff;border-radius:16px;padding:20px 18px}.hero h1{margin:0;font-size:2rem;letter-spacing:-.02em;line-height:1.3}.hero .en{color:#d0ded7;margin:2px 0 0}.hero .sci{color:#a3c2b3;font-style:italic;margin:0;font-size:.92rem}
+.tag{display:inline-block;background:#ffffff1f;border-radius:20px;padding:3px 10px;font-size:.75rem;margin:12px 6px 0 0}
+.carbon{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.carbon div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}.carbon span{display:block;color:var(--muted);font-size:.78rem}.en-l{display:block;font-size:.7rem;color:#8a9b94;font-weight:400}.carbon strong{font-size:1.6rem;color:var(--green);font-variant-numeric:tabular-nums}.carbon small{font-size:.8rem;color:var(--muted)}
+.about{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}.about h2{font-size:1.05rem;color:var(--green);margin:0 0 8px}.about h2 small{font-weight:500;color:var(--muted);font-size:.78rem;margin-left:6px}.about .meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.about .meta span{background:#eef4e8;color:#3d5b47;border-radius:20px;padding:3px 10px;font-size:.78rem}.about p{margin:6px 0;font-size:.95rem}.about p.en{color:var(--muted);font-size:.86rem}.about .links{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.about .links a{font-size:.82rem;color:var(--green);background:#f4f7f5;border:1px solid var(--line);border-radius:8px;padding:6px 10px;text-decoration:none}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 14px;margin-bottom:12px}.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.92rem}.row:last-child{border-bottom:0}.row span{color:var(--muted)}.row b{font-weight:600;text-align:right}
+a.map{display:block;text-align:center;background:#eef4e8;color:var(--green);text-decoration:none;font-weight:650;border-radius:10px;padding:12px;margin:12px 0}
+.note{font-size:.78rem;color:var(--muted);line-height:1.7}.error{background:#fff0eb;border:1px solid #ecc4b6;color:#943b22;border-radius:12px;padding:16px}
+</style></head><body><main>
+<a class="brand" href="./"><b>木</b><span>木測｜元智校園樹木盤查<small style="display:block;font-weight:500;font-size:.72rem;color:var(--muted)">Yuan Ze University Campus Tree Survey</small></span></a>
+<div id="error" class="error" hidden></div>
+<article id="tree" hidden>
+<section class="hero"><h1 id="name"></h1><p class="en" id="english"></p><p class="sci" id="scientific"></p><span class="tag" id="tree-id"></span><span class="tag" id="zone"></span><span class="tag" id="type"></span></section>
+<div class="carbon" id="carbon-box"><div><span>碳儲存量 Carbon stock</span><strong id="co2"></strong> <small>kg CO₂e</small></div><div><span>以碳計 As carbon</span><strong id="carbon"></strong> <small>kg C</small></div></div>
+<section class="about" id="about" hidden><h2>認識這棵樹<small>About this tree</small></h2><div class="meta" id="about-meta"></div><p id="about-zh"></p><p class="en" id="about-en" lang="en"></p><div class="links" id="about-links"></div></section>
+<div class="card" id="facts"></div>
+<a class="map" id="map" target="_blank" rel="noopener">在地圖上看這棵樹 · View on map</a>
+<p class="note" id="method"></p>
+<p class="note">碳儲存量以二氧化碳當量（CO₂e）表示，依 IPCC、ISO 14064 與 GHG Protocol 慣例：kg CO₂e = kg C × 44/12。Carbon stock is shown in CO₂ equivalent (kg CO₂e = kg C × 44/12).</p><p class="note">資料為 1151 管理學課程學生實地盤查的<strong>碳存量基線</strong>，不是年固碳量或碳權。樹高、冠幅為手機估測值；地上部生物量採 Chave et al. (2014)，根冠比與含碳率採 IPCC (2006) 預設值。</p><p class="note" lang="en">Surveyed by students of the 1151 Management course. Figures are a <strong>carbon stock baseline</strong>, not annual sequestration or carbon credits. Height and crown width are phone estimates; above-ground biomass follows Chave et al. (2014), root-to-shoot ratio and carbon fraction use IPCC (2006) defaults.</p><p class="note" lang="en">Created by Dr. Chen, Huai-Chieh's team. Questions? Contact <a href="mailto:johnnyweb@saturn.yzu.edu.tw">johnnyweb@saturn.yzu.edu.tw</a>.</p>
+</article>
+</main>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(n,d=1)=>n==null?'—':Number(n).toLocaleString('zh-TW',{minimumFractionDigits:d,maximumFractionDigits:d});
+function fail(msg){$('error').textContent=msg;$('error').hidden=false;}
+(async()=>{
+  const id=new URLSearchParams(location.search).get('id');
+  if(!id)return fail('網址缺少樹木編號。請重新掃描樹牌上的 QR Code。 / Tree number missing. Please scan the QR code on the tag again.');
+  let data;try{const r=await fetch('./data/trees.json',{cache:'no-cache'});if(!r.ok)throw 0;data=await r.json();}catch{return fail('暫時無法讀取樹木資料，請稍後再試。 / Tree data is unavailable right now. Please try again later.');}
+  const t=data.trees?.[id];if(!t)return fail(`找不到樹木編號 ${id}。這棵樹的資料可能尚未上傳。 / No data for tree ${id} yet.`);
+  document.title=`${t.species} ${t.english}｜元智校園樹木盤查`;
+  $('name').textContent=t.species;$('english').textContent=t.english;$('scientific').textContent=t.scientific;
+  $('tree-id').textContent=t.id;$('zone').textContent=t.zoneName||t.zone;$('type').textContent=t.type;
+  if(t.excluded){$('carbon-box').innerHTML='<div style="grid-column:1/-1"><span>碳儲存量 Carbon stock</span><strong style="font-size:1.1rem">依課程規定不計碳 · Not counted</strong><small>棕櫚科與竹類沒有次生生長，不適用本碳模型。Palms and bamboos have no secondary growth, so the biomass model does not apply.</small></div>';}
+  else{$('carbon').textContent=fmt(t.carbon);$('co2').textContent=fmt(t.co2);}
+  const health={'良':'良 Good','普':'普 Fair','差':'差 Poor','枯死':'枯死 Dead'};
+  const rows=[['樹高','Height',`${fmt(t.height)} m`],['胸圍（離地 1.3 m 周長）','Girth at 1.3 m',t.circumferences.map(c=>`${fmt(c)} cm`).join('、')],['胸徑','Diameter (DBH)',`${fmt(t.dbh)} cm`],['冠幅（東西 × 南北）','Crown width (E–W × N–S)',`${fmt(t.crownEW)} × ${fmt(t.crownNS)} m`],['健康度','Health',health[t.health]||t.health],['調查日期','Survey date',t.date],['調查者','Surveyor',t.recorder],['座標','Coordinates',t.lat==null?'定位待補 · Location pending':`${t.lat.toFixed(6)}, ${t.lon.toFixed(6)}${t.accuracy!=null?`（±${t.accuracy} m）`:'（手填 · entered manually）'}`],['木材密度','Wood density',`${fmt(t.density,3)} g/cm³（${t.densitySource}）`]];
+  if(t.about){
+    $('about-meta').innerHTML=[t.about.family,`${t.about.origin[0]} · ${t.about.origin[1]}`].map(v=>`<span>${esc(v)}</span>`).join('');
+    $('about-zh').textContent=t.about.zh;$('about-en').textContent=t.about.en;
+    const q=encodeURIComponent(t.scientific.replace(/\s+(var\.|sp\.).*$/,'').replace(/['‘’].*$/,'').trim());
+    $('about-links').innerHTML=`<a href="https://www.inaturalist.org/taxa/search?q=${q}" target="_blank" rel="noopener">iNaturalist 物種頁</a><a href="https://zh.wikipedia.org/w/index.php?search=${q}" target="_blank" rel="noopener">維基百科 Wikipedia</a>`;
+    $('about').hidden=false;
+  }
+  $('facts').innerHTML=rows.map(([k,en,v])=>`<div class="row"><span>${esc(k)}<span class="en-l">${esc(en)}</span></span><b>${esc(v)}</b></div>`).join('');
+  if(t.lat==null)$('map').hidden=true;else $('map').href=`https://www.google.com/maps/search/?api=1&query=${t.lat},${t.lon}`;
+  $('method').textContent=`樹高量測方式 Height method：${t.heightMethod||'—'}。鑑定分級 ID level ${t.identification}${t.inat?`，iNaturalist ${t.inat}`:''}。資料更新 Updated：${(data.generated||'').slice(0,10)}。`;
+  $('tree').hidden=false;
+})();
+</script></body></html>
