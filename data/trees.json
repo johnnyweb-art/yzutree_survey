@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "generated": "2026-11-26T05:21:04.339Z",
+ "count": 1,
+ "trees": {
+  "G2-2301-1": {
+   "id": "G2-2301-1",
+   "species": "九芎",
+   "english": "Subcostate Crape Myrtle",
+   "scientific": "Lagerstroemia subcostata",
+   "type": "闊葉",
+   "about": {
+    "family": "千屈菜科 Lythraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "樹皮光滑、片狀剝落，連猴子都難爬，俗稱「猴不爬」；夏季開白色皺瓣小花。",
+    "en": "Bark so smooth that monkeys supposedly cannot climb it; white crinkled flowers in summer."
+   },
+   "zone": "G2",
+   "zoneName": "元智二館",
+   "date": "2026-11-11",
+   "health": "良",
+   "recorder": "謝東澔",
+   "height": 9.6,
+   "crownEW": 0.8,
+   "crownNS": 0.9,
+   "circumferences": [
+    200
+   ],
+   "dbh": 63.7,
+   "density": 0.55,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 1135,
+   "carbon": 661.5,
+   "co2": 2425.5,
+   "comparison": 1090.5,
+   "lat": 24.96937189435602,
+   "lon": 121.2678488335485,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  }
+ }
+}
