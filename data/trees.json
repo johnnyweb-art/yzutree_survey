@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-04T03:38:46.000Z",
- "count": 204,
+ "generated": "2026-12-10T00:15:49.000Z",
+ "count": 232,
  "trees": {
   "G7-2342-1": {
    "id": "G7-2342-1",
@@ -1237,18 +1237,18 @@
   },
   "G7-2521-4": {
    "id": "G7-2521-4",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -1262,14 +1262,14 @@
     76
    ],
    "dbh": 24.2,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 147.1,
-   "carbon": 85.7,
-   "co2": 314.2,
-   "comparison": 134.4,
-   "lat": 24.967921929701475,
+   "agb": 155.1,
+   "carbon": 90.4,
+   "co2": 331.5,
+   "comparison": 141.9,
+   "lat": 24.96792192970148,
    "lon": 121.2674087766663,
    "accuracy": 4,
    "identification": "L0",
@@ -5678,18 +5678,18 @@
   },
   "BQ-2514-1": {
    "id": "BQ-2514-1",
-   "species": "榕樹",
-   "english": "Chinese Banyan",
-   "scientific": "Ficus microcarpa",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "桑科 Moraceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
-    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -5703,13 +5703,13 @@
     131.5
    ],
    "dbh": 41.9,
-   "density": 0.41,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.448,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 360.8,
-   "carbon": 210.3,
-   "co2": 771.1,
-   "comparison": 337.1,
+   "agb": 393.4,
+   "carbon": 229.3,
+   "co2": 840.8,
+   "comparison": 368.3,
    "lat": 24.9689361,
    "lon": 121.2675005,
    "accuracy": 6,
@@ -5719,18 +5719,18 @@
   },
   "BQ-2514-2": {
    "id": "BQ-2514-2",
-   "species": "榕樹",
-   "english": "Chinese Banyan",
-   "scientific": "Ficus microcarpa",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "桑科 Moraceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
-    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -5744,13 +5744,13 @@
     111.7
    ],
    "dbh": 35.6,
-   "density": 0.41,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.448,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 201.1,
-   "carbon": 117.2,
-   "co2": 429.7,
-   "comparison": 185.1,
+   "agb": 219.2,
+   "carbon": 127.7,
+   "co2": 468.2,
+   "comparison": 202.3,
    "lat": 24.9689904,
    "lon": 121.2674802,
    "accuracy": 4,
@@ -5801,18 +5801,18 @@
   },
   "BQ-2514-4": {
    "id": "BQ-2514-4",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -5826,13 +5826,13 @@
     160
    ],
    "dbh": 50.9,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 670.9,
-   "carbon": 391,
-   "co2": 1433.7,
-   "comparison": 636.4,
+   "agb": 707.2,
+   "carbon": 412.1,
+   "co2": 1511,
+   "comparison": 671.7,
    "lat": 24.9692084,
    "lon": 121.2676386,
    "accuracy": 5,
@@ -5842,18 +5842,18 @@
   },
   "BQ-2514-5": {
    "id": "BQ-2514-5",
-   "species": "榕樹",
-   "english": "Chinese Banyan",
-   "scientific": "Ficus microcarpa",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "桑科 Moraceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
-    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -5867,13 +5867,13 @@
     130
    ],
    "dbh": 41.4,
-   "density": 0.41,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.448,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 371.2,
-   "carbon": 216.3,
-   "co2": 793.1,
-   "comparison": 347,
+   "agb": 404.7,
+   "carbon": 235.8,
+   "co2": 864.6,
+   "comparison": 379.1,
    "lat": 24.9691779,
    "lon": 121.2675775,
    "accuracy": 10,
@@ -5883,18 +5883,18 @@
   },
   "BQ-2514-6": {
    "id": "BQ-2514-6",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -5908,13 +5908,13 @@
     98.4
    ],
    "dbh": 31.3,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 154.9,
-   "carbon": 90.3,
-   "co2": 331.1,
-   "comparison": 141.7,
+   "agb": 163.2,
+   "carbon": 95.1,
+   "co2": 348.7,
+   "comparison": 149.5,
    "lat": 24.9691718,
    "lon": 121.2676423,
    "accuracy": 11,
@@ -5924,18 +5924,18 @@
   },
   "BQ-2514-7": {
    "id": "BQ-2514-7",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -5949,13 +5949,13 @@
     96
    ],
    "dbh": 30.6,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 316.3,
-   "carbon": 184.3,
-   "co2": 675.8,
-   "comparison": 294.5,
+   "agb": 333.4,
+   "carbon": 194.3,
+   "co2": 712.4,
+   "comparison": 310.8,
    "lat": 24.9691915,
    "lon": 121.2677413,
    "accuracy": 4,
@@ -5965,18 +5965,18 @@
   },
   "BQ-2514-8": {
    "id": "BQ-2514-8",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -5990,13 +5990,13 @@
     151
    ],
    "dbh": 48.1,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 873.4,
-   "carbon": 509,
-   "co2": 1866.3,
-   "comparison": 833.8,
+   "agb": 920.7,
+   "carbon": 536.6,
+   "co2": 1967.5,
+   "comparison": 880.1,
    "lat": 24.9689856,
    "lon": 121.2674925,
    "accuracy": 7,
@@ -6006,18 +6006,18 @@
   },
   "BQ-2514-9": {
    "id": "BQ-2514-9",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -6031,13 +6031,13 @@
     119.5
    ],
    "dbh": 38,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 268.1,
-   "carbon": 156.2,
-   "co2": 572.7,
-   "comparison": 248.6,
+   "agb": 282.6,
+   "carbon": 164.7,
+   "co2": 603.9,
+   "comparison": 262.4,
    "lat": 24.9690603,
    "lon": 121.267429,
    "accuracy": 12,
@@ -8384,6 +8384,1157 @@
    "lat": 24.96766295740255,
    "lon": 121.2669707381871,
    "accuracy": 2,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "G7-2342-2": {
+   "id": "G7-2342-2",
+   "species": "南洋含笑",
+   "english": "Hairy Michelia",
+   "scientific": "Michelia pilifera",
+   "type": "闊葉",
+   "about": {
+    "family": "木蘭科 Magnoliaceae",
+    "origin": [
+     "外來（原產東南亞）",
+     "Introduced, native to Southeast Asia"
+    ],
+    "zh": "常綠喬木，花淡黃色、帶有香氣。",
+    "en": "Evergreen tree with fragrant pale-yellow flowers."
+   },
+   "zone": "G7",
+   "zoneName": "元智七館",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "黃姵云",
+   "height": 7.4,
+   "crownEW": 8.4,
+   "crownNS": 8.8,
+   "circumferences": [
+    127
+   ],
+   "dbh": 40.4,
+   "density": 0.504,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 332.4,
+   "carbon": 193.7,
+   "co2": 710.2,
+   "comparison": 309.8,
+   "lat": 24.9684602044216,
+   "lon": 121.2673554716718,
+   "accuracy": 8,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "G7-2342-4": {
+   "id": "G7-2342-4",
+   "species": "南洋含笑",
+   "english": "Hairy Michelia",
+   "scientific": "Michelia pilifera",
+   "type": "闊葉",
+   "about": {
+    "family": "木蘭科 Magnoliaceae",
+    "origin": [
+     "外來（原產東南亞）",
+     "Introduced, native to Southeast Asia"
+    ],
+    "zh": "常綠喬木，花淡黃色、帶有香氣。",
+    "en": "Evergreen tree with fragrant pale-yellow flowers."
+   },
+   "zone": "G7",
+   "zoneName": "元智七館",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "黃姵云",
+   "height": 7.2,
+   "crownEW": 8.8,
+   "crownNS": 7.1,
+   "circumferences": [
+    100
+   ],
+   "dbh": 31.8,
+   "density": 0.504,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 202.8,
+   "carbon": 118.2,
+   "co2": 433.4,
+   "comparison": 186.8,
+   "lat": 24.96830047897386,
+   "lon": 121.2673814108639,
+   "accuracy": 8,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "G7-2342-5": {
+   "id": "G7-2342-5",
+   "species": "南洋含笑",
+   "english": "Hairy Michelia",
+   "scientific": "Michelia pilifera",
+   "type": "闊葉",
+   "about": {
+    "family": "木蘭科 Magnoliaceae",
+    "origin": [
+     "外來（原產東南亞）",
+     "Introduced, native to Southeast Asia"
+    ],
+    "zh": "常綠喬木，花淡黃色、帶有香氣。",
+    "en": "Evergreen tree with fragrant pale-yellow flowers."
+   },
+   "zone": "G7",
+   "zoneName": "元智七館",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "黃姵云",
+   "height": 7.9,
+   "crownEW": 7.1,
+   "crownNS": 7.3,
+   "circumferences": [
+    156
+   ],
+   "dbh": 49.7,
+   "density": 0.504,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 530.8,
+   "carbon": 309.4,
+   "co2": 1134.5,
+   "comparison": 500.6,
+   "lat": 24.9683551060053,
+   "lon": 121.2674157385382,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "G7-2342-7": {
+   "id": "G7-2342-7",
+   "species": "南洋含笑",
+   "english": "Hairy Michelia",
+   "scientific": "Michelia pilifera",
+   "type": "闊葉",
+   "about": {
+    "family": "木蘭科 Magnoliaceae",
+    "origin": [
+     "外來（原產東南亞）",
+     "Introduced, native to Southeast Asia"
+    ],
+    "zh": "常綠喬木，花淡黃色、帶有香氣。",
+    "en": "Evergreen tree with fragrant pale-yellow flowers."
+   },
+   "zone": "G7",
+   "zoneName": "元智七館",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "黃姵云",
+   "height": 8.4,
+   "crownEW": 7.1,
+   "crownNS": 6.9,
+   "circumferences": [
+    127
+   ],
+   "dbh": 40.4,
+   "density": 0.504,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 376.1,
+   "carbon": 219.2,
+   "co2": 803.7,
+   "comparison": 351.7,
+   "lat": 24.96830688215057,
+   "lon": 121.2674073150901,
+   "accuracy": 6,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "G7-2342-12": {
+   "id": "G7-2342-12",
+   "species": "南洋含笑",
+   "english": "Hairy Michelia",
+   "scientific": "Michelia pilifera",
+   "type": "闊葉",
+   "about": {
+    "family": "木蘭科 Magnoliaceae",
+    "origin": [
+     "外來（原產東南亞）",
+     "Introduced, native to Southeast Asia"
+    ],
+    "zh": "常綠喬木，花淡黃色、帶有香氣。",
+    "en": "Evergreen tree with fragrant pale-yellow flowers."
+   },
+   "zone": "G7",
+   "zoneName": "元智七館",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "黃姵云",
+   "height": 8.1,
+   "crownEW": 7.1,
+   "crownNS": 7.7,
+   "circumferences": [
+    80
+   ],
+   "dbh": 25.5,
+   "density": 0.504,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 147.9,
+   "carbon": 86.2,
+   "co2": 316.1,
+   "comparison": 135.1,
+   "lat": 24.96813638030686,
+   "lon": 121.2673665251229,
+   "accuracy": 8,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "G7-2342-13": {
+   "id": "G7-2342-13",
+   "species": "南洋含笑",
+   "english": "Hairy Michelia",
+   "scientific": "Michelia pilifera",
+   "type": "闊葉",
+   "about": {
+    "family": "木蘭科 Magnoliaceae",
+    "origin": [
+     "外來（原產東南亞）",
+     "Introduced, native to Southeast Asia"
+    ],
+    "zh": "常綠喬木，花淡黃色、帶有香氣。",
+    "en": "Evergreen tree with fragrant pale-yellow flowers."
+   },
+   "zone": "G7",
+   "zoneName": "元智七館",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "黃姵云",
+   "height": 8.2,
+   "crownEW": 8.8,
+   "crownNS": 7.5,
+   "circumferences": [
+    140
+   ],
+   "dbh": 44.6,
+   "density": 0.504,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 445.6,
+   "carbon": 259.7,
+   "co2": 952.2,
+   "comparison": 418.4,
+   "lat": 24.96817595382712,
+   "lon": 121.2674173498587,
+   "accuracy": 5,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "G7-2342-14": {
+   "id": "G7-2342-14",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "G7",
+   "zoneName": "元智七館",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "黃姵云",
+   "height": 9.6,
+   "crownEW": 7.5,
+   "crownNS": 8.5,
+   "circumferences": [
+    75,
+    230
+   ],
+   "dbh": 77,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 1233.7,
+   "carbon": 719,
+   "co2": 2636.3,
+   "comparison": 1187.8,
+   "lat": 24.96800959539827,
+   "lon": 121.2663772782257,
+   "accuracy": 6,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "G7-2342-16": {
+   "id": "G7-2342-16",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "G7",
+   "zoneName": "元智七館",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "黃姵云",
+   "height": 9.7,
+   "crownEW": 7.9,
+   "crownNS": 10.1,
+   "circumferences": [
+    124
+   ],
+   "dbh": 39.5,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 338.6,
+   "carbon": 197.4,
+   "co2": 723.8,
+   "comparison": 315.8,
+   "lat": 24.96787613181513,
+   "lon": 121.2664093029691,
+   "accuracy": 6,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "G7-2521-7": {
+   "id": "G7-2521-7",
+   "species": "肯氏南洋杉",
+   "english": "Hoop Pine",
+   "scientific": "Araucaria cunninghamii",
+   "type": "針葉",
+   "about": {
+    "family": "南洋杉科 Araucariaceae",
+    "origin": [
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
+    ],
+    "zh": "針葉集生在枝端成簇，樹形較不規則。",
+    "en": "Needles bunched at branch ends, giving a more irregular outline."
+   },
+   "zone": "G7",
+   "zoneName": "元智七館",
+   "date": "2026-11-13",
+   "health": "良",
+   "recorder": "黃芷榆",
+   "height": 14,
+   "crownEW": 2.6,
+   "crownNS": 4.1,
+   "circumferences": [
+    115
+   ],
+   "dbh": 36.6,
+   "density": 0.451,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 458.2,
+   "carbon": 267.1,
+   "co2": 979.4,
+   "comparison": 430.5,
+   "lat": 24.96779257708308,
+   "lon": 121.2674422679305,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "G7-2545-15": {
+   "id": "G7-2545-15",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "G7",
+   "zoneName": "元智七館",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "游舒涵",
+   "height": 12.3,
+   "crownEW": 6.7,
+   "crownNS": 6.8,
+   "circumferences": [
+    215
+   ],
+   "dbh": 68.4,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 1247,
+   "carbon": 726.8,
+   "co2": 2664.9,
+   "comparison": 1200.9,
+   "lat": 24.96808206344948,
+   "lon": 121.2663691634867,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "G7-2545-16": {
+   "id": "G7-2545-16",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "G7",
+   "zoneName": "元智七館",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "游舒涵",
+   "height": 10.2,
+   "crownEW": 7.5,
+   "crownNS": 12.6,
+   "circumferences": [
+    125,
+    142,
+    156
+   ],
+   "dbh": 78.1,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 1345.7,
+   "carbon": 784.3,
+   "co2": 2875.8,
+   "comparison": 1298.4,
+   "lat": 24.96815594027392,
+   "lon": 121.2663644720209,
+   "accuracy": 2,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "BQ-2508-7": {
+   "id": "BQ-2508-7",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
+   "type": "闊葉",
+   "about": {
+    "family": "樟科 Lauraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-09",
+   "health": "良",
+   "recorder": "林劭瑄",
+   "height": 7.6,
+   "crownEW": 3.5,
+   "crownNS": 3,
+   "circumferences": [
+    170
+   ],
+   "dbh": 54.1,
+   "density": 0.487,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 583.3,
+   "carbon": 340,
+   "co2": 1246.7,
+   "comparison": 551.4,
+   "lat": 24.96781012403071,
+   "lon": 121.267688595386,
+   "accuracy": 3,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "BQ-2720-2": {
+   "id": "BQ-2720-2",
+   "species": "肯氏南洋杉",
+   "english": "Hoop Pine",
+   "scientific": "Araucaria cunninghamii",
+   "type": "針葉",
+   "about": {
+    "family": "南洋杉科 Araucariaceae",
+    "origin": [
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
+    ],
+    "zh": "針葉集生在枝端成簇，樹形較不規則。",
+    "en": "Needles bunched at branch ends, giving a more irregular outline."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-16",
+   "health": "良",
+   "recorder": "林子倩",
+   "height": 24.2,
+   "crownEW": 5.3,
+   "crownNS": 5.9,
+   "circumferences": [
+    193
+   ],
+   "dbh": 61.4,
+   "density": 0.451,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 2145.9,
+   "carbon": 1250.6,
+   "co2": 4585.5,
+   "comparison": 2094.3,
+   "lat": 24.968069,
+   "lon": 121.267575,
+   "accuracy": 5,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "BQ-2720-3": {
+   "id": "BQ-2720-3",
+   "species": "肯氏南洋杉",
+   "english": "Hoop Pine",
+   "scientific": "Araucaria cunninghamii",
+   "type": "針葉",
+   "about": {
+    "family": "南洋杉科 Araucariaceae",
+    "origin": [
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
+    ],
+    "zh": "針葉集生在枝端成簇，樹形較不規則。",
+    "en": "Needles bunched at branch ends, giving a more irregular outline."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-16",
+   "health": "良",
+   "recorder": "林子倩",
+   "height": 21.1,
+   "crownEW": 10.1,
+   "crownNS": 13.2,
+   "circumferences": [
+    181
+   ],
+   "dbh": 57.6,
+   "density": 0.451,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 1657.1,
+   "carbon": 965.8,
+   "co2": 3541.3,
+   "comparison": 1607,
+   "lat": 24.968034,
+   "lon": 121.267619,
+   "accuracy": 8,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "BQ-2720-4": {
+   "id": "BQ-2720-4",
+   "species": "肯氏南洋杉",
+   "english": "Hoop Pine",
+   "scientific": "Araucaria cunninghamii",
+   "type": "針葉",
+   "about": {
+    "family": "南洋杉科 Araucariaceae",
+    "origin": [
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
+    ],
+    "zh": "針葉集生在枝端成簇，樹形較不規則。",
+    "en": "Needles bunched at branch ends, giving a more irregular outline."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-16",
+   "health": "良",
+   "recorder": "林子倩",
+   "height": 18.7,
+   "crownEW": 6.7,
+   "crownNS": 6.6,
+   "circumferences": [
+    194
+   ],
+   "dbh": 61.8,
+   "density": 0.451,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 1689.7,
+   "carbon": 984.7,
+   "co2": 3610.6,
+   "comparison": 1639.5,
+   "lat": 24.968043,
+   "lon": 121.267574,
+   "accuracy": 6,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "BQ-2720-5": {
+   "id": "BQ-2720-5",
+   "species": "肯氏南洋杉",
+   "english": "Hoop Pine",
+   "scientific": "Araucaria cunninghamii",
+   "type": "針葉",
+   "about": {
+    "family": "南洋杉科 Araucariaceae",
+    "origin": [
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
+    ],
+    "zh": "針葉集生在枝端成簇，樹形較不規則。",
+    "en": "Needles bunched at branch ends, giving a more irregular outline."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-16",
+   "health": "良",
+   "recorder": "林子倩",
+   "height": 9.1,
+   "crownEW": 4.7,
+   "crownNS": 6,
+   "circumferences": [
+    187
+   ],
+   "dbh": 59.5,
+   "density": 0.451,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 776.9,
+   "carbon": 452.8,
+   "co2": 1660.3,
+   "comparison": 739.6,
+   "lat": 24.967998,
+   "lon": 121.267584,
+   "accuracy": 5,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "BQ-2720-6": {
+   "id": "BQ-2720-6",
+   "species": "肯氏南洋杉",
+   "english": "Hoop Pine",
+   "scientific": "Araucaria cunninghamii",
+   "type": "針葉",
+   "about": {
+    "family": "南洋杉科 Araucariaceae",
+    "origin": [
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
+    ],
+    "zh": "針葉集生在枝端成簇，樹形較不規則。",
+    "en": "Needles bunched at branch ends, giving a more irregular outline."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-16",
+   "health": "良",
+   "recorder": "林子倩",
+   "height": 24.7,
+   "crownEW": 12,
+   "crownNS": 6.2,
+   "circumferences": [
+    203
+   ],
+   "dbh": 64.6,
+   "density": 0.451,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 2417.3,
+   "carbon": 1408.8,
+   "co2": 5165.6,
+   "comparison": 2366.2,
+   "lat": 24.967924,
+   "lon": 121.267559,
+   "accuracy": 8,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "BQ-2720-7": {
+   "id": "BQ-2720-7",
+   "species": "肯氏南洋杉",
+   "english": "Hoop Pine",
+   "scientific": "Araucaria cunninghamii",
+   "type": "針葉",
+   "about": {
+    "family": "南洋杉科 Araucariaceae",
+    "origin": [
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
+    ],
+    "zh": "針葉集生在枝端成簇，樹形較不規則。",
+    "en": "Needles bunched at branch ends, giving a more irregular outline."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-16",
+   "health": "良",
+   "recorder": "林子倩",
+   "height": 19.3,
+   "crownEW": 7.1,
+   "crownNS": 7,
+   "circumferences": [
+    117
+   ],
+   "dbh": 37.2,
+   "density": 0.451,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 647,
+   "carbon": 377.1,
+   "co2": 1382.7,
+   "comparison": 613.1,
+   "lat": 24.967839,
+   "lon": 121.267577,
+   "accuracy": 5,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "BQ-2720-8": {
+   "id": "BQ-2720-8",
+   "species": "肯氏南洋杉",
+   "english": "Hoop Pine",
+   "scientific": "Araucaria cunninghamii",
+   "type": "針葉",
+   "about": {
+    "family": "南洋杉科 Araucariaceae",
+    "origin": [
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
+    ],
+    "zh": "針葉集生在枝端成簇，樹形較不規則。",
+    "en": "Needles bunched at branch ends, giving a more irregular outline."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-16",
+   "health": "良",
+   "recorder": "林子倩",
+   "height": 20,
+   "crownEW": 10.1,
+   "crownNS": 7.6,
+   "circumferences": [
+    201
+   ],
+   "dbh": 64,
+   "density": 0.451,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 1931.8,
+   "carbon": 1125.8,
+   "co2": 4127.9,
+   "comparison": 1880.5,
+   "lat": 24.967824,
+   "lon": 121.267581,
+   "accuracy": 5,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "BQ-2720-9": {
+   "id": "BQ-2720-9",
+   "species": "肯氏南洋杉",
+   "english": "Hoop Pine",
+   "scientific": "Araucaria cunninghamii",
+   "type": "針葉",
+   "about": {
+    "family": "南洋杉科 Araucariaceae",
+    "origin": [
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
+    ],
+    "zh": "針葉集生在枝端成簇，樹形較不規則。",
+    "en": "Needles bunched at branch ends, giving a more irregular outline."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-16",
+   "health": "良",
+   "recorder": "林子倩",
+   "height": 16.7,
+   "crownEW": 5.2,
+   "crownNS": 4.7,
+   "circumferences": [
+    193
+   ],
+   "dbh": 61.4,
+   "density": 0.451,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 1494.1,
+   "carbon": 870.8,
+   "co2": 3192.9,
+   "comparison": 1445.3,
+   "lat": 24.967849,
+   "lon": 121.267603,
+   "accuracy": 3,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "BQ-2647-1": {
+   "id": "BQ-2647-1",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-15",
+   "health": "良",
+   "recorder": "游盛廷",
+   "height": 17,
+   "crownEW": 4.5,
+   "crownNS": 3.2,
+   "circumferences": [
+    200
+   ],
+   "dbh": 63.7,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 1488.3,
+   "carbon": 867.4,
+   "co2": 3180.5,
+   "comparison": 1439.6,
+   "lat": 24.96878192899175,
+   "lon": 121.2689402476554,
+   "accuracy": 3,
+   "identification": "L2",
+   "inat": "414876898",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "BQ-2647-2": {
+   "id": "BQ-2647-2",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-15",
+   "health": "良",
+   "recorder": "游盛廷",
+   "height": 19.9,
+   "crownEW": 3.3,
+   "crownNS": 4.2,
+   "circumferences": [
+    130
+   ],
+   "dbh": 41.4,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 748.4,
+   "carbon": 436.2,
+   "co2": 1599.4,
+   "comparison": 711.8,
+   "lat": 24.96874203236401,
+   "lon": 121.268963288772,
+   "accuracy": 2,
+   "identification": "L2",
+   "inat": "414877893",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "BQ-2647-3": {
+   "id": "BQ-2647-3",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-15",
+   "health": "良",
+   "recorder": "游盛廷",
+   "height": 20.9,
+   "crownEW": 3.5,
+   "crownNS": 3.4,
+   "circumferences": [
+    190
+   ],
+   "dbh": 60.5,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 1646.4,
+   "carbon": 959.5,
+   "co2": 3518.2,
+   "comparison": 1596.5,
+   "lat": 24.96873278943442,
+   "lon": 121.2689434017767,
+   "accuracy": 2,
+   "identification": "L2",
+   "inat": "414878375",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "BQ-2647-4": {
+   "id": "BQ-2647-4",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-15",
+   "health": "良",
+   "recorder": "游盛廷",
+   "height": 20.2,
+   "crownEW": 4.2,
+   "crownNS": 5.2,
+   "circumferences": [
+    250
+   ],
+   "dbh": 79.6,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 2720.8,
+   "carbon": 1585.7,
+   "co2": 5814.2,
+   "comparison": 2671,
+   "lat": 24.9687122945798,
+   "lon": 121.2689565324442,
+   "accuracy": 3,
+   "identification": "L2",
+   "inat": "414878947",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "BQ-2647-5": {
+   "id": "BQ-2647-5",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-15",
+   "health": "良",
+   "recorder": "游盛廷",
+   "height": 20.5,
+   "crownEW": 3.4,
+   "crownNS": 2.5,
+   "circumferences": [
+    260
+   ],
+   "dbh": 82.8,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 2981,
+   "carbon": 1737.3,
+   "co2": 6370.1,
+   "comparison": 2933,
+   "lat": 24.96866161667464,
+   "lon": 121.2689447269651,
+   "accuracy": 2,
+   "identification": "L2",
+   "inat": "414879711",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "BQ-2647-6": {
+   "id": "BQ-2647-6",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-15",
+   "health": "良",
+   "recorder": "游盛廷",
+   "height": 17.9,
+   "crownEW": 3.1,
+   "crownNS": 4.5,
+   "circumferences": [
+    280
+   ],
+   "dbh": 89.1,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 3013.3,
+   "carbon": 1756.2,
+   "co2": 6439.4,
+   "comparison": 2965.6,
+   "lat": 24.96858006675142,
+   "lon": 121.2689665863252,
+   "accuracy": 2,
+   "identification": "L2",
+   "inat": "414880239",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "BQ-2647-7": {
+   "id": "BQ-2647-7",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-11-15",
+   "health": "良",
+   "recorder": "游盛廷",
+   "height": 22.2,
+   "crownEW": 4.1,
+   "crownNS": 2.7,
+   "circumferences": [
+    360
+   ],
+   "dbh": 114.6,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 6076.6,
+   "carbon": 3541.5,
+   "co2": 12985.5,
+   "comparison": 6084.5,
+   "lat": 24.96850264263644,
+   "lon": 121.2689511976678,
+   "accuracy": 2,
+   "identification": "L2",
+   "inat": "414880521",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "BQ-2349-3": {
+   "id": "BQ-2349-3",
+   "species": "肯氏南洋杉",
+   "english": "Hoop Pine",
+   "scientific": "Araucaria cunninghamii",
+   "type": "針葉",
+   "about": {
+    "family": "南洋杉科 Araucariaceae",
+    "origin": [
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
+    ],
+    "zh": "針葉集生在枝端成簇，樹形較不規則。",
+    "en": "Needles bunched at branch ends, giving a more irregular outline."
+   },
+   "zone": "BQ",
+   "zoneName": "棒球場",
+   "date": "2026-12-04",
+   "health": "良",
+   "recorder": "何寶玉",
+   "height": 12.3,
+   "crownEW": 5,
+   "crownNS": 5.5,
+   "circumferences": [
+    116
+   ],
+   "dbh": 36.9,
+   "density": 0.451,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 410.3,
+   "carbon": 239.1,
+   "co2": 876.7,
+   "comparison": 384.5,
+   "lat": 24.96877996952363,
+   "lon": 121.2675996655991,
+   "accuracy": 5,
    "identification": "L0",
    "inat": "",
    "heightMethod": "Excel 填寫（手機估測）"
