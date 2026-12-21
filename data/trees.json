@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-21T09:05:08.000Z",
- "count": 905,
+ "generated": "2026-12-21T09:29:16.000Z",
+ "count": 913,
  "trees": {
   "G7-2342-1": {
    "id": "G7-2342-1",
@@ -13152,47 +13152,6 @@
    "lat": 24.97093214170816,
    "lon": 121.2634294661522,
    "accuracy": 4,
-   "identification": "L0",
-   "inat": "",
-   "heightMethod": "Excel 填寫（手機估測）"
-  },
-  "ZJ-2341-4": {
-   "id": "ZJ-2341-4",
-   "species": "榕樹",
-   "english": "Chinese Banyan",
-   "scientific": "Ficus microcarpa",
-   "type": "闊葉",
-   "about": {
-    "family": "桑科 Moraceae",
-    "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
-    ],
-    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
-    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
-   },
-   "zone": "ZJ",
-   "zoneName": "校門入口左側停車場",
-   "date": "2026-11-12",
-   "health": "普",
-   "recorder": "賴雀萍",
-   "height": 15.5,
-   "crownEW": 3.5,
-   "crownNS": 3.4,
-   "circumferences": [
-    45
-   ],
-   "dbh": 14.3,
-   "density": 0.41,
-   "densitySource": "文獻密度（屬階層）",
-   "excluded": false,
-   "agb": 73.6,
-   "carbon": 42.9,
-   "co2": 157.3,
-   "comparison": 66.1,
-   "lat": 24.97085242822109,
-   "lon": 121.2634224193419,
-   "accuracy": 3,
    "identification": "L0",
    "inat": "",
    "heightMethod": "Excel 填寫（手機估測）"
@@ -37293,6 +37252,375 @@
    "lat": 24.9699122,
    "lon": 121.2660246,
    "accuracy": 3,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "G2-2344-5": {
+   "id": "G2-2344-5",
+   "species": "落羽杉",
+   "english": "Bald Cypress",
+   "scientific": "Taxodium distichum",
+   "type": "針葉",
+   "about": {
+    "family": "柏科 Cupressaceae",
+    "origin": [
+     "外來（原產美國東南部）",
+     "Introduced, native to the southeastern United States"
+    ],
+    "zh": "冬季羽狀小枝轉紅褐色後落葉；生長在水邊時會冒出「膝根」。",
+    "en": "Feathery foliage turns rusty brown and falls in winter; grows 'knees' from its roots near water."
+   },
+   "zone": "G2",
+   "zoneName": "元智二館",
+   "date": "2026-11-13",
+   "health": "良",
+   "recorder": "范琇筠",
+   "height": 6.4,
+   "crownEW": 3.2,
+   "crownNS": 3.6,
+   "circumferences": [
+    100
+   ],
+   "dbh": 31.8,
+   "density": 0.42,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 151.3,
+   "carbon": 88.2,
+   "co2": 323.4,
+   "comparison": 138.4,
+   "lat": 24.969153,
+   "lon": 121.267341,
+   "accuracy": 3,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "ZJ-2321-10": {
+   "id": "ZJ-2321-10",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "ZJ",
+   "zoneName": "校門入口左側停車場",
+   "date": "2026-11-29",
+   "health": "良",
+   "recorder": "林芮瑀",
+   "height": 15.4,
+   "crownEW": 27,
+   "crownNS": 28.4,
+   "circumferences": [
+    510
+   ],
+   "dbh": 162.3,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 8387.9,
+   "carbon": 4888.5,
+   "co2": 17924.5,
+   "comparison": 8465.6,
+   "lat": 24.9706774036735,
+   "lon": 121.264276606037,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "ZJ-2321-11": {
+   "id": "ZJ-2321-11",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "ZJ",
+   "zoneName": "校門入口左側停車場",
+   "date": "2026-11-29",
+   "health": "良",
+   "recorder": "林芮瑀",
+   "height": 11.9,
+   "crownEW": 13.6,
+   "crownNS": 12,
+   "circumferences": [
+    304
+   ],
+   "dbh": 96.8,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 2378.2,
+   "carbon": 1386,
+   "co2": 5082,
+   "comparison": 2327,
+   "lat": 24.970907814401,
+   "lon": 121.264237568487,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "YZ-2550-4": {
+   "id": "YZ-2550-4",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "YZ",
+   "zoneName": "元智花園",
+   "date": "2026-12-17",
+   "health": "良",
+   "recorder": "林碩愷",
+   "height": 17.2,
+   "crownEW": 17.9,
+   "crownNS": 16.1,
+   "circumferences": [
+    400
+   ],
+   "dbh": 127.3,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 5815.6,
+   "carbon": 3389.3,
+   "co2": 12427.4,
+   "comparison": 5816.8,
+   "lat": 24.96794909818778,
+   "lon": 121.265862089063,
+   "accuracy": 5,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "YZ-2550-5": {
+   "id": "YZ-2550-5",
+   "species": "垂柳",
+   "english": "Weeping Willow",
+   "scientific": "Salix babylonica",
+   "type": "闊葉",
+   "about": {
+    "family": "楊柳科 Salicaceae",
+    "origin": [
+     "外來（原產中國）",
+     "Introduced, native to China"
+    ],
+    "zh": "枝條細長柔軟、下垂及地；喜歡潮濕，常種在水邊。",
+    "en": "Long, soft branches hang to the ground; loves moisture and is often planted by water."
+   },
+   "zone": "YZ",
+   "zoneName": "元智花園",
+   "date": "2026-12-17",
+   "health": "良",
+   "recorder": "林碩愷",
+   "height": 3.8,
+   "crownEW": 3.8,
+   "crownNS": 4.8,
+   "circumferences": [
+    73
+   ],
+   "dbh": 23.2,
+   "density": 0.42,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 49.2,
+   "carbon": 28.7,
+   "co2": 105.2,
+   "comparison": 43.7,
+   "lat": 24.96829958581964,
+   "lon": 121.2658768572491,
+   "accuracy": 3,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "JC-2337-10": {
+   "id": "JC-2337-10",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "JC",
+   "zoneName": "教職員餐廳及左側停車場",
+   "date": "2026-11-17",
+   "health": "良",
+   "recorder": "彭秋豪",
+   "height": 4.8,
+   "crownEW": 6.1,
+   "crownNS": 5.7,
+   "circumferences": [
+    118
+   ],
+   "dbh": 37.6,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 154.8,
+   "carbon": 90.2,
+   "co2": 330.7,
+   "comparison": 141.6,
+   "lat": 24.9699647970445,
+   "lon": 121.265317195264,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "JC-2337-11": {
+   "id": "JC-2337-11",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "JC",
+   "zoneName": "教職員餐廳及左側停車場",
+   "date": "2026-11-17",
+   "health": "良",
+   "recorder": "彭秋豪",
+   "height": 3.9,
+   "crownEW": 5.6,
+   "crownNS": 4.9,
+   "circumferences": [
+    184
+   ],
+   "dbh": 58.6,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 300.5,
+   "carbon": 175.1,
+   "co2": 642,
+   "comparison": 279.5,
+   "lat": 24.9699598055078,
+   "lon": 121.265204044559,
+   "accuracy": 3,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "JC-2347-2": {
+   "id": "JC-2347-2",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "JC",
+   "zoneName": "教職員餐廳及左側停車場",
+   "date": "2026-12-14",
+   "health": "良",
+   "recorder": "葉憲助",
+   "height": 5.8,
+   "crownEW": 3.3,
+   "crownNS": 4.7,
+   "circumferences": [
+    65.3
+   ],
+   "dbh": 20.8,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 58.6,
+   "carbon": 34.2,
+   "co2": 125.4,
+   "comparison": 52.4,
+   "lat": 24.9705152085029,
+   "lon": 121.265895854342,
+   "accuracy": 5,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "G5-2346-2": {
+   "id": "G5-2346-2",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "G5",
+   "zoneName": "元智五、六館",
+   "date": "2026-11-16",
+   "health": "良",
+   "recorder": "呂奕賢",
+   "height": 10.1,
+   "crownEW": 6.6,
+   "crownNS": 6.1,
+   "circumferences": [
+    83.5
+   ],
+   "dbh": 26.6,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 162.8,
+   "carbon": 94.9,
+   "co2": 348,
+   "comparison": 149.1,
+   "lat": 24.96990665236747,
+   "lon": 121.2687631998302,
+   "accuracy": 5,
    "identification": "L0",
    "inat": "",
    "heightMethod": "Excel 填寫（手機估測）"
