@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-23T05:33:18.000Z",
- "count": 922,
+ "generated": "2026-12-23T05:56:30.000Z",
+ "count": 923,
  "trees": {
   "G7-2342-1": {
    "id": "G7-2342-1",
@@ -37993,6 +37993,47 @@
    "accuracy": 3,
    "identification": "L0",
    "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "TY-2503-4": {
+   "id": "TY-2503-4",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "TY",
+   "zoneName": "操場",
+   "date": "2026-11-10",
+   "health": "良",
+   "recorder": "韓妤姍",
+   "height": 6.8,
+   "crownEW": 0.7,
+   "crownNS": 0.5,
+   "circumferences": [
+    158
+   ],
+   "dbh": 50.3,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 383.8,
+   "carbon": 223.7,
+   "co2": 820.2,
+   "comparison": 359,
+   "lat": 24.96748,
+   "lon": 121.2691999,
+   "accuracy": 18,
+   "identification": "L0",
+   "inat": "413954314",
    "heightMethod": "Excel 填寫（手機估測）"
   }
  }
