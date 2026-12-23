@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-23T05:22:02.000Z",
- "count": 921,
+ "generated": "2026-12-23T05:33:18.000Z",
+ "count": 922,
  "trees": {
   "G7-2342-1": {
    "id": "G7-2342-1",
@@ -37950,6 +37950,47 @@
    "lat": 24.97032299,
    "lon": 121.2660714,
    "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "JC-2337-12": {
+   "id": "JC-2337-12",
+   "species": "洋紫荊",
+   "english": "Mountain Ebony",
+   "scientific": "Bauhinia variegata",
+   "type": "闊葉",
+   "about": {
+    "family": "豆科 Fabaceae",
+    "origin": [
+     "外來（原產印度、華南）",
+     "Introduced, native to India and southern China"
+    ],
+    "zh": "葉先端二裂；春季開花，花瓣淡紫到粉白，常帶深色條紋。",
+    "en": "Two-lobed leaves; spring flowers in pale purple to white with darker streaks."
+   },
+   "zone": "JC",
+   "zoneName": "教職員餐廳及左側停車場",
+   "date": "2026-11-17",
+   "health": "良",
+   "recorder": "彭秋豪",
+   "height": 5.8,
+   "crownEW": 4.5,
+   "crownNS": 4.8,
+   "circumferences": [
+    89
+   ],
+   "dbh": 28.3,
+   "density": 0.653,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 168.4,
+   "carbon": 98.1,
+   "co2": 359.7,
+   "comparison": 154.4,
+   "lat": 24.9699530882148,
+   "lon": 121.265482153491,
+   "accuracy": 3,
    "identification": "L0",
    "inat": "",
    "heightMethod": "Excel 填寫（手機估測）"
