@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-23T05:04:54.000Z",
- "count": 917,
+ "generated": "2026-12-23T05:13:35.000Z",
+ "count": 920,
  "trees": {
   "G7-2342-1": {
    "id": "G7-2342-1",
@@ -37789,6 +37789,129 @@
    "identification": "L0",
    "inat": "",
    "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "JC-2323-2": {
+   "id": "JC-2323-2",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "JC",
+   "zoneName": "教職員餐廳及左側停車場",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "張文義",
+   "height": 9.8,
+   "crownEW": 2.1,
+   "crownNS": 1.2,
+   "circumferences": [
+    160
+   ],
+   "dbh": 50.9,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 561.1,
+   "carbon": 327,
+   "co2": 1199,
+   "comparison": 529.9,
+   "lat": 24.9704565397918,
+   "lon": 121.265798602311,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "JC-2323-4": {
+   "id": "JC-2323-4",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
+   "type": "闊葉",
+   "about": {
+    "family": "樟科 Lauraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
+   },
+   "zone": "JC",
+   "zoneName": "教職員餐廳及左側停車場",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "張文義",
+   "height": 12.2,
+   "crownEW": 0.4,
+   "crownNS": 0.5,
+   "circumferences": [
+    80
+   ],
+   "dbh": 25.5,
+   "density": 0.487,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 213.3,
+   "carbon": 124.3,
+   "co2": 455.8,
+   "comparison": 196.6,
+   "lat": 24.9704568212576,
+   "lon": 121.26563043789,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "JC-2323-12": {
+   "id": "JC-2323-12",
+   "species": "龍柏",
+   "english": "Kaizuka Juniper",
+   "scientific": "Juniperus chinensis 'Kaizuka'",
+   "type": "針葉",
+   "about": {
+    "family": "柏科 Cupressaceae",
+    "origin": [
+     "栽培品種",
+     "Cultivar"
+    ],
+    "zh": "枝條向上螺旋扭轉，像盤旋的龍；常見於綠籬與景觀造景。",
+    "en": "Branches twist upward like a coiling dragon; popular for hedges and landscaping."
+   },
+   "zone": "JC",
+   "zoneName": "教職員餐廳及左側停車場",
+   "date": "2026-11-12",
+   "health": "良",
+   "recorder": "張文義",
+   "height": 7.4,
+   "crownEW": 0.4,
+   "crownNS": 0.4,
+   "circumferences": [
+    140
+   ],
+   "dbh": 44.6,
+   "density": 0.495,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 396.1,
+   "carbon": 230.9,
+   "co2": 846.6,
+   "comparison": 370.9,
+   "lat": 24.9704270842093,
+   "lon": 121.265993168095,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
   }
  }
 }
