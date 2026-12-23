@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-23T05:13:35.000Z",
- "count": 920,
+ "generated": "2026-12-23T05:22:02.000Z",
+ "count": 921,
  "trees": {
   "G7-2342-1": {
    "id": "G7-2342-1",
@@ -37908,6 +37908,47 @@
    "comparison": 370.9,
    "lat": 24.9704270842093,
    "lon": 121.265993168095,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "JC-2347-11": {
+   "id": "JC-2347-11",
+   "species": "落羽杉",
+   "english": "Bald Cypress",
+   "scientific": "Taxodium distichum",
+   "type": "針葉",
+   "about": {
+    "family": "柏科 Cupressaceae",
+    "origin": [
+     "外來（原產美國東南部）",
+     "Introduced, native to the southeastern United States"
+    ],
+    "zh": "冬季羽狀小枝轉紅褐色後落葉；生長在水邊時會冒出「膝根」。",
+    "en": "Feathery foliage turns rusty brown and falls in winter; grows 'knees' from its roots near water."
+   },
+   "zone": "JC",
+   "zoneName": "教職員餐廳及左側停車場",
+   "date": "2026-11-16",
+   "health": "良",
+   "recorder": "葉憲助",
+   "height": 8.8,
+   "crownEW": 2,
+   "crownNS": 2,
+   "circumferences": [
+    120
+   ],
+   "dbh": 38.2,
+   "density": 0.42,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 295.3,
+   "carbon": 172.1,
+   "co2": 631,
+   "comparison": 274.5,
+   "lat": 24.97032299,
+   "lon": 121.2660714,
    "accuracy": 4,
    "identification": "L0",
    "inat": "",
