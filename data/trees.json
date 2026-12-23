@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-23T04:50:14.000Z",
- "count": 916,
+ "generated": "2026-12-23T05:04:54.000Z",
+ "count": 917,
  "trees": {
   "G7-2342-1": {
    "id": "G7-2342-1",
@@ -37748,6 +37748,47 @@
    "identification": "L0",
    "inat": "",
    "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "ZJ-2319-2": {
+   "id": "ZJ-2319-2",
+   "species": "雀榕",
+   "english": "Superb Fig",
+   "scientific": "Ficus superba var. japonica",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "一年可換葉數次，新芽包在紅色托葉裡、萌發時十分醒目；榕果直接長在枝幹上，鳥類喜食。",
+    "en": "Sheds and renews its leaves several times a year from striking red bud sheaths; figs grow on the branches and feed many birds."
+   },
+   "zone": "ZJ",
+   "zoneName": "校門入口左側停車場",
+   "date": "2026-12-16",
+   "health": "良",
+   "recorder": "黃宥菁",
+   "height": 15.1,
+   "crownEW": 12.7,
+   "crownNS": 13.7,
+   "circumferences": [
+    327
+   ],
+   "dbh": 104.1,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 3458.1,
+   "carbon": 2015.4,
+   "co2": 7389.8,
+   "comparison": 3414.9,
+   "lat": 24.97130484416518,
+   "lon": 121.2644388303438,
+   "accuracy": 6,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
   }
  }
 }
