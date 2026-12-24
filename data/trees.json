@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-23T05:56:30.000Z",
- "count": 923,
+ "generated": "2026-12-24T10:29:33.000Z",
+ "count": 925,
  "trees": {
   "G7-2342-1": {
    "id": "G7-2342-1",
@@ -38034,6 +38034,88 @@
    "accuracy": 18,
    "identification": "L0",
    "inat": "413954314",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "TY-2503-2": {
+   "id": "TY-2503-2",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "TY",
+   "zoneName": "操場",
+   "date": "2026-11-10",
+   "health": "良",
+   "recorder": "韓妤姍",
+   "height": 14.2,
+   "crownEW": 22.2,
+   "crownNS": 22,
+   "circumferences": [
+    228
+   ],
+   "dbh": 72.6,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 1611.7,
+   "carbon": 939.3,
+   "co2": 3444.1,
+   "comparison": 1561.9,
+   "lat": 24.9666367,
+   "lon": 121.268129,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "413953568",
+   "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "TY-2505-3": {
+   "id": "TY-2505-3",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "TY",
+   "zoneName": "操場",
+   "date": "2026-11-10",
+   "health": "良",
+   "recorder": "林宥妡",
+   "height": 16.4,
+   "crownEW": 4.3,
+   "crownNS": 8.5,
+   "circumferences": [
+    184
+   ],
+   "dbh": 58.6,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 1221,
+   "carbon": 711.6,
+   "co2": 2609.2,
+   "comparison": 1175.3,
+   "lat": 24.9675797,
+   "lon": 121.2691304,
+   "accuracy": 9,
+   "identification": "L0",
+   "inat": "413955211",
    "heightMethod": "Excel 填寫（手機估測）"
   }
  }
