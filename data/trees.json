@@ -1196,18 +1196,18 @@
   },
   "G7-2521-3": {
    "id": "G7-2521-3",
-   "species": "金龜樹",
-   "english": "Manila Tamarind",
-   "scientific": "Pithecellobium dulce",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
    "type": "闊葉",
    "about": {
-    "family": "豆科 Fabaceae",
+    "family": "桑科 Moraceae",
     "origin": [
-     "外來（原產中美洲）",
-     "Introduced, native to Central America"
+     "臺灣原生",
+     "Native to Taiwan"
     ],
-    "zh": "每片小葉成對，形似金龜子；莢果彎曲捲成環狀，枝條有刺。",
-    "en": "Paired leaflets resemble a beetle; coiled pods; spiny twigs."
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -1221,13 +1221,13 @@
     182
    ],
    "dbh": 57.9,
-   "density": 0.683,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 1517.5,
-   "carbon": 884.4,
-   "co2": 3242.8,
-   "comparison": 1468.5,
+   "agb": 922.2,
+   "carbon": 537.4,
+   "co2": 1970.5,
+   "comparison": 881.5,
    "lat": 24.967911520453956,
    "lon": 121.26731932061205,
    "accuracy": 4,
@@ -1483,18 +1483,18 @@
   },
   "G7-2521-11": {
    "id": "G7-2521-11",
-   "species": "金龜樹",
-   "english": "Manila Tamarind",
-   "scientific": "Pithecellobium dulce",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
    "type": "闊葉",
    "about": {
-    "family": "豆科 Fabaceae",
+    "family": "桑科 Moraceae",
     "origin": [
-     "外來（原產中美洲）",
-     "Introduced, native to Central America"
+     "臺灣原生",
+     "Native to Taiwan"
     ],
-    "zh": "每片小葉成對，形似金龜子；莢果彎曲捲成環狀，枝條有刺。",
-    "en": "Paired leaflets resemble a beetle; coiled pods; spiny twigs."
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -1510,13 +1510,13 @@
     113
    ],
    "dbh": 66.6,
-   "density": 0.683,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 1482.8,
-   "carbon": 864.2,
-   "co2": 3168.7,
-   "comparison": 1434.1,
+   "agb": 901.1,
+   "carbon": 525.2,
+   "co2": 1925.7,
+   "comparison": 860.9,
    "lat": 24.967897299047795,
    "lon": 121.26721067334707,
    "accuracy": 4,
@@ -1651,18 +1651,18 @@
   },
   "G7-2521-15": {
    "id": "G7-2521-15",
-   "species": "金龜樹",
-   "english": "Manila Tamarind",
-   "scientific": "Pithecellobium dulce",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
    "type": "闊葉",
    "about": {
-    "family": "豆科 Fabaceae",
+    "family": "桑科 Moraceae",
     "origin": [
-     "外來（原產中美洲）",
-     "Introduced, native to Central America"
+     "臺灣原生",
+     "Native to Taiwan"
     ],
-    "zh": "每片小葉成對，形似金龜子；莢果彎曲捲成環狀，枝條有刺。",
-    "en": "Paired leaflets resemble a beetle; coiled pods; spiny twigs."
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -1677,13 +1677,13 @@
     110
    ],
    "dbh": 46.9,
-   "density": 0.683,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 802.7,
-   "carbon": 467.8,
-   "co2": 1715.3,
-   "comparison": 764.7,
+   "agb": 487.8,
+   "carbon": 284.3,
+   "co2": 1042.4,
+   "comparison": 459,
    "lat": 24.96807910458351,
    "lon": 121.26688512881718,
    "accuracy": 5,
