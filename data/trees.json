@@ -42014,6 +42014,334 @@
    "identification": "L0",
    "inat": "",
    "heightMethod": "Excel 填寫（手機估測）"
+  },
+  "LY-2628-1": {
+   "id": "LY-2628-1",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
+   "type": "闊葉",
+   "about": {
+    "family": "桑科 Moraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+   },
+   "zone": "LY",
+   "zoneName": "林蔭大道",
+   "date": "2026-12-28",
+   "health": "良",
+   "recorder": "王文姗",
+   "height": 8.8,
+   "crownEW": 4.6,
+   "crownNS": 5.2,
+   "circumferences": [
+    208.5
+   ],
+   "dbh": 66.4,
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
+   "excluded": false,
+   "agb": 848.7,
+   "carbon": 494.6,
+   "co2": 1813.5,
+   "comparison": 809.7,
+   "lat": 24.96996567107663,
+   "lon": 121.264790225278,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "LY-2628-2": {
+   "id": "LY-2628-2",
+   "species": "黑板樹",
+   "english": "Blackboard Tree",
+   "scientific": "Alstonia scholaris",
+   "type": "闊葉",
+   "about": {
+    "family": "夾竹桃科 Apocynaceae",
+    "origin": [
+     "外來（原產印度至東南亞）",
+     "Introduced, native to India and Southeast Asia"
+    ],
+    "zh": "葉輪生、枝條分層明顯；過去木材曾用來製作黑板。枝葉折斷會流出白色乳汁。",
+    "en": "Whorled leaves on clearly tiered branches; its wood was once used for blackboards; exudes white latex."
+   },
+   "zone": "LY",
+   "zoneName": "林蔭大道",
+   "date": "2026-12-28",
+   "health": "良",
+   "recorder": "王文姗",
+   "height": 8.5,
+   "crownEW": 2.6,
+   "crownNS": 2.1,
+   "circumferences": [
+    197
+   ],
+   "dbh": 62.7,
+   "density": 0.382,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 684.7,
+   "carbon": 399,
+   "co2": 1463,
+   "comparison": 649.7,
+   "lat": 24.96997582413436,
+   "lon": 121.2647310902513,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "LY-2343-1": {
+   "id": "LY-2343-1",
+   "species": "黑板樹",
+   "english": "Blackboard Tree",
+   "scientific": "Alstonia scholaris",
+   "type": "闊葉",
+   "about": {
+    "family": "夾竹桃科 Apocynaceae",
+    "origin": [
+     "外來（原產印度至東南亞）",
+     "Introduced, native to India and Southeast Asia"
+    ],
+    "zh": "葉輪生、枝條分層明顯；過去木材曾用來製作黑板。枝葉折斷會流出白色乳汁。",
+    "en": "Whorled leaves on clearly tiered branches; its wood was once used for blackboards; exudes white latex."
+   },
+   "zone": "LY",
+   "zoneName": "林蔭大道",
+   "date": "2026-12-30",
+   "health": "良",
+   "recorder": "林鈺程",
+   "height": 19.1,
+   "crownEW": 8.3,
+   "crownNS": 7.8,
+   "circumferences": [
+    182
+   ],
+   "dbh": 57.9,
+   "density": 0.382,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 1291.7,
+   "carbon": 752.8,
+   "co2": 2760.3,
+   "comparison": 1245,
+   "lat": 24.97017151887568,
+   "lon": 121.2661349506032,
+   "accuracy": 3,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "LY-2343-2": {
+   "id": "LY-2343-2",
+   "species": "黑板樹",
+   "english": "Blackboard Tree",
+   "scientific": "Alstonia scholaris",
+   "type": "闊葉",
+   "about": {
+    "family": "夾竹桃科 Apocynaceae",
+    "origin": [
+     "外來（原產印度至東南亞）",
+     "Introduced, native to India and Southeast Asia"
+    ],
+    "zh": "葉輪生、枝條分層明顯；過去木材曾用來製作黑板。枝葉折斷會流出白色乳汁。",
+    "en": "Whorled leaves on clearly tiered branches; its wood was once used for blackboards; exudes white latex."
+   },
+   "zone": "LY",
+   "zoneName": "林蔭大道",
+   "date": "2026-12-30",
+   "health": "良",
+   "recorder": "林鈺程",
+   "height": 16.8,
+   "crownEW": 6.3,
+   "crownNS": 7.9,
+   "circumferences": [
+    150
+   ],
+   "dbh": 47.7,
+   "density": 0.382,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 780.7,
+   "carbon": 455,
+   "co2": 1668.3,
+   "comparison": 743.2,
+   "lat": 24.97014532311042,
+   "lon": 121.2661233308215,
+   "accuracy": 2,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "LY-2516-1": {
+   "id": "LY-2516-1",
+   "species": "黑板樹",
+   "english": "Blackboard Tree",
+   "scientific": "Alstonia scholaris",
+   "type": "闊葉",
+   "about": {
+    "family": "夾竹桃科 Apocynaceae",
+    "origin": [
+     "外來（原產印度至東南亞）",
+     "Introduced, native to India and Southeast Asia"
+    ],
+    "zh": "葉輪生、枝條分層明顯；過去木材曾用來製作黑板。枝葉折斷會流出白色乳汁。",
+    "en": "Whorled leaves on clearly tiered branches; its wood was once used for blackboards; exudes white latex."
+   },
+   "zone": "LY",
+   "zoneName": "林蔭大道",
+   "date": "2026-12-24",
+   "health": "良",
+   "recorder": "王于宸",
+   "height": 10.9,
+   "crownEW": 0.5,
+   "crownNS": 0.4,
+   "circumferences": [
+    151.1
+   ],
+   "dbh": 48.1,
+   "density": 0.382,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 520.2,
+   "carbon": 303.2,
+   "co2": 1111.7,
+   "comparison": 490.3,
+   "lat": 24.97018543281962,
+   "lon": 121.2647227089258,
+   "accuracy": 5,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "LY-2516-2": {
+   "id": "LY-2516-2",
+   "species": "黑板樹",
+   "english": "Blackboard Tree",
+   "scientific": "Alstonia scholaris",
+   "type": "闊葉",
+   "about": {
+    "family": "夾竹桃科 Apocynaceae",
+    "origin": [
+     "外來（原產印度至東南亞）",
+     "Introduced, native to India and Southeast Asia"
+    ],
+    "zh": "葉輪生、枝條分層明顯；過去木材曾用來製作黑板。枝葉折斷會流出白色乳汁。",
+    "en": "Whorled leaves on clearly tiered branches; its wood was once used for blackboards; exudes white latex."
+   },
+   "zone": "LY",
+   "zoneName": "林蔭大道",
+   "date": "2026-12-24",
+   "health": "良",
+   "recorder": "王于宸",
+   "height": 9.5,
+   "crownEW": 0.4,
+   "crownNS": 0.6,
+   "circumferences": [
+    116.1
+   ],
+   "dbh": 37,
+   "density": 0.382,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 272.6,
+   "carbon": 158.9,
+   "co2": 582.6,
+   "comparison": 252.9,
+   "lat": 24.97014672448978,
+   "lon": 121.2645767448546,
+   "accuracy": 5,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "LY-2521-17": {
+   "id": "LY-2521-17",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
+   "type": "闊葉",
+   "about": {
+    "family": "樟科 Lauraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
+   },
+   "zone": "LY",
+   "zoneName": "林蔭大道",
+   "date": "2026-12-21",
+   "health": "良",
+   "recorder": "黃芷榆",
+   "height": 12.3,
+   "crownEW": 5.2,
+   "crownNS": 6.1,
+   "circumferences": [
+    91
+   ],
+   "dbh": 29,
+   "density": 0.487,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 276.3,
+   "carbon": 161,
+   "co2": 590.3,
+   "comparison": 256.4,
+   "lat": 24.970282618069,
+   "lon": 121.265587992499,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "LY-2521-18": {
+   "id": "LY-2521-18",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
+   "type": "闊葉",
+   "about": {
+    "family": "樟科 Lauraceae",
+    "origin": [
+     "臺灣原生",
+     "Native to Taiwan"
+    ],
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
+   },
+   "zone": "LY",
+   "zoneName": "林蔭大道",
+   "date": "2026-12-21",
+   "health": "良",
+   "recorder": "黃芷榆",
+   "height": 17.6,
+   "crownEW": 5.4,
+   "crownNS": 6.5,
+   "circumferences": [
+    100
+   ],
+   "dbh": 31.8,
+   "density": 0.487,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 469.2,
+   "carbon": 273.4,
+   "co2": 1002.5,
+   "comparison": 441.2,
+   "lat": 24.97022663316648,
+   "lon": 121.2655733171777,
+   "accuracy": 3,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "手機感測器／鏡頭高度推距離"
   }
  }
 }
