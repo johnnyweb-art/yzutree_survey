@@ -42342,6 +42342,47 @@
    "identification": "L0",
    "inat": "",
    "heightMethod": "手機感測器／鏡頭高度推距離"
+  },
+  "LY-2333-2": {
+   "id": "LY-2333-2",
+   "species": "黑板樹",
+   "english": "Blackboard Tree",
+   "scientific": "Alstonia scholaris",
+   "type": "闊葉",
+   "about": {
+    "family": "夾竹桃科 Apocynaceae",
+    "origin": [
+     "外來（原產印度至東南亞）",
+     "Introduced, native to India and Southeast Asia"
+    ],
+    "zh": "葉輪生、枝條分層明顯；過去木材曾用來製作黑板。枝葉折斷會流出白色乳汁。",
+    "en": "Whorled leaves on clearly tiered branches; its wood was once used for blackboards; exudes white latex."
+   },
+   "zone": "LY",
+   "zoneName": "林蔭大道",
+   "date": "2026-12-16",
+   "health": "良",
+   "recorder": "呂沂宸",
+   "height": 9.3,
+   "crownEW": 2.3,
+   "crownNS": 1.9,
+   "circumferences": [
+    125
+   ],
+   "dbh": 39.8,
+   "density": 0.382,
+   "densitySource": "文獻密度（種階層）",
+   "excluded": false,
+   "agb": 307.8,
+   "carbon": 179.4,
+   "co2": 657.8,
+   "comparison": 286.4,
+   "lat": 24.97008745202552,
+   "lon": 121.2661357634834,
+   "accuracy": 4,
+   "identification": "L0",
+   "inat": "",
+   "heightMethod": "Excel 填寫（手機估測）"
   }
  }
 }
