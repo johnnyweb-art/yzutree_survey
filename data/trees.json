@@ -35071,18 +35071,18 @@
   },
   "G2-2302-1": {
    "id": "G2-2302-1",
-   "species": "小葉欖仁",
-   "english": "Madagascar Almond",
-   "scientific": "Terminalia mantaly",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "使君子科 Combretaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產馬達加斯加）",
-     "Introduced, native to Madagascar"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "側枝輪生、一層層水平展開，樹形像寶塔；冬季短暫落葉。",
-    "en": "Branches spread horizontally in neat tiers, giving a pagoda shape; briefly leafless in winter."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -35096,13 +35096,13 @@
     128
    ],
    "dbh": 40.7,
-   "density": 0.569,
+   "density": 0.448,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 1021.2,
-   "carbon": 595.2,
-   "co2": 2182.4,
-   "comparison": 978.7,
+   "agb": 808.7,
+   "carbon": 471.3,
+   "co2": 1728.1,
+   "comparison": 770.6,
    "lat": 24.96900612955589,
    "lon": 121.2676381879684,
    "accuracy": 5,
