@@ -20872,18 +20872,18 @@
   },
   "G2-2343-2": {
    "id": "G2-2343-2",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "臺灣欒樹",
+   "english": "Taiwan Golden-rain Tree",
+   "scientific": "Koelreuteria henryi",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "無患子科 Sapindaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "臺灣特有種",
+     "Endemic to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "秋季開黃花，接著結粉紅到紅褐色的膨大蒴果，一年中樹冠顏色多變，被稱為「四色樹」。",
+    "en": "Yellow flowers in autumn followed by pink lantern-like capsules; its changing colours earn it the name 'four-colour tree'."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -20897,13 +20897,13 @@
     126
    ],
    "dbh": 40.1,
-   "density": 0.438,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.595,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 281.9,
-   "carbon": 164.3,
-   "co2": 602.4,
-   "comparison": 261.7,
+   "agb": 380.1,
+   "carbon": 221.5,
+   "co2": 812.2,
+   "comparison": 355.5,
    "lat": 24.96894141855844,
    "lon": 121.2685801420901,
    "accuracy": 2,
@@ -20913,18 +20913,18 @@
   },
   "G2-2343-3": {
    "id": "G2-2343-3",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "臺灣欒樹",
+   "english": "Taiwan Golden-rain Tree",
+   "scientific": "Koelreuteria henryi",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "無患子科 Sapindaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "臺灣特有種",
+     "Endemic to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "秋季開黃花，接著結粉紅到紅褐色的膨大蒴果，一年中樹冠顏色多變，被稱為「四色樹」。",
+    "en": "Yellow flowers in autumn followed by pink lantern-like capsules; its changing colours earn it the name 'four-colour tree'."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -20938,13 +20938,13 @@
     87
    ],
    "dbh": 27.7,
-   "density": 0.438,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.595,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 127.7,
-   "carbon": 74.4,
-   "co2": 272.8,
-   "comparison": 116.3,
+   "agb": 172.3,
+   "carbon": 100.4,
+   "co2": 368.1,
+   "comparison": 158,
    "lat": 24.9689603987158,
    "lon": 121.2683442537712,
    "accuracy": 3,
@@ -20954,18 +20954,18 @@
   },
   "G2-2343-4": {
    "id": "G2-2343-4",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "臺灣欒樹",
+   "english": "Taiwan Golden-rain Tree",
+   "scientific": "Koelreuteria henryi",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "無患子科 Sapindaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "臺灣特有種",
+     "Endemic to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "秋季開黃花，接著結粉紅到紅褐色的膨大蒴果，一年中樹冠顏色多變，被稱為「四色樹」。",
+    "en": "Yellow flowers in autumn followed by pink lantern-like capsules; its changing colours earn it the name 'four-colour tree'."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -20979,13 +20979,13 @@
     111
    ],
    "dbh": 35.3,
-   "density": 0.438,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.595,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 345.4,
-   "carbon": 201.3,
-   "co2": 738.1,
-   "comparison": 322.3,
+   "agb": 465.7,
+   "carbon": 271.4,
+   "co2": 995.1,
+   "comparison": 437.8,
    "lat": 24.96897205884176,
    "lon": 121.268341460806,
    "accuracy": 2,
@@ -20995,18 +20995,18 @@
   },
   "G2-2343-5": {
    "id": "G2-2343-5",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "臺灣欒樹",
+   "english": "Taiwan Golden-rain Tree",
+   "scientific": "Koelreuteria henryi",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "無患子科 Sapindaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "臺灣特有種",
+     "Endemic to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "秋季開黃花，接著結粉紅到紅褐色的膨大蒴果，一年中樹冠顏色多變，被稱為「四色樹」。",
+    "en": "Yellow flowers in autumn followed by pink lantern-like capsules; its changing colours earn it the name 'four-colour tree'."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -21020,13 +21020,13 @@
     104
    ],
    "dbh": 33.1,
-   "density": 0.438,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.595,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 500.6,
-   "carbon": 291.7,
-   "co2": 1069.6,
-   "comparison": 471.4,
+   "agb": 675.1,
+   "carbon": 393.4,
+   "co2": 1442.5,
+   "comparison": 640.4,
    "lat": 24.96891676173924,
    "lon": 121.2683998559556,
    "accuracy": 2,
