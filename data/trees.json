@@ -5309,18 +5309,18 @@
   },
   "BQ-2720-1": {
    "id": "BQ-2720-1",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -5334,13 +5334,13 @@
     190
    ],
    "dbh": 60.5,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 1849.1,
-   "carbon": 1077.7,
-   "co2": 3951.6,
-   "comparison": 1798.1,
+   "agb": 1949.1,
+   "carbon": 1135.9,
+   "co2": 4165,
+   "comparison": 1897.8,
    "lat": 24.96820691,
    "lon": 121.2675552,
    "accuracy": 4,
@@ -7528,18 +7528,18 @@
   },
   "BQ-2547-7": {
    "id": "BQ-2547-7",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -7553,13 +7553,13 @@
     145
    ],
    "dbh": 46.2,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 897.6,
-   "carbon": 523.1,
-   "co2": 1918,
-   "comparison": 857.5,
+   "agb": 946.1,
+   "carbon": 551.4,
+   "co2": 2021.8,
+   "comparison": 905,
    "lat": 24.96843615973534,
    "lon": 121.2675221896038,
    "accuracy": 3,
@@ -7569,18 +7569,18 @@
   },
   "BQ-2547-8": {
    "id": "BQ-2547-8",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -7594,13 +7594,13 @@
     137
    ],
    "dbh": 43.6,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 797.2,
-   "carbon": 464.6,
-   "co2": 1703.5,
-   "comparison": 759.3,
+   "agb": 840.3,
+   "carbon": 489.7,
+   "co2": 1795.6,
+   "comparison": 801.4,
    "lat": 24.9683666741708,
    "lon": 121.2675859687117,
    "accuracy": 4,
@@ -7610,18 +7610,18 @@
   },
   "BQ-2547-9": {
    "id": "BQ-2547-9",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -7635,13 +7635,13 @@
     103
    ],
    "dbh": 32.8,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 457.4,
-   "carbon": 266.6,
-   "co2": 977.5,
-   "comparison": 429.7,
+   "agb": 482.1,
+   "carbon": 281,
+   "co2": 1030.3,
+   "comparison": 453.5,
    "lat": 24.96829636636065,
    "lon": 121.2675977772541,
    "accuracy": 3,
@@ -8719,18 +8719,18 @@
   },
   "G7-2521-7": {
    "id": "G7-2521-7",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -8744,13 +8744,13 @@
     115
    ],
    "dbh": 36.6,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 458.2,
-   "carbon": 267.1,
-   "co2": 979.4,
-   "comparison": 430.5,
+   "agb": 482.9,
+   "carbon": 281.4,
+   "co2": 1031.8,
+   "comparison": 454.4,
    "lat": 24.96779257708308,
    "lon": 121.2674422679305,
    "accuracy": 4,
@@ -8885,18 +8885,18 @@
   },
   "BQ-2720-2": {
    "id": "BQ-2720-2",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -8910,13 +8910,13 @@
     193
    ],
    "dbh": 61.4,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 2145.9,
-   "carbon": 1250.6,
-   "co2": 4585.5,
-   "comparison": 2094.3,
+   "agb": 2261.9,
+   "carbon": 1318.3,
+   "co2": 4833.8,
+   "comparison": 2210.4,
    "lat": 24.968069,
    "lon": 121.267575,
    "accuracy": 5,
@@ -8926,18 +8926,18 @@
   },
   "BQ-2720-3": {
    "id": "BQ-2720-3",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -8951,13 +8951,13 @@
     181
    ],
    "dbh": 57.6,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 1657.1,
-   "carbon": 965.8,
-   "co2": 3541.3,
-   "comparison": 1607,
+   "agb": 1746.6,
+   "carbon": 1017.9,
+   "co2": 3732.3,
+   "comparison": 1696.1,
    "lat": 24.968034,
    "lon": 121.267619,
    "accuracy": 8,
@@ -8967,18 +8967,18 @@
   },
   "BQ-2720-4": {
    "id": "BQ-2720-4",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -8992,13 +8992,13 @@
     194
    ],
    "dbh": 61.8,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 1689.7,
-   "carbon": 984.7,
-   "co2": 3610.6,
-   "comparison": 1639.5,
+   "agb": 1781.1,
+   "carbon": 1038,
+   "co2": 3806,
+   "comparison": 1730.4,
    "lat": 24.968043,
    "lon": 121.267574,
    "accuracy": 6,
@@ -9008,18 +9008,18 @@
   },
   "BQ-2720-5": {
    "id": "BQ-2720-5",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -9033,13 +9033,13 @@
     187
    ],
    "dbh": 59.5,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 776.9,
-   "carbon": 452.8,
-   "co2": 1660.3,
-   "comparison": 739.6,
+   "agb": 818.9,
+   "carbon": 477.2,
+   "co2": 1749.7,
+   "comparison": 780.5,
    "lat": 24.967998,
    "lon": 121.267584,
    "accuracy": 5,
@@ -9049,18 +9049,18 @@
   },
   "BQ-2720-6": {
    "id": "BQ-2720-6",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -9074,13 +9074,13 @@
     203
    ],
    "dbh": 64.6,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 2417.3,
-   "carbon": 1408.8,
-   "co2": 5165.6,
-   "comparison": 2366.2,
+   "agb": 2548,
+   "carbon": 1485,
+   "co2": 5445,
+   "comparison": 2497.4,
    "lat": 24.967924,
    "lon": 121.267559,
    "accuracy": 8,
@@ -9090,18 +9090,18 @@
   },
   "BQ-2720-7": {
    "id": "BQ-2720-7",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -9115,13 +9115,13 @@
     117
    ],
    "dbh": 37.2,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 647,
-   "carbon": 377.1,
-   "co2": 1382.7,
-   "comparison": 613.1,
+   "agb": 682,
+   "carbon": 397.5,
+   "co2": 1457.5,
+   "comparison": 647.1,
    "lat": 24.967839,
    "lon": 121.267577,
    "accuracy": 5,
@@ -9131,18 +9131,18 @@
   },
   "BQ-2720-8": {
    "id": "BQ-2720-8",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -9156,13 +9156,13 @@
     201
    ],
    "dbh": 64,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 1931.8,
-   "carbon": 1125.8,
-   "co2": 4127.9,
-   "comparison": 1880.5,
+   "agb": 2036.2,
+   "carbon": 1186.7,
+   "co2": 4351.2,
+   "comparison": 1984.8,
    "lat": 24.967824,
    "lon": 121.267581,
    "accuracy": 5,
@@ -9172,18 +9172,18 @@
   },
   "BQ-2720-9": {
    "id": "BQ-2720-9",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -9197,13 +9197,13 @@
     193
    ],
    "dbh": 61.4,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 1494.1,
-   "carbon": 870.8,
-   "co2": 3192.9,
-   "comparison": 1445.3,
+   "agb": 1574.8,
+   "carbon": 917.8,
+   "co2": 3365.3,
+   "comparison": 1525.4,
    "lat": 24.967849,
    "lon": 121.267603,
    "accuracy": 3,
