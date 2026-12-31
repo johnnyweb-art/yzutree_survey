@@ -22527,18 +22527,18 @@
   },
   "JC-2347-12": {
    "id": "JC-2347-12",
-   "species": "肯氏南洋杉",
-   "english": "Hoop Pine",
-   "scientific": "Araucaria cunninghamii",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
     "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產澳洲）",
-     "Introduced, native to Australia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "針葉集生在枝端成簇，樹形較不規則。",
-    "en": "Needles bunched at branch ends, giving a more irregular outline."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "JC",
    "zoneName": "教職員餐廳及左側停車場",
@@ -22552,13 +22552,13 @@
     140
    ],
    "dbh": 44.6,
-   "density": 0.451,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 352.2,
-   "carbon": 205.2,
-   "co2": 752.4,
-   "comparison": 328.8,
+   "agb": 371.2,
+   "carbon": 216.3,
+   "co2": 793.1,
+   "comparison": 347,
    "lat": 24.97029927,
    "lon": 121.2660834,
    "accuracy": 4,
