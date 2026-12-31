@@ -28251,18 +28251,18 @@
   },
   "G3-2506-1": {
    "id": "G3-2506-1",
-   "species": "楓香",
-   "english": "Formosan Sweetgum",
-   "scientific": "Liquidambar formosana",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "蕈樹科 Altingiaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "葉掌狀三裂，秋冬轉黃轉紅；球形果實表面有刺。常被誤稱為「楓樹」。",
-    "en": "Three-lobed leaves turn yellow and red in autumn; spiky ball-shaped fruits; often mistaken for a maple."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G3",
    "zoneName": "元智三館",
@@ -28276,13 +28276,13 @@
     103
    ],
    "dbh": 32.8,
-   "density": 0.489,
+   "density": 0.448,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 313.5,
-   "carbon": 182.7,
-   "co2": 669.9,
-   "comparison": 291.9,
+   "agb": 287.9,
+   "carbon": 167.8,
+   "co2": 615.3,
+   "comparison": 267.4,
    "lat": 24.9692069,
    "lon": 121.2673794,
    "accuracy": 6,
@@ -28333,18 +28333,18 @@
   },
   "G3-2506-11": {
    "id": "G3-2506-11",
-   "species": "鳳凰木",
-   "english": "Flame Tree",
-   "scientific": "Delonix regia",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "豆科 Fabaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產馬達加斯加）",
-     "Introduced, native to Madagascar"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "初夏開滿火紅色花朵，葉為細緻的二回羽狀複葉；花期正逢畢業季。",
-    "en": "Covered in flame-red flowers in early summer, just in time for graduation; fine, feathery bipinnate leaves."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G3",
    "zoneName": "元智三館",
@@ -28358,13 +28358,13 @@
     132
    ],
    "dbh": 42,
-   "density": 0.579,
+   "density": 0.448,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 534.6,
-   "carbon": 311.6,
-   "co2": 1142.5,
-   "comparison": 504.3,
+   "agb": 416.2,
+   "carbon": 242.6,
+   "co2": 889.5,
+   "comparison": 390.2,
    "lat": 24.9689556,
    "lon": 121.2672567,
    "accuracy": 3,
@@ -28497,18 +28497,18 @@
   },
   "G3-2506-15": {
    "id": "G3-2506-15",
-   "species": "鳳凰木",
-   "english": "Flame Tree",
-   "scientific": "Delonix regia",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "豆科 Fabaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產馬達加斯加）",
-     "Introduced, native to Madagascar"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "初夏開滿火紅色花朵，葉為細緻的二回羽狀複葉；花期正逢畢業季。",
-    "en": "Covered in flame-red flowers in early summer, just in time for graduation; fine, feathery bipinnate leaves."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G3",
    "zoneName": "元智三館",
@@ -28522,13 +28522,13 @@
     116
    ],
    "dbh": 36.9,
-   "density": 0.579,
+   "density": 0.448,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 381.8,
-   "carbon": 222.5,
-   "co2": 815.8,
-   "comparison": 357.1,
+   "agb": 297.2,
+   "carbon": 173.2,
+   "co2": 635.1,
+   "comparison": 276.3,
    "lat": 24.9688238,
    "lon": 121.2672338,
    "accuracy": 5,
@@ -28785,18 +28785,18 @@
   },
   "G3-2506-8": {
    "id": "G3-2506-8",
-   "species": "樟樹",
-   "english": "Camphor Tree",
-   "scientific": "Camphora officinarum",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "樟科 Lauraceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
-    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G3",
    "zoneName": "元智三館",
@@ -28810,13 +28810,13 @@
     115
    ],
    "dbh": 36.6,
-   "density": 0.487,
+   "density": 0.448,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 757.4,
-   "carbon": 441.4,
-   "co2": 1618.5,
-   "comparison": 720.6,
+   "agb": 698.2,
+   "carbon": 406.9,
+   "co2": 1492,
+   "comparison": 662.9,
    "lat": 24.9690906,
    "lon": 121.2673764,
    "accuracy": 3,
