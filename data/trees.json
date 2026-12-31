@@ -3869,18 +3869,18 @@
   },
   "G2-2301-1": {
    "id": "G2-2301-1",
-   "species": "九芎",
-   "english": "Subcostate Crape Myrtle",
-   "scientific": "Lagerstroemia subcostata",
+   "species": "檸檬桉",
+   "english": "Lemon-scented Gum",
+   "scientific": "Eucalyptus maculata var. citriodora",
    "type": "闊葉",
    "about": {
-    "family": "千屈菜科 Lythraceae",
+    "family": "桃金孃科 Myrtaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
     ],
-    "zh": "樹皮光滑、片狀剝落，連猴子都難爬，俗稱「猴不爬」；夏季開白色皺瓣小花。",
-    "en": "Bark so smooth that monkeys supposedly cannot climb it; white crinkled flowers in summer."
+    "zh": "樹皮光滑灰白、會片狀剝落；葉片揉碎有濃濃的檸檬香。",
+    "en": "Smooth pale bark shedding in patches; crushed leaves smell strongly of lemon."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -3894,13 +3894,13 @@
     200
    ],
    "dbh": 63.7,
-   "density": 0.55,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.804,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 1135,
-   "carbon": 661.5,
-   "co2": 2425.5,
-   "comparison": 1090.5,
+   "agb": 1644.1,
+   "carbon": 958.2,
+   "co2": 3513.4,
+   "comparison": 1594.1,
    "lat": 24.96937189435602,
    "lon": 121.2678488335485,
    "accuracy": 4,
@@ -11063,18 +11063,18 @@
   },
   "G2-2301-2": {
    "id": "G2-2301-2",
-   "species": "九芎",
-   "english": "Subcostate Crape Myrtle",
-   "scientific": "Lagerstroemia subcostata",
+   "species": "檸檬桉",
+   "english": "Lemon-scented Gum",
+   "scientific": "Eucalyptus maculata var. citriodora",
    "type": "闊葉",
    "about": {
-    "family": "千屈菜科 Lythraceae",
+    "family": "桃金孃科 Myrtaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
     ],
-    "zh": "樹皮光滑、片狀剝落，連猴子都難爬，俗稱「猴不爬」；夏季開白色皺瓣小花。",
-    "en": "Bark so smooth that monkeys supposedly cannot climb it; white crinkled flowers in summer."
+    "zh": "樹皮光滑灰白、會片狀剝落；葉片揉碎有濃濃的檸檬香。",
+    "en": "Smooth pale bark shedding in patches; crushed leaves smell strongly of lemon."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -11088,13 +11088,13 @@
     90
    ],
    "dbh": 28.6,
-   "density": 0.55,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.804,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 150.3,
-   "carbon": 87.6,
-   "co2": 321.2,
-   "comparison": 137.4,
+   "agb": 217.7,
+   "carbon": 126.9,
+   "co2": 465.3,
+   "comparison": 200.8,
    "lat": 24.96937747143807,
    "lon": 121.2677741899824,
    "accuracy": 4,
@@ -11104,18 +11104,18 @@
   },
   "G2-2301-3": {
    "id": "G2-2301-3",
-   "species": "九芎",
-   "english": "Subcostate Crape Myrtle",
-   "scientific": "Lagerstroemia subcostata",
+   "species": "檸檬桉",
+   "english": "Lemon-scented Gum",
+   "scientific": "Eucalyptus maculata var. citriodora",
    "type": "闊葉",
    "about": {
-    "family": "千屈菜科 Lythraceae",
+    "family": "桃金孃科 Myrtaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
     ],
-    "zh": "樹皮光滑、片狀剝落，連猴子都難爬，俗稱「猴不爬」；夏季開白色皺瓣小花。",
-    "en": "Bark so smooth that monkeys supposedly cannot climb it; white crinkled flowers in summer."
+    "zh": "樹皮光滑灰白、會片狀剝落；葉片揉碎有濃濃的檸檬香。",
+    "en": "Smooth pale bark shedding in patches; crushed leaves smell strongly of lemon."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -11129,13 +11129,13 @@
     123
    ],
    "dbh": 39.2,
-   "density": 0.55,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.804,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 300.7,
-   "carbon": 175.3,
-   "co2": 642.8,
-   "comparison": 279.6,
+   "agb": 435.6,
+   "carbon": 253.8,
+   "co2": 930.6,
+   "comparison": 408.8,
    "lat": 24.96943226563518,
    "lon": 121.2677391543936,
    "accuracy": 5,
@@ -11145,18 +11145,18 @@
   },
   "G2-2301-4": {
    "id": "G2-2301-4",
-   "species": "九芎",
-   "english": "Subcostate Crape Myrtle",
-   "scientific": "Lagerstroemia subcostata",
+   "species": "檸檬桉",
+   "english": "Lemon-scented Gum",
+   "scientific": "Eucalyptus maculata var. citriodora",
    "type": "闊葉",
    "about": {
-    "family": "千屈菜科 Lythraceae",
+    "family": "桃金孃科 Myrtaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
     ],
-    "zh": "樹皮光滑、片狀剝落，連猴子都難爬，俗稱「猴不爬」；夏季開白色皺瓣小花。",
-    "en": "Bark so smooth that monkeys supposedly cannot climb it; white crinkled flowers in summer."
+    "zh": "樹皮光滑灰白、會片狀剝落；葉片揉碎有濃濃的檸檬香。",
+    "en": "Smooth pale bark shedding in patches; crushed leaves smell strongly of lemon."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -11170,13 +11170,13 @@
     97
    ],
    "dbh": 30.9,
-   "density": 0.55,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.804,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 189,
-   "carbon": 110.2,
-   "co2": 404.1,
-   "comparison": 173.7,
+   "agb": 273.7,
+   "carbon": 159.5,
+   "co2": 584.8,
+   "comparison": 254,
    "lat": 24.96936520393507,
    "lon": 121.2678395302073,
    "accuracy": 5,
@@ -11186,18 +11186,18 @@
   },
   "G2-2301-5": {
    "id": "G2-2301-5",
-   "species": "九芎",
-   "english": "Subcostate Crape Myrtle",
-   "scientific": "Lagerstroemia subcostata",
+   "species": "檸檬桉",
+   "english": "Lemon-scented Gum",
+   "scientific": "Eucalyptus maculata var. citriodora",
    "type": "闊葉",
    "about": {
-    "family": "千屈菜科 Lythraceae",
+    "family": "桃金孃科 Myrtaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
     ],
-    "zh": "樹皮光滑、片狀剝落，連猴子都難爬，俗稱「猴不爬」；夏季開白色皺瓣小花。",
-    "en": "Bark so smooth that monkeys supposedly cannot climb it; white crinkled flowers in summer."
+    "zh": "樹皮光滑灰白、會片狀剝落；葉片揉碎有濃濃的檸檬香。",
+    "en": "Smooth pale bark shedding in patches; crushed leaves smell strongly of lemon."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -11211,13 +11211,13 @@
     132
    ],
    "dbh": 42,
-   "density": 0.55,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.804,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 380.1,
-   "carbon": 221.5,
-   "co2": 812.2,
-   "comparison": 355.6,
+   "agb": 550.7,
+   "carbon": 321,
+   "co2": 1177,
+   "comparison": 519.8,
    "lat": 24.9694477183367,
    "lon": 121.2678062840538,
    "accuracy": 4,
@@ -11227,18 +11227,18 @@
   },
   "G2-2301-6": {
    "id": "G2-2301-6",
-   "species": "九芎",
-   "english": "Subcostate Crape Myrtle",
-   "scientific": "Lagerstroemia subcostata",
+   "species": "檸檬桉",
+   "english": "Lemon-scented Gum",
+   "scientific": "Eucalyptus maculata var. citriodora",
    "type": "闊葉",
    "about": {
-    "family": "千屈菜科 Lythraceae",
+    "family": "桃金孃科 Myrtaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產澳洲）",
+     "Introduced, native to Australia"
     ],
-    "zh": "樹皮光滑、片狀剝落，連猴子都難爬，俗稱「猴不爬」；夏季開白色皺瓣小花。",
-    "en": "Bark so smooth that monkeys supposedly cannot climb it; white crinkled flowers in summer."
+    "zh": "樹皮光滑灰白、會片狀剝落；葉片揉碎有濃濃的檸檬香。",
+    "en": "Smooth pale bark shedding in patches; crushed leaves smell strongly of lemon."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -11252,13 +11252,13 @@
     107
    ],
    "dbh": 34.1,
-   "density": 0.55,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.804,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 273.7,
-   "carbon": 159.5,
-   "co2": 584.8,
-   "comparison": 253.9,
+   "agb": 396.4,
+   "carbon": 231,
+   "co2": 847,
+   "comparison": 371.2,
    "lat": 24.96945322611731,
    "lon": 121.2678465646454,
    "accuracy": 4,
