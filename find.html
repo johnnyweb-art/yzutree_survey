@@ -57,8 +57,12 @@ map.fitBounds(T.map(t=>[t.a,t.o]),{padding:[20,20]});
 function draw(){lay.clearLayers();const l=list();l.forEach(t=>{const c=cur===t;const m=L.circleMarker([t.a,t.o],{radius:c?13:9,weight:c?4:2,color:c?'#f2a900':'#fff',fillColor:COL[st(t)],fillOpacity:.95}).addTo(lay);m.on('click',()=>pick(t));if(c)m.bringToFront()});
 $('prog').textContent=$('g').value?$('g').value+' '+l.length+' 棵':'已看 '+l.filter(t=>sp(t)).length+'／'+l.length}
 function pick(t,fit){cur=t;out=false;stats=false;draw();card();map.invalidateSize({animate:false});if(t){if(fit&&pos&&dist(pos,[t.a,t.o])<1500)map.fitBounds([pos,[t.a,t.o]],{padding:[45,45],maxZoom:20});else map.setView([t.a,t.o],Math.max(map.getZoom(),19))}}
+const seen=new Set();
 function next(){const w=$('g').value||G[0],l=list().filter(t=>st(t)===w&&t!==cur);if(!l.length){msg='這個範圍沒有其他「'+w+'」的樹了。';cur=null;draw();card();return}
-const p=pos||(cur?[cur.a,cur.o]:null);if(p)l.sort((a,b)=>dist(p,[a.a,a.o])-dist(p,[b.a,b.o]));msg='';pick(l[0],true)}
+if(cur)seen.add(cur.i);let q=l.filter(t=>!seen.has(t.i));if(!q.length){seen.clear();q=l}
+// 先走完同一批（同一人、同區、同樹種），以目前這棵樹為準，避免手機定位飄移而跳過鄰近的樹
+const here=cur&&(!pos||dist(pos,[cur.a,cur.o])<60),same=here?q.filter(t=>t.b===cur.b):[],p=same.length||!pos?(cur?[cur.a,cur.o]:null):pos;
+if(same.length)q=same;if(p)q.sort((a,b)=>dist(p,[a.a,a.o])-dist(p,[b.a,b.o]));msg=same.length?'同一批還有 '+same.length+' 棵沒看，先帶您看完。':'';pick(q[0],true)}
 function rec(v){if(v!==sp(cur))delete K[cur.i];R[cur.i]=v;save();msg='';draw();card()}
 function locate(){if(!navigator.geolocation){msg='這支手機不支援定位。';card();return}
 const D=window.DeviceOrientationEvent;if(D&&D.requestPermission)D.requestPermission().then(r=>{if(r==='granted')comp()}).catch(()=>{});else comp();
