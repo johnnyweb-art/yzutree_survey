@@ -2104,18 +2104,18 @@
   },
   "G7-2529-10": {
    "id": "G7-2529-10",
-   "species": "臺灣欒樹",
-   "english": "Taiwan Golden-rain Tree",
-   "scientific": "Koelreuteria henryi",
+   "species": "鳳凰木",
+   "english": "Flame Tree",
+   "scientific": "Delonix regia",
    "type": "闊葉",
    "about": {
-    "family": "無患子科 Sapindaceae",
+    "family": "豆科 Fabaceae",
     "origin": [
-     "臺灣特有種",
-     "Endemic to Taiwan"
+     "外來（原產馬達加斯加）",
+     "Introduced, native to Madagascar"
     ],
-    "zh": "秋季開黃花，接著結粉紅到紅褐色的膨大蒴果，一年中樹冠顏色多變，被稱為「四色樹」。",
-    "en": "Yellow flowers in autumn followed by pink lantern-like capsules; its changing colours earn it the name 'four-colour tree'."
+    "zh": "初夏開滿火紅色花朵，葉為細緻的二回羽狀複葉；花期正逢畢業季。",
+    "en": "Covered in flame-red flowers in early summer, just in time for graduation; fine, feathery bipinnate leaves."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -2129,13 +2129,13 @@
     126
    ],
    "dbh": 40.1,
-   "density": 0.595,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.579,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 531.9,
-   "carbon": 310,
-   "co2": 1136.7,
-   "comparison": 501.6,
+   "agb": 517.9,
+   "carbon": 301.8,
+   "co2": 1106.6,
+   "comparison": 488.1,
    "lat": 24.967730286974426,
    "lon": 121.26715353165955,
    "accuracy": 3,
