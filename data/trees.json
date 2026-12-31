@@ -16294,18 +16294,18 @@
   },
   "G5-2623-1": {
    "id": "G5-2623-1",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -16319,13 +16319,13 @@
     86
    ],
    "dbh": 27.4,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 223,
-   "carbon": 130,
-   "co2": 476.7,
-   "comparison": 205.9,
+   "agb": 247.3,
+   "carbon": 144.1,
+   "co2": 528.4,
+   "comparison": 228.9,
    "lat": 24.96962614,
    "lon": 121.2685067,
    "accuracy": 3,
@@ -16335,18 +16335,18 @@
   },
   "G5-2623-11": {
    "id": "G5-2623-11",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -16360,13 +16360,13 @@
     77
    ],
    "dbh": 24.5,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 213.3,
-   "carbon": 124.3,
-   "co2": 455.8,
-   "comparison": 196.7,
+   "agb": 236.6,
+   "carbon": 137.9,
+   "co2": 505.6,
+   "comparison": 218.7,
    "lat": 24.96963709,
    "lon": 121.2684293,
    "accuracy": 4,
@@ -16376,18 +16376,18 @@
   },
   "G5-2623-12": {
    "id": "G5-2623-12",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -16401,13 +16401,13 @@
     83
    ],
    "dbh": 26.4,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 222.2,
-   "carbon": 129.5,
-   "co2": 474.8,
-   "comparison": 205.1,
+   "agb": 246.4,
+   "carbon": 143.6,
+   "co2": 526.5,
+   "comparison": 228,
    "lat": 24.96964065,
    "lon": 121.2685069,
    "accuracy": 5,
@@ -16417,18 +16417,18 @@
   },
   "G5-2623-2": {
    "id": "G5-2623-2",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -16442,13 +16442,13 @@
     89
    ],
    "dbh": 28.3,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 230,
-   "carbon": 134,
-   "co2": 491.3,
-   "comparison": 212.5,
+   "agb": 255.1,
+   "carbon": 148.7,
+   "co2": 545.2,
+   "comparison": 236.2,
    "lat": 24.96964731,
    "lon": 121.2681038,
    "accuracy": 14,
@@ -16458,18 +16458,18 @@
   },
   "G5-2623-3": {
    "id": "G5-2623-3",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -16483,13 +16483,13 @@
     81
    ],
    "dbh": 25.8,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 130.3,
-   "carbon": 76,
-   "co2": 278.7,
-   "comparison": 118.7,
+   "agb": 144.5,
+   "carbon": 84.2,
+   "co2": 308.7,
+   "comparison": 132,
    "lat": 24.96962885,
    "lon": 121.2682637,
    "accuracy": 5,
@@ -16499,18 +16499,18 @@
   },
   "G5-2623-5": {
    "id": "G5-2623-5",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -16524,13 +16524,13 @@
     80
    ],
    "dbh": 25.5,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 118,
-   "carbon": 68.8,
-   "co2": 252.3,
-   "comparison": 107.3,
+   "agb": 130.9,
+   "carbon": 76.3,
+   "co2": 279.8,
+   "comparison": 119.3,
    "lat": 24.96951277,
    "lon": 121.268295,
    "accuracy": 3,
@@ -16540,18 +16540,18 @@
   },
   "G5-2623-6": {
    "id": "G5-2623-6",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -16565,13 +16565,13 @@
     77
    ],
    "dbh": 24.5,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 100.5,
-   "carbon": 58.6,
-   "co2": 214.9,
-   "comparison": 91,
+   "agb": 111.5,
+   "carbon": 65,
+   "co2": 238.3,
+   "comparison": 101.2,
    "lat": 24.96965306,
    "lon": 121.2683002,
    "accuracy": 3,
@@ -16581,18 +16581,18 @@
   },
   "G5-2623-7": {
    "id": "G5-2623-7",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -16606,13 +16606,13 @@
     82
    ],
    "dbh": 26.1,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 130,
-   "carbon": 75.8,
-   "co2": 277.9,
-   "comparison": 118.5,
+   "agb": 144.2,
+   "carbon": 84,
+   "co2": 308,
+   "comparison": 131.7,
    "lat": 24.96965423,
    "lon": 121.2683153,
    "accuracy": 3,
@@ -16622,18 +16622,18 @@
   },
   "G5-2623-8": {
    "id": "G5-2623-8",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -16647,13 +16647,13 @@
     85
    ],
    "dbh": 27.1,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 173.1,
-   "carbon": 100.9,
-   "co2": 370,
-   "comparison": 158.8,
+   "agb": 192,
+   "carbon": 111.9,
+   "co2": 410.3,
+   "comparison": 176.6,
    "lat": 24.96961537,
    "lon": 121.2683179,
    "accuracy": 3,
@@ -16663,18 +16663,18 @@
   },
   "G5-2623-9": {
    "id": "G5-2623-9",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -16688,13 +16688,13 @@
     75
    ],
    "dbh": 23.9,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 192.4,
-   "carbon": 112.1,
-   "co2": 411,
-   "comparison": 177,
+   "agb": 213.4,
+   "carbon": 124.4,
+   "co2": 456.1,
+   "comparison": 196.8,
    "lat": 24.96961956,
    "lon": 121.2683766,
    "accuracy": 5,
@@ -32151,18 +32151,18 @@
   },
   "G5-2623-10": {
    "id": "G5-2623-10",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -32176,13 +32176,13 @@
     92
    ],
    "dbh": 29.3,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 227.9,
-   "carbon": 132.8,
-   "co2": 486.9,
-   "comparison": 210.5,
+   "agb": 252.8,
+   "carbon": 147.3,
+   "co2": 540.1,
+   "comparison": 234.1,
    "lat": 24.96964371,
    "lon": 121.2683843,
    "accuracy": 5,
@@ -37710,18 +37710,18 @@
   },
   "G5-2623-4": {
    "id": "G5-2623-4",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -37735,13 +37735,13 @@
     84
    ],
    "dbh": 26.7,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 79.5,
-   "carbon": 46.3,
-   "co2": 169.8,
-   "comparison": 71.5,
+   "agb": 88.1,
+   "carbon": 51.3,
+   "co2": 188.1,
+   "comparison": 79.5,
    "lat": 24.96967324019213,
    "lon": 121.2682488345573,
    "accuracy": null,
