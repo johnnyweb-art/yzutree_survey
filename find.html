@@ -36,6 +36,8 @@ const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth
 const $=q=>document.getElementById(q),KEY='yzu-review-1231';let R={};try{R=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 const KT='yzu-review-1231-tag';let K={};try{K=JSON.parse(localStorage.getItem(KT))||{}}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(R));localStorage.setItem(KT,JSON.stringify(K))}catch(e){msg='這支手機無法儲存記錄，離開前請先匯出。'}};
+/*WHO開始*/let WHO=0;const SAME={"ZJ-2309-2":"ZJ-2309-1","ZJ-2309-3":"ZJ-2309-1","ZJ-2309-5":"ZJ-2309-1","ZJ-2309-6":"ZJ-2309-1","ZJ-2309-7":"ZJ-2309-1","JC-2347-8":"JC-2347-1","JC-2338-1":"JC-2338-12","JC-2338-10":"JC-2338-12","YZ-2539-3":"YZ-2539-1","YZ-2539-6":"YZ-2539-1","BQ-2511-4":"BQ-2511-2","BQ-2547-3":"BQ-2547-1"};
+const whoEl=t=>el('div',{style:'font-weight:700',textContent:'盤查：'+(WHO?(WHO[t.i]||WHO[SAME[t.i]]||{}).recorder||'查無資料':WHO===0?'讀取中…':'需要網路')});/*WHO結束*/
 let cur=null,pos=null,head=null,watch=null,msg='',out=false,follow=false;
 const el=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c);return e};
 const uniq=a=>[...new Set(a)];
@@ -87,7 +89,7 @@ b.append(el('button',{className:'go',textContent:'複製',onclick:async()=>{try{
 if(stats){board(c);return}
 if(!cur){c.append(el('div',{textContent:'按「開始定位」，會帶您到最近的一棵。也可以直接點地圖上的紅點。'}));const b=el('div',{className:'btns'});b.append(el('button',{className:'go',textContent:'開始定位',onclick:locate}),el('button',{textContent:'統計',onclick:()=>{stats=true;msg='';card()}}),el('button',{textContent:'匯出結果',onclick:()=>{out=true;card()}}));c.append(b);return}
 const t=cur;const ar=el('div',{id:'arrow'});ar.innerHTML='<svg id="asvg" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2l7 19-7-5-7 5z"/></svg>';
-c.append(el('div',{className:'row'},ar,el('div',{},el('div',{id:'dist',textContent:pos?'':'尚未定位'}),el('div',{id:'dir',className:'mut'})),el('div',{style:'margin-left:auto;text-align:right'},el('div',{className:'id',textContent:t.i}),el('div',{className:'mut',textContent:t.z}))));
+c.append(el('div',{className:'row'},ar,el('div',{},el('div',{id:'dist',textContent:pos?'':'尚未定位'}),el('div',{id:'dir',className:'mut'})),el('div',{style:'margin-left:auto;text-align:right'},el('div',{className:'id',textContent:t.i}),el('div',{className:'mut',textContent:t.z}),whoEl(t))));
 const box=el('div',{className:'sp'});box.append(el('div',{},el('span',{textContent:'學生填的'}),el('b',{textContent:t.s})),el('div',{className:t.m.length?'m':''},el('span',{textContent:t.m.length?'學校可能是':'學校資料'}),el('b',{textContent:t.m.join('、')||t.w})));c.append(box);
 c.append(el('div',{className:'mut',textContent:'認樹：周長 '+t.c+' cm、高約 '+t.h+' m'+(t.p?'、定位誤差約 '+t.p+' m':'')}));
 if(TIP[t.s])c.append(el('details',{},el('summary',{textContent:'怎麼分辨'}),el('div',{className:'mut',textContent:TIP[t.s]})));
@@ -119,6 +121,9 @@ $('sid').onclick=()=>{const x=prompt('輸入樹牌編號，例如 G2-2326-6');if
 $('sf').onchange=async()=>{const f=$('sf').files[0];$('sf').value='';if(!f)return;say('辨識中…');const u=URL.createObjectURL(f),im=new Image();im.src=u;try{await im.decode();const w=im.naturalWidth,h=im.naturalHeight;let d='';for(const m of [1000,1800,600]){d=qr(im,w,h,m);if(d)break}if(!d||!openId(d))say('照片裡讀不到樹牌 QR 碼，請靠近一點再拍，或按「輸入編號」。')}catch(e){say('這張照片打不開，請再拍一次。')}URL.revokeObjectURL(u)};
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&cam){closeScan()}});
 new ResizeObserver(()=>map.invalidateSize({animate:false})).observe($('map'));
+/*WHO開始*/
+fetch('data/trees.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{WHO=j.trees;if(cur&&!out&&!stats)card()}).catch(()=>{WHO=null;if(cur&&!out&&!stats)card()});
+/*WHO結束*/
 draw();card();
 const q0=new URLSearchParams(location.search).get('id');if(q0)openId(q0);
 </script></body></html>
