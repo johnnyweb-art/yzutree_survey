@@ -5,18 +5,18 @@
  "trees": {
   "G7-2342-1": {
    "id": "G7-2342-1",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
-   "type": "闊葉",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
+   "type": "針葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -30,13 +30,13 @@
     133
    ],
    "dbh": 42.3,
-   "density": 0.504,
+   "density": 0.476,
    "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 463.9,
-   "carbon": 270.3,
-   "co2": 991.1,
-   "comparison": 436.1,
+   "agb": 438.8,
+   "carbon": 255.7,
+   "co2": 937.6,
+   "comparison": 411.8,
    "lat": 24.968481088518313,
    "lon": 121.2673991798125,
    "accuracy": 7,
@@ -46,18 +46,18 @@
   },
   "G7-2342-6": {
    "id": "G7-2342-6",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -71,13 +71,13 @@
     70
    ],
    "dbh": 22.3,
-   "density": 0.504,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.448,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 106.9,
-   "carbon": 62.3,
-   "co2": 228.4,
-   "comparison": 97,
+   "agb": 95.3,
+   "carbon": 55.6,
+   "co2": 203.9,
+   "comparison": 86.2,
    "lat": 24.968315704179613,
    "lon": 121.26738312410441,
    "accuracy": 7,
@@ -87,18 +87,18 @@
   },
   "G7-2342-8": {
    "id": "G7-2342-8",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -112,13 +112,13 @@
     120
    ],
    "dbh": 38.2,
-   "density": 0.504,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.448,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 333.3,
-   "carbon": 194.3,
-   "co2": 712.4,
-   "comparison": 310.7,
+   "agb": 297.1,
+   "carbon": 173.1,
+   "co2": 634.7,
+   "comparison": 276.2,
    "lat": 24.968273849766298,
    "lon": 121.2673940562511,
    "accuracy": 6,
@@ -128,18 +128,18 @@
   },
   "G7-2342-9": {
    "id": "G7-2342-9",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
-   "type": "闊葉",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
+   "type": "針葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -153,13 +153,13 @@
     176
    ],
    "dbh": 56,
-   "density": 0.504,
+   "density": 0.476,
    "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 703.2,
-   "carbon": 409.8,
-   "co2": 1502.6,
-   "comparison": 667.7,
+   "agb": 665,
+   "carbon": 387.6,
+   "co2": 1421.2,
+   "comparison": 630.6,
    "lat": 24.968267910468864,
    "lon": 121.26741172423695,
    "accuracy": 5,
@@ -169,18 +169,18 @@
   },
   "G7-2342-10": {
    "id": "G7-2342-10",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -194,13 +194,13 @@
     90
    ],
    "dbh": 28.6,
-   "density": 0.504,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.448,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 187.2,
-   "carbon": 109.1,
-   "co2": 400,
-   "comparison": 172.1,
+   "agb": 166.9,
+   "carbon": 97.3,
+   "co2": 356.8,
+   "comparison": 152.9,
    "lat": 24.96824100746682,
    "lon": 121.2673985741842,
    "accuracy": 6,
@@ -210,18 +210,18 @@
   },
   "G7-2342-11": {
    "id": "G7-2342-11",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
-   "type": "闊葉",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
+   "type": "針葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -235,13 +235,13 @@
     210
    ],
    "dbh": 66.8,
-   "density": 0.504,
+   "density": 0.476,
    "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 1097,
-   "carbon": 639.3,
-   "co2": 2344.1,
-   "comparison": 1053.1,
+   "agb": 1037.5,
+   "carbon": 604.7,
+   "co2": 2217.2,
+   "comparison": 994.6,
    "lat": 24.968214420972032,
    "lon": 121.26740188931706,
    "accuracy": 7,
@@ -8390,18 +8390,18 @@
   },
   "G7-2342-2": {
    "id": "G7-2342-2",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -8415,13 +8415,13 @@
     127
    ],
    "dbh": 40.4,
-   "density": 0.504,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.448,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 332.4,
-   "carbon": 193.7,
-   "co2": 710.2,
-   "comparison": 309.8,
+   "agb": 296.3,
+   "carbon": 172.7,
+   "co2": 633.2,
+   "comparison": 275.4,
    "lat": 24.9684602044216,
    "lon": 121.2673554716718,
    "accuracy": 8,
@@ -8431,18 +8431,18 @@
   },
   "G7-2342-4": {
    "id": "G7-2342-4",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -8456,13 +8456,13 @@
     100
    ],
    "dbh": 31.8,
-   "density": 0.504,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.448,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 202.8,
-   "carbon": 118.2,
-   "co2": 433.4,
-   "comparison": 186.8,
+   "agb": 180.8,
+   "carbon": 105.4,
+   "co2": 386.5,
+   "comparison": 166,
    "lat": 24.96830047897386,
    "lon": 121.2673814108639,
    "accuracy": 8,
@@ -8472,18 +8472,18 @@
   },
   "G7-2342-5": {
    "id": "G7-2342-5",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
-   "type": "闊葉",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
+   "type": "針葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -8497,13 +8497,13 @@
     156
    ],
    "dbh": 49.7,
-   "density": 0.504,
+   "density": 0.476,
    "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 530.8,
-   "carbon": 309.4,
-   "co2": 1134.5,
-   "comparison": 500.6,
+   "agb": 502,
+   "carbon": 292.6,
+   "co2": 1072.9,
+   "comparison": 472.8,
    "lat": 24.9683551060053,
    "lon": 121.2674157385382,
    "accuracy": 4,
@@ -8513,18 +8513,18 @@
   },
   "G7-2342-7": {
    "id": "G7-2342-7",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
-   "type": "闊葉",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
+   "type": "針葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -8538,13 +8538,13 @@
     127
    ],
    "dbh": 40.4,
-   "density": 0.504,
+   "density": 0.476,
    "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 376.1,
-   "carbon": 219.2,
-   "co2": 803.7,
-   "comparison": 351.7,
+   "agb": 355.7,
+   "carbon": 207.3,
+   "co2": 760.1,
+   "comparison": 332.2,
    "lat": 24.96830688215057,
    "lon": 121.2674073150901,
    "accuracy": 6,
@@ -8554,18 +8554,18 @@
   },
   "G7-2342-12": {
    "id": "G7-2342-12",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -8579,13 +8579,13 @@
     80
    ],
    "dbh": 25.5,
-   "density": 0.504,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.448,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 147.9,
-   "carbon": 86.2,
-   "co2": 316.1,
-   "comparison": 135.1,
+   "agb": 131.8,
+   "carbon": 76.8,
+   "co2": 281.6,
+   "comparison": 120.1,
    "lat": 24.96813638030686,
    "lon": 121.2673665251229,
    "accuracy": 8,
@@ -8595,18 +8595,18 @@
   },
   "G7-2342-13": {
    "id": "G7-2342-13",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
-   "type": "闊葉",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
+   "type": "針葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -8620,13 +8620,13 @@
     140
    ],
    "dbh": 44.6,
-   "density": 0.504,
+   "density": 0.476,
    "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 445.6,
-   "carbon": 259.7,
-   "co2": 952.2,
-   "comparison": 418.4,
+   "agb": 421.4,
+   "carbon": 245.6,
+   "co2": 900.5,
+   "comparison": 395.2,
    "lat": 24.96817595382712,
    "lon": 121.2674173498587,
    "accuracy": 5,
@@ -27882,18 +27882,18 @@
   },
   "G7-2342-3": {
    "id": "G7-2342-3",
-   "species": "南洋含笑",
-   "english": "Hairy Michelia",
-   "scientific": "Michelia pilifera",
-   "type": "闊葉",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
+   "type": "針葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產東南亞）",
-     "Introduced, native to Southeast Asia"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "常綠喬木，花淡黃色、帶有香氣。",
-    "en": "Evergreen tree with fragrant pale-yellow flowers."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -27907,13 +27907,13 @@
     155
    ],
    "dbh": 49.3,
-   "density": 0.504,
+   "density": 0.476,
    "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 529,
-   "carbon": 308.3,
-   "co2": 1130.4,
-   "comparison": 498.8,
+   "agb": 500.3,
+   "carbon": 291.6,
+   "co2": 1069.2,
+   "comparison": 471.1,
    "lat": 24.96839826923026,
    "lon": 121.2674048925723,
    "accuracy": 6,
