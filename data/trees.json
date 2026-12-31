@@ -12010,18 +12010,18 @@
   },
   "G2-2344-3": {
    "id": "G2-2344-3",
-   "species": "落羽杉",
-   "english": "Bald Cypress",
-   "scientific": "Taxodium distichum",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
-    "family": "柏科 Cupressaceae",
+    "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產美國東南部）",
-     "Introduced, native to the southeastern United States"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "冬季羽狀小枝轉紅褐色後落葉；生長在水邊時會冒出「膝根」。",
-    "en": "Feathery foliage turns rusty brown and falls in winter; grows 'knees' from its roots near water."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -12035,13 +12035,13 @@
     165
    ],
    "dbh": 52.5,
-   "density": 0.42,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 573.7,
-   "carbon": 334.4,
-   "co2": 1226.1,
-   "comparison": 542.1,
+   "agb": 648.3,
+   "carbon": 377.8,
+   "co2": 1385.3,
+   "comparison": 614.4,
    "lat": 24.96912062569493,
    "lon": 121.2676030099944,
    "accuracy": 3,
@@ -35811,18 +35811,18 @@
   },
   "G2-2344-4": {
    "id": "G2-2344-4",
-   "species": "落羽杉",
-   "english": "Bald Cypress",
-   "scientific": "Taxodium distichum",
+   "species": "柱狀南洋杉",
+   "english": "Cook Pine",
+   "scientific": "Araucaria columnaris",
    "type": "針葉",
    "about": {
-    "family": "柏科 Cupressaceae",
+    "family": "南洋杉科 Araucariaceae",
     "origin": [
-     "外來（原產美國東南部）",
-     "Introduced, native to the southeastern United States"
+     "外來（原產新喀里多尼亞）",
+     "Introduced, native to New Caledonia"
     ],
-    "zh": "冬季羽狀小枝轉紅褐色後落葉；生長在水邊時會冒出「膝根」。",
-    "en": "Feathery foliage turns rusty brown and falls in winter; grows 'knees' from its roots near water."
+    "zh": "樹形細長如柱，樹冠常微微向一側傾斜。",
+    "en": "Tall, narrow columnar tree that often leans slightly to one side."
    },
    "zone": "G2",
    "zoneName": "元智二館",
@@ -35836,13 +35836,13 @@
     150
    ],
    "dbh": 47.7,
-   "density": 0.42,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.476,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 546.4,
-   "carbon": 318.4,
-   "co2": 1167.5,
-   "comparison": 515.6,
+   "agb": 617.3,
+   "carbon": 359.8,
+   "co2": 1319.3,
+   "comparison": 584.3,
    "lat": 24.969108,
    "lon": 121.267596,
    "accuracy": 4,
