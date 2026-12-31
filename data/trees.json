@@ -2186,18 +2186,18 @@
   },
   "G7-2529-12": {
    "id": "G7-2529-12",
-   "species": "樟樹",
-   "english": "Camphor Tree",
-   "scientific": "Camphora officinarum",
+   "species": "鳳凰木",
+   "english": "Flame Tree",
+   "scientific": "Delonix regia",
    "type": "闊葉",
    "about": {
-    "family": "樟科 Lauraceae",
+    "family": "豆科 Fabaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產馬達加斯加）",
+     "Introduced, native to Madagascar"
     ],
-    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
-    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
+    "zh": "初夏開滿火紅色花朵，葉為細緻的二回羽狀複葉；花期正逢畢業季。",
+    "en": "Covered in flame-red flowers in early summer, just in time for graduation; fine, feathery bipinnate leaves."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -2211,13 +2211,13 @@
     106
    ],
    "dbh": 33.7,
-   "density": 0.487,
+   "density": 0.579,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 231.6,
-   "carbon": 135,
-   "co2": 495,
-   "comparison": 214,
+   "agb": 274.2,
+   "carbon": 159.8,
+   "co2": 585.9,
+   "comparison": 254.4,
    "lat": 24.967667455808083,
    "lon": 121.26709118496954,
    "accuracy": 3,
