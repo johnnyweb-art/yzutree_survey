@@ -275,3 +275,13 @@ test('every version string and cache-busting query matches package.json',()=>{
   // 不應殘留沒帶版本的引用
   assert.ok(!/src="\.\/app\.js"/.test(html)&&!/href="\.\/styles\.css"/.test(html),'仍有未帶版本的資源引用');
 });
+test('roster check: menu species outside the campus list are flagged, roster trees are not',()=>{
+  const read=f=>JSON.parse(fs.readFileSync(new URL(`../data/${f}`,import.meta.url),'utf8')),list=read('catalog.json').species,roster=read('campus-species.json');
+  assert.equal(roster.species.length,136);
+  const out=list.filter(s=>core.rosterCheck(s,roster,'G1').status==='unlisted').map(s=>s.name);
+  assert.deepEqual(out.sort(),['大葉欖仁','苦楝','榔榆','印度紫檀','第倫桃','蓮霧','羊蹄甲','洋紫荊','流蘇','金龜樹','水黃皮','小葉南洋杉','竹柏','羅漢松','黑松','華盛頓椰子','檳榔','臺灣海棗','唐竹','綠竹'].sort());
+  for(const t of roster.species.filter(s=>s.form==='喬木'))assert.ok(list.some(s=>s.name===t.name),`${t.name} missing from menu`);
+  assert.deepEqual(core.rosterCheck(list.find(s=>s.name==='小葉南洋杉'),roster).similar,['柱狀南洋杉','肯氏南洋杉']);
+  const z=(n,c)=>core.rosterCheck(list.find(s=>s.name===n),roster,c).status;assert.equal(z('柱狀南洋杉','G1'),'ok');assert.equal(z('大葉桉','G1'),'zone');assert.equal(z('大葉桉','ZJ'),'ok');assert.equal(z('大葉桉','BQ'),'ok');assert.equal(z('苦楝','BQ'),'unlisted');assert.equal(z('無患子','G1'),'zone');
+  assert.equal(core.rosterCheck(list[0],null),null);assert.equal(core.rosterCheck(undefined,roster),null);
+});
