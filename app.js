@@ -1,6 +1,8 @@
-import {calculate,validateRecord,elevation,treeHeight,groundDistance,round1,treeHeightFromDistance,betterPosition,cameraDirection,turnDelta,crownWidthFromTurns,radians,inAppBrowser,phonePlatform,externalBrowserUrl} from './core.js?v=0.6.8';
-import {buildWorkbook} from './excel.js?v=0.6.8';
+import {calculate,validateRecord,elevation,treeHeight,groundDistance,round1,treeHeightFromDistance,betterPosition,cameraDirection,turnDelta,crownWidthFromTurns,radians,inAppBrowser,phonePlatform,externalBrowserUrl,rosterCheck} from './core.js?v=0.6.9';
+import {buildWorkbook} from './excel.js?v=0.6.9';
 const $=id=>document.getElementById(id),key='yzu-tree-survey-v1';
+const OTHER_SPECIES='__other__';
+let roster=null,confirmedKey=null,saveAfterConfirm=false;
 let catalog,template,records=[],gps=null,measurements={},stream=null,sensor=null,samples=[],offset=0,mode='height',captures=[],pending=null,orientationEnabled=false,storageFailed=false,editingId=null,lastDeleted=null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function toast(message){$('toast').textContent=message;$('toast').hidden=false;clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').hidden=true,5000);}
@@ -16,6 +18,7 @@ function renderResult(){
   if(!catalog)return;
   const species=catalog.species.find(s=>s.name===$('species').value.trim());
   $('species-info').textContent=species?`${species.scientific} · ${species.type} · ${['棕櫚','竹類'].includes(species.type)?'依課程規定不計碳':species.density==null?'採通用密度 0.60 g/cm³':`木材密度 ${species.density} g/cm³（${species.densityBasis==='屬'?'同屬平均':'種階層'}，${species.densityRef||'GWDD'}）`}`:'從清單選擇樹種，木材密度會自動帶入。';
+  renderSpeciesWarning(species);
   try{const r=calculate(getRecord(),species??{});if(!species)throw Error('請選擇清單中的樹種。');
     $('carbon-value').textContent=r.excluded?'不適用':r.carbon.toLocaleString('zh-TW',{minimumFractionDigits:1});
     $('co2-value').textContent=r.excluded?'不計碳':`${r.co2.toLocaleString('zh-TW',{minimumFractionDigits:1})} kg`;
@@ -26,15 +29,43 @@ function renderResult(){
     $('result-status').textContent=r.excluded?'此生長型不適用本碳模型；仍可保存盤查紀錄。':'預估結果 · 尚需按下儲存。手機估測＋通用密度估算，兩法差異為模型不確定性。';
   }catch{for(const id of ['carbon-value','co2-value','dbh-value','agb-value','comparison-value','difference-value'])$(id).textContent='—';$('result-status').textContent='完成樹種、有效周長與樹高後顯示預估結果。';}
 }
+// 樹種不在學校名錄，或名錄沒標在這一區：選到時跳出確認；沒確認就按儲存會再問一次。確認後仍可儲存（名錄不一定完整）。只在這支手機顯示，不傳給任何人。
+const zoneName=code=>catalog.zones.find(z=>z.code===code)?.name??code;
+const checkNow=species=>rosterCheck(species,roster,$('zone').value),keyNow=()=>`${$('zone').value}|${$('species').value}`;
+const flagged=check=>check!=null&&check.status!=='ok';
+function checkMessage(species,check){return check.status==='zone'?`學校的紀錄裡，「${zoneName($('zone').value)}」這一區沒有「${species.name}」`:`學校的樹木名錄裡沒有「${species.name}」`;}
+function renderSpeciesWarning(species){
+  const check=checkNow(species),box=$('species-warning');
+  if(!species||check?.status==='ok'){box.hidden=true;return;}
+  box.textContent=!check?'學校名錄沒有載入，這次無法比對樹種。':`${checkMessage(species,check)}，${confirmedKey===keyNow()?'你已重新確認。':'請重新確認樹種。'}`;box.hidden=false;
+}
+function askSpecies(species,thenSave=false){
+  saveAfterConfirm=thenSave;const check=species?checkNow(species):null;
+  $('species-dialog-text').textContent=check?`${checkMessage(species,check)}，有可能是辨識錯了。`:'選單已包含學校名錄裡的所有喬木。找不到，有可能是辨識錯了，請再辨識一次。如果是灌木或藤本，不用盤查；確定是喬木但選單沒有，請先拍照並找老師確認。';
+  const extra=check?.status==='zone'?(check.zones.length?`學校紀錄有這種樹的區域：${check.zones.map(zoneName).join('、')}。也請檢查責任區有沒有選對。`:'學校的位置圖沒有標出這種樹在哪一區。'):check?.similar.length?`學校有的相近樹種（同屬）：${check.similar.join('、')}。請先比對是不是這些。`:'';
+  $('species-dialog-similar').textContent=extra;$('species-dialog-similar').hidden=!extra;
+  $('species-keep').hidden=!species;$('species-dialog').showModal();
+}
+function speciesOrZoneChanged(){
+  confirmedKey=null;const name=$('species').value;
+  if(name===OTHER_SPECIES){$('species').value='';renderResult();askSpecies(null);return;}
+  const species=catalog?.species.find(s=>s.name===name);renderResult();if(flagged(checkNow(species)))askSpecies(species);
+}
+$('species').addEventListener('change',speciesOrZoneChanged);$('zone').addEventListener('change',speciesOrZoneChanged);
+$('species-again').addEventListener('click',()=>{$('species-dialog').close();$('species').value='';confirmedKey=null;renderResult();$('species').focus();});
+$('species-keep').addEventListener('click',()=>{const save=saveAfterConfirm;confirmedKey=keyNow();$('species-dialog').close();renderResult();if(save)$('survey-form').requestSubmit();});
 $('survey-form').addEventListener('input',renderResult);
 function persist(next){if(storageFailed)throw Error('原有本機資料無法讀取，已停止覆寫。請先匯出或檢查瀏覽器儲存。');try{localStorage.setItem(key,JSON.stringify({version:1,records:next}));}catch{throw Error('此瀏覽器無法保存資料或空間不足，請先匯出備份。');}records=next;}
 $('survey-form').addEventListener('submit',e=>{
   e.preventDefault();error('form-error','');try{
     if(gpsRun)throw Error('請等定位完成，或先按「停止取樣並採用」。');const r=getRecord();r.result=validateRecord(r,catalog,records.filter(x=>x.id!==editingId));
     if(!Number.isInteger(r.photoCount)||r.photoCount<0)throw Error('照片張數須為零或正整數。');
+    const species=catalog.species.find(s=>s.name===r.species),check=checkNow(species);
+    if(flagged(check)&&confirmedKey!==keyNow()){askSpecies(species,true);return;}
+    if(check)r.campusCheck=check.status;
     const prior=records.find(x=>x.id===editingId);
     if(prior){const {revisions,...snapshot}=prior;r.revisions=[...(revisions??[]),snapshot];persist(records.map(x=>x.id===editingId?r:x));}else persist([...records,r]);
-    editingId=null;$('save-label').textContent='儲存這棵樹並計算';$('cancel-edit').hidden=true;$('nav-count').textContent=records.length;toast(`已儲存 ${r.id}；${r.photoCount<4?'照片待補。':'手機估測紀錄。'}`);
+    confirmedKey=null;editingId=null;$('save-label').textContent='儲存這棵樹並計算';$('cancel-edit').hidden=true;$('nav-count').textContent=records.length;toast(`已儲存 ${r.id}；${r.photoCount<4?'照片待補。':'手機估測紀錄。'}`);
     $('sequence').value=r.sequence+1;for(const id of ['c1','c2','c3','notes','inat'])$(id).value='';$('photo-count').value='0';$('identification').value='L0';gps=null;measurements={};$('at-tree').checked=false;
     for(const id of ['height-output','ew-output','ns-output'])$(id).innerHTML='— <small>m</small>';$('gps-output').textContent='請站在下一棵樹旁取得 GPS';renderResult();showPage('records');
   }catch(e){error('form-error',e.message);}
@@ -62,7 +93,7 @@ function deleteRecord(r,button){
 }
 $('undo-delete').addEventListener('click',()=>{if(!lastDeleted)return;try{if(records.some(x=>x.id===lastDeleted.id))throw Error('已有相同編號的紀錄，無法復原。');persist([...records,lastDeleted]);toast(`已復原 ${lastDeleted.id}。`);lastDeleted=null;$('undo-delete').hidden=true;renderRecords();}catch(e){toast(e.message);}});
 function editRecord(r){
-  editingId=r.id;gps=structuredClone(r.gps);measurements=structuredClone(r.measurements);
+  confirmedKey=r.campusCheck&&r.campusCheck!=='ok'?`${r.zone}|${r.species}`:null;editingId=r.id;gps=structuredClone(r.gps);measurements=structuredClone(r.measurements);
   const fields={zone:r.zone,species:r.species,recorder:r.recorder,'student-id':r.studentId,sequence:r.sequence,date:r.date,health:r.health,c1:r.circumferences[0],c2:r.circumferences[1]??'',c3:r.circumferences[2]??'','photo-count':r.photoCount,identification:r.identification,inat:r.inat,notes:r.notes};
   for(const [id,value] of Object.entries(fields))$(id).value=value;
   for(const [key,id] of [['height','height-output'],['ew','ew-output'],['ns','ns-output']])$(id).innerHTML=`${measurements[key].value.toFixed(1)} <small>m</small>`;
@@ -71,7 +102,7 @@ function editRecord(r){
     :`${gps.lat.toFixed(6)}, ${gps.lon.toFixed(6)}｜${gps.accuracy!=null?`精度約 ${Math.round(gps.accuracy)} m`:'手動輸入，無精度資料'}`;
   $('save-label').textContent='儲存修正並重新計算';$('cancel-edit').hidden=false;error('form-error','');renderResult();showPage('survey');
 }
-function cancelEdit(navigate=true){editingId=null;$('save-label').textContent='儲存這棵樹並計算';$('cancel-edit').hidden=true;$('survey-form').reset();$('date').value=localDate();gps=null;measurements={};for(const id of ['height-output','ew-output','ns-output'])$(id).innerHTML='— <small>m</small>';$('gps-output').textContent='請站在樹旁取得 GPS';renderResult();if(navigate)showPage('records');}
+function cancelEdit(navigate=true){confirmedKey=null;editingId=null;$('save-label').textContent='儲存這棵樹並計算';$('cancel-edit').hidden=true;$('survey-form').reset();$('date').value=localDate();gps=null;measurements={};for(const id of ['height-output','ew-output','ns-output'])$(id).innerHTML='— <small>m</small>';$('gps-output').textContent='請站在樹旁取得 GPS';renderResult();if(navigate)showPage('records');}
 $('cancel-edit').addEventListener('click',()=>cancelEdit());
 let gpsRun=null;
 function finishGPS(message=''){
@@ -328,7 +359,7 @@ $('paste-restore').addEventListener('click',()=>{try{const text=$('paste-text').
 })();
 function fillLists(){
   const zone=$('zone').value,species=$('species').value;
-  $('zone').innerHTML=catalog.zones.map(z=>`<option value="${esc(z.code)}">${esc(z.code)} · ${esc(z.name)}</option>`).join('');$('species').innerHTML='<option value="">請選擇樹種</option>'+['闊葉','針葉','棕櫚','竹類'].map(t=>{const g=catalog.species.filter(s=>s.type===t);return g.length?`<optgroup label="${esc(t)}（${g.length} 種）">`+g.map(s=>`<option value="${esc(s.name)}">${esc(s.name)}　${esc(s.scientific)}</option>`).join('')+'</optgroup>':'';}).join('');
+  $('zone').innerHTML=catalog.zones.map(z=>`<option value="${esc(z.code)}">${esc(z.code)} · ${esc(z.name)}</option>`).join('');$('species').innerHTML='<option value="">請選擇樹種</option>'+['闊葉','針葉','棕櫚','竹類'].map(t=>{const g=catalog.species.filter(s=>s.type===t);return g.length?`<optgroup label="${esc(t)}（${g.length} 種）">`+g.map(s=>`<option value="${esc(s.name)}">${esc(s.name)}　${esc(s.scientific)}</option>`).join('')+'</optgroup>':'';}).join('')+`<option value="${OTHER_SPECIES}">找不到我辨識的樹種</option>`;
   if(zone&&catalog.zones.some(z=>z.code===zone))$('zone').value=zone;
   if(species&&catalog.species.some(s=>s.name===species))$('species').value=species;
 }
@@ -347,6 +378,8 @@ window.addEventListener('pageshow',e=>{if(e.persisted)refreshLists();});
 async function init(){try{
   // no-cache: always ask GitHub Pages whether the zone/species lists changed (a cheap 304 when not).
   const responses=await Promise.all([fetch('./data/catalog.json',{cache:'no-cache'}),fetch('./data/workbook-template.json',{cache:'no-cache'})]);if(responses.some(r=>!r.ok))throw Error('資料檔讀取失敗');[catalog,template]=await Promise.all(responses.map(r=>r.json()));
+  // 名錄讀不到不擋盤查，只是這次不比對。
+  try{const r=await fetch('./data/campus-species.json',{cache:'no-cache'});if(r.ok)roster=await r.json();}catch{}
   fillLists();$('date').value=localDate();
   try{const raw=localStorage.getItem(key);if(raw){const saved=JSON.parse(raw);if(saved.version!==1||!Array.isArray(saved.records))throw Error('版本不符');const checked=[];for(const r of saved.records)checked.push(checkImportedRecord(r,checked));records=checked;}}catch{storageFailed=true;toast('本機資料無法讀取，已停止覆寫。請保留瀏覽器資料並檢查備份。');}
   renderRecords();renderResult();
