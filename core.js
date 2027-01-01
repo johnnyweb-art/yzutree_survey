@@ -80,14 +80,14 @@ export function validateRecord(r,catalog,records=[]) {
   return calculate(r,species);
 }
 // Campus roster check. null = nothing to compare (no species chosen, or the roster did not load).
-// 'zone' = on the campus roster but not marked in this zone; zones the school map does not cover (BQ) are never flagged.
+// 'single' = the roster counts only one on the whole campus. 'zone' = on the campus roster but not marked in this zone; zones the school map does not cover (BQ) are never flagged.
 export function rosterCheck(species,roster,zone) {
   if (!species||!roster?.species?.length) return null;
   const genus=s=>String(s??'').trim().split(/\s+/)[0];
   const found=roster.species.find(s=>s.name===species.name);
   if (!found) return {status:'unlisted',similar:roster.species.filter(s=>s.form==='喬木'&&genus(s.scientific)===genus(species.scientific)).map(s=>s.name),zones:[]};
   const mapped=roster.species.some(s=>s.zones.includes(zone));
-  return {status:mapped&&!found.zones.includes(zone)?'zone':'ok',similar:[],zones:found.zones};
+  return {status:mapped&&!found.zones.includes(zone)?'zone':found.count===1?'single':'ok',single:found.count===1,similar:[],zones:found.zones};
 }
 // In-app browsers (LINE, Facebook, Instagram, WeChat) silently drop file downloads.
 export function inAppBrowser(ua='') {

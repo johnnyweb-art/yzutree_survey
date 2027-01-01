@@ -1,5 +1,5 @@
-import {calculate,validateRecord,elevation,treeHeight,groundDistance,round1,treeHeightFromDistance,betterPosition,cameraDirection,turnDelta,crownWidthFromTurns,radians,inAppBrowser,phonePlatform,externalBrowserUrl,rosterCheck} from './core.js?v=0.6.9';
-import {buildWorkbook} from './excel.js?v=0.6.9';
+import {calculate,validateRecord,elevation,treeHeight,groundDistance,round1,treeHeightFromDistance,betterPosition,cameraDirection,turnDelta,crownWidthFromTurns,radians,inAppBrowser,phonePlatform,externalBrowserUrl,rosterCheck} from './core.js?v=0.7.0';
+import {buildWorkbook} from './excel.js?v=0.7.0';
 const $=id=>document.getElementById(id),key='yzu-tree-survey-v1';
 const OTHER_SPECIES='__other__';
 let roster=null,confirmedKey=null,saveAfterConfirm=false;
@@ -29,11 +29,11 @@ function renderResult(){
     $('result-status').textContent=r.excluded?'此生長型不適用本碳模型；仍可保存盤查紀錄。':'預估結果 · 尚需按下儲存。手機估測＋通用密度估算，兩法差異為模型不確定性。';
   }catch{for(const id of ['carbon-value','co2-value','dbh-value','agb-value','comparison-value','difference-value'])$(id).textContent='—';$('result-status').textContent='完成樹種、有效周長與樹高後顯示預估結果。';}
 }
-// 樹種不在學校名錄，或名錄沒標在這一區：選到時跳出確認；沒確認就按儲存會再問一次。確認後仍可儲存（名錄不一定完整）。只在這支手機顯示，不傳給任何人。
+// 樹種不在學校名錄、名錄沒標在這一區，或全校只有 1 株：選到時跳出確認；沒確認就按儲存會再問一次。確認後仍可儲存（名錄不一定完整）。只在這支手機顯示，不傳給任何人。
 const zoneName=code=>catalog.zones.find(z=>z.code===code)?.name??code;
 const checkNow=species=>rosterCheck(species,roster,$('zone').value),keyNow=()=>`${$('zone').value}|${$('species').value}`;
 const flagged=check=>check!=null&&check.status!=='ok';
-function checkMessage(species,check){return check.status==='zone'?`學校的紀錄裡，「${zoneName($('zone').value)}」這一區沒有「${species.name}」`:`學校的樹木名錄裡沒有「${species.name}」`;}
+function checkMessage(species,check){return check.status==='zone'?`學校的紀錄裡，「${zoneName($('zone').value)}」這一區沒有「${species.name}」`:check.status==='single'?`學校的樹木名錄裡，「${species.name}」全校只有 1 株`:`學校的樹木名錄裡沒有「${species.name}」`;}
 function renderSpeciesWarning(species){
   const check=checkNow(species),box=$('species-warning');
   if(!species||check?.status==='ok'){box.hidden=true;return;}
@@ -42,7 +42,7 @@ function renderSpeciesWarning(species){
 function askSpecies(species,thenSave=false){
   saveAfterConfirm=thenSave;const check=species?checkNow(species):null;
   $('species-dialog-text').textContent=check?`${checkMessage(species,check)}，有可能是辨識錯了。`:'選單已包含學校名錄裡的所有喬木。找不到，有可能是辨識錯了，請再辨識一次。如果是灌木或藤本，不用盤查；確定是喬木但選單沒有，請先拍照並找老師確認。';
-  const extra=check?.status==='zone'?(check.zones.length?`學校紀錄有這種樹的區域：${check.zones.map(zoneName).join('、')}。也請檢查責任區有沒有選對。`:'學校的位置圖沒有標出這種樹在哪一區。'):check?.similar.length?`學校有的相近樹種（同屬）：${check.similar.join('、')}。請先比對是不是這些。`:'';
+  const only=check?.status==='zone'&&check.single?'這種樹全校只有 1 株。':'',extra=check?.status==='single'?(check.zones.length?`學校紀錄的位置：${check.zones.map(zoneName).join('、')}。請確認你量的就是那一株。`:'學校的位置圖沒有標出這一株在哪裡。'):check?.status==='zone'?only+(check.zones.length?`學校紀錄有這種樹的區域：${check.zones.map(zoneName).join('、')}。也請檢查責任區有沒有選對。`:'學校的位置圖沒有標出這種樹在哪一區。'):check?.similar.length?`學校有的相近樹種（同屬）：${check.similar.join('、')}。請先比對是不是這些。`:'';
   $('species-dialog-similar').textContent=extra;$('species-dialog-similar').hidden=!extra;
   $('species-keep').hidden=!species;$('species-dialog').showModal();
 }
