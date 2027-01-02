@@ -10487,18 +10487,18 @@
   },
   "G1-2332-3": {
    "id": "G1-2332-3",
-   "species": "黑板樹",
-   "english": "Blackboard Tree",
-   "scientific": "Alstonia scholaris",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "夾竹桃科 Apocynaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產印度至東南亞）",
-     "Introduced, native to India and Southeast Asia"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "葉輪生、枝條分層明顯；過去木材曾用來製作黑板。枝葉折斷會流出白色乳汁。",
-    "en": "Whorled leaves on clearly tiered branches; its wood was once used for blackboards; exudes white latex."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G1",
    "zoneName": "元智一館",
@@ -10512,13 +10512,13 @@
     185
    ],
    "dbh": 58.9,
-   "density": 0.382,
+   "density": 0.448,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 896.8,
-   "carbon": 522.6,
-   "co2": 1916.2,
-   "comparison": 856.7,
+   "agb": 1047.7,
+   "carbon": 610.6,
+   "co2": 2238.9,
+   "comparison": 1004.7,
    "lat": 24.97029037840987,
    "lon": 121.2668548903798,
    "accuracy": 6,
@@ -32687,18 +32687,18 @@
   },
   "G1-2332-1": {
    "id": "G1-2332-1",
-   "species": "臺灣欒樹",
-   "english": "Taiwan Golden-rain Tree",
-   "scientific": "Koelreuteria henryi",
+   "species": "美人樹",
+   "english": "Silk Floss Tree",
+   "scientific": "Ceiba speciosa",
    "type": "闊葉",
    "about": {
-    "family": "無患子科 Sapindaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "臺灣特有種",
-     "Endemic to Taiwan"
+     "外來（原產南美洲）",
+     "Introduced, native to South America"
     ],
-    "zh": "秋季開黃花，接著結粉紅到紅褐色的膨大蒴果，一年中樹冠顏色多變，被稱為「四色樹」。",
-    "en": "Yellow flowers in autumn followed by pink lantern-like capsules; its changing colours earn it the name 'four-colour tree'."
+    "zh": "樹幹綠色、布滿瘤狀尖刺，基部常膨大；秋季開滿粉紅色大花。",
+    "en": "Green trunk studded with thorny knobs, often swollen at the base; masses of pink flowers in autumn."
    },
    "zone": "G1",
    "zoneName": "元智一館",
@@ -32712,13 +32712,13 @@
     180
    ],
    "dbh": 57.3,
-   "density": 0.595,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.392,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 915.5,
-   "carbon": 533.5,
-   "co2": 1956.2,
-   "comparison": 875,
+   "agb": 609.2,
+   "carbon": 355,
+   "co2": 1301.7,
+   "comparison": 576.5,
    "lat": 24.97009911744417,
    "lon": 121.2669231269366,
    "accuracy": 13,
