@@ -10776,18 +10776,18 @@
   },
   "G1-2333-5": {
    "id": "G1-2333-5",
-   "species": "阿勃勒",
-   "english": "Golden Shower Tree",
-   "scientific": "Cassia fistula",
+   "species": "火焰木",
+   "english": "African Tulip Tree",
+   "scientific": "Spathodea campanulata",
    "type": "闊葉",
    "about": {
-    "family": "豆科 Fabaceae",
+    "family": "紫葳科 Bignoniaceae",
     "origin": [
-     "外來（原產印度）",
-     "Introduced, native to India"
+     "外來（原產熱帶非洲）",
+     "Introduced, native to tropical Africa"
     ],
-    "zh": "初夏金黃色花串下垂如雨，又稱「黃金雨」；莢果長圓柱形，可長達數十公分。",
-    "en": "Hanging chains of golden flowers in early summer ('golden shower'); long cylindrical pods."
+    "zh": "花大、橘紅色杯狀，聚生在枝頭像火焰；花苞內含水液。",
+    "en": "Large orange-red cup-shaped flowers cluster at branch tips like flames; buds hold water."
    },
    "zone": "G1",
    "zoneName": "元智一館",
@@ -10801,13 +10801,13 @@
     134
    ],
    "dbh": 42.7,
-   "density": 0.798,
+   "density": 0.351,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 487.9,
-   "carbon": 284.3,
-   "co2": 1042.4,
-   "comparison": 459.2,
+   "agb": 218.9,
+   "carbon": 127.6,
+   "co2": 467.9,
+   "comparison": 202,
    "lat": 24.97028683704638,
    "lon": 121.2661255477083,
    "accuracy": 10,
