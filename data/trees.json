@@ -10528,18 +10528,18 @@
   },
   "G1-2332-5": {
    "id": "G1-2332-5",
-   "species": "黑板樹",
-   "english": "Blackboard Tree",
-   "scientific": "Alstonia scholaris",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "夾竹桃科 Apocynaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產印度至東南亞）",
-     "Introduced, native to India and Southeast Asia"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "葉輪生、枝條分層明顯；過去木材曾用來製作黑板。枝葉折斷會流出白色乳汁。",
-    "en": "Whorled leaves on clearly tiered branches; its wood was once used for blackboards; exudes white latex."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "G1",
    "zoneName": "元智一館",
@@ -10553,13 +10553,13 @@
     145
    ],
    "dbh": 46.2,
-   "density": 0.382,
+   "density": 0.448,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 575.4,
-   "carbon": 335.3,
-   "co2": 1229.4,
-   "comparison": 543.7,
+   "agb": 672.2,
+   "carbon": 391.7,
+   "co2": 1436.2,
+   "comparison": 637.6,
    "lat": 24.97030029540558,
    "lon": 121.2667645422008,
    "accuracy": 6,
