@@ -15182,18 +15182,18 @@
   },
   "G5-2316-1": {
    "id": "G5-2316-1",
-   "species": "羊蹄甲",
-   "english": "Purple Orchid Tree",
-   "scientific": "Bauhinia purpurea",
+   "species": "豔紫荊",
+   "english": "Hong Kong Orchid Tree",
+   "scientific": "Bauhinia × blakeana",
    "type": "闊葉",
    "about": {
     "family": "豆科 Fabaceae",
     "origin": [
-     "外來（原產印度、華南）",
-     "Introduced, native to India and southern China"
+     "雜交種（最早發現於香港）",
+     "Hybrid, first found in Hong Kong"
     ],
-    "zh": "葉先端二裂，像羊的蹄印；秋季開粉紫色花，會結扁長莢果。",
-    "en": "Two-lobed leaves shaped like a goat's hoof; pink-purple flowers in autumn followed by flat pods."
+    "zh": "花大、紫紅色，花期長；通常不結果，是香港的區花。",
+    "en": "Large magenta flowers over a long season; usually sets no fruit; the floral emblem of Hong Kong."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -15207,13 +15207,13 @@
     90
    ],
    "dbh": 28.6,
-   "density": 0.72,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.809,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 346.9,
-   "carbon": 202.2,
-   "co2": 741.4,
-   "comparison": 323.7,
+   "agb": 388.7,
+   "carbon": 226.5,
+   "co2": 830.5,
+   "comparison": 363.8,
    "lat": 24.97108695686492,
    "lon": 121.2680167711563,
    "accuracy": 3,
@@ -15264,18 +15264,18 @@
   },
   "G5-2316-2": {
    "id": "G5-2316-2",
-   "species": "羊蹄甲",
-   "english": "Purple Orchid Tree",
-   "scientific": "Bauhinia purpurea",
+   "species": "豔紫荊",
+   "english": "Hong Kong Orchid Tree",
+   "scientific": "Bauhinia × blakeana",
    "type": "闊葉",
    "about": {
     "family": "豆科 Fabaceae",
     "origin": [
-     "外來（原產印度、華南）",
-     "Introduced, native to India and southern China"
+     "雜交種（最早發現於香港）",
+     "Hybrid, first found in Hong Kong"
     ],
-    "zh": "葉先端二裂，像羊的蹄印；秋季開粉紫色花，會結扁長莢果。",
-    "en": "Two-lobed leaves shaped like a goat's hoof; pink-purple flowers in autumn followed by flat pods."
+    "zh": "花大、紫紅色，花期長；通常不結果，是香港的區花。",
+    "en": "Large magenta flowers over a long season; usually sets no fruit; the floral emblem of Hong Kong."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -15289,13 +15289,13 @@
     96
    ],
    "dbh": 30.6,
-   "density": 0.72,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.809,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 417.3,
-   "carbon": 243.2,
-   "co2": 891.7,
-   "comparison": 391.2,
+   "agb": 467.6,
+   "carbon": 272.5,
+   "co2": 999.2,
+   "comparison": 439.6,
    "lat": 24.97107909390746,
    "lon": 121.2680066918898,
    "accuracy": 4,
@@ -15305,18 +15305,18 @@
   },
   "G5-2316-4": {
    "id": "G5-2316-4",
-   "species": "羊蹄甲",
-   "english": "Purple Orchid Tree",
-   "scientific": "Bauhinia purpurea",
+   "species": "鳳凰木",
+   "english": "Flame Tree",
+   "scientific": "Delonix regia",
    "type": "闊葉",
    "about": {
     "family": "豆科 Fabaceae",
     "origin": [
-     "外來（原產印度、華南）",
-     "Introduced, native to India and southern China"
+     "外來（原產馬達加斯加）",
+     "Introduced, native to Madagascar"
     ],
-    "zh": "葉先端二裂，像羊的蹄印；秋季開粉紫色花，會結扁長莢果。",
-    "en": "Two-lobed leaves shaped like a goat's hoof; pink-purple flowers in autumn followed by flat pods."
+    "zh": "初夏開滿火紅色花朵，葉為細緻的二回羽狀複葉；花期正逢畢業季。",
+    "en": "Covered in flame-red flowers in early summer, just in time for graduation; fine, feathery bipinnate leaves."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -15330,13 +15330,13 @@
     122
    ],
    "dbh": 38.8,
-   "density": 0.72,
+   "density": 0.579,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 583.7,
-   "carbon": 340.2,
-   "co2": 1247.4,
-   "comparison": 551.7,
+   "agb": 471.8,
+   "carbon": 275,
+   "co2": 1008.3,
+   "comparison": 443.7,
    "lat": 24.97110840781593,
    "lon": 121.267970064176,
    "accuracy": 3,
@@ -35358,18 +35358,18 @@
   },
   "G5-2316-3": {
    "id": "G5-2316-3",
-   "species": "羊蹄甲",
-   "english": "Purple Orchid Tree",
-   "scientific": "Bauhinia purpurea",
+   "species": "豔紫荊",
+   "english": "Hong Kong Orchid Tree",
+   "scientific": "Bauhinia × blakeana",
    "type": "闊葉",
    "about": {
     "family": "豆科 Fabaceae",
     "origin": [
-     "外來（原產印度、華南）",
-     "Introduced, native to India and southern China"
+     "雜交種（最早發現於香港）",
+     "Hybrid, first found in Hong Kong"
     ],
-    "zh": "葉先端二裂，像羊的蹄印；秋季開粉紫色花，會結扁長莢果。",
-    "en": "Two-lobed leaves shaped like a goat's hoof; pink-purple flowers in autumn followed by flat pods."
+    "zh": "花大、紫紅色，花期長；通常不結果，是香港的區花。",
+    "en": "Large magenta flowers over a long season; usually sets no fruit; the floral emblem of Hong Kong."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -35383,13 +35383,13 @@
     114.5
    ],
    "dbh": 36.4,
-   "density": 0.72,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.809,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 363.8,
-   "carbon": 212,
-   "co2": 777.3,
-   "comparison": 339.9,
+   "agb": 407.6,
+   "carbon": 237.5,
+   "co2": 870.8,
+   "comparison": 381.9,
    "lat": 24.97107272,
    "lon": 121.2679944,
    "accuracy": 4,
@@ -35399,18 +35399,18 @@
   },
   "G5-2316-5": {
    "id": "G5-2316-5",
-   "species": "羊蹄甲",
-   "english": "Purple Orchid Tree",
-   "scientific": "Bauhinia purpurea",
+   "species": "豔紫荊",
+   "english": "Hong Kong Orchid Tree",
+   "scientific": "Bauhinia × blakeana",
    "type": "闊葉",
    "about": {
     "family": "豆科 Fabaceae",
     "origin": [
-     "外來（原產印度、華南）",
-     "Introduced, native to India and southern China"
+     "雜交種（最早發現於香港）",
+     "Hybrid, first found in Hong Kong"
     ],
-    "zh": "葉先端二裂，像羊的蹄印；秋季開粉紫色花，會結扁長莢果。",
-    "en": "Two-lobed leaves shaped like a goat's hoof; pink-purple flowers in autumn followed by flat pods."
+    "zh": "花大、紫紅色，花期長；通常不結果，是香港的區花。",
+    "en": "Large magenta flowers over a long season; usually sets no fruit; the floral emblem of Hong Kong."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -35424,13 +35424,13 @@
     139
    ],
    "dbh": 44.2,
-   "density": 0.72,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.809,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 494.4,
-   "carbon": 288.2,
-   "co2": 1056.7,
-   "comparison": 465.4,
+   "agb": 553.9,
+   "carbon": 322.8,
+   "co2": 1183.6,
+   "comparison": 522.9,
    "lat": 24.97112826887734,
    "lon": 121.2679243768551,
    "accuracy": 3,
