@@ -7034,18 +7034,18 @@
   },
   "BQ-2543-3": {
    "id": "BQ-2543-3",
-   "species": "樟樹",
-   "english": "Camphor Tree",
-   "scientific": "Camphora officinarum",
+   "species": "茄苳",
+   "english": "Bishop Wood",
+   "scientific": "Bischofia javanica",
    "type": "闊葉",
    "about": {
-    "family": "樟科 Lauraceae",
+    "family": "葉下珠科 Phyllanthaceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
-    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
+    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
+    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -7059,13 +7059,13 @@
     88
    ],
    "dbh": 28,
-   "density": 0.487,
+   "density": 0.602,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 165.4,
-   "carbon": 96.4,
-   "co2": 353.5,
-   "comparison": 151.6,
+   "agb": 203.4,
+   "carbon": 118.5,
+   "co2": 434.5,
+   "comparison": 187.4,
    "lat": 24.96820403656207,
    "lon": 121.268751510199,
    "accuracy": 2,
@@ -7198,18 +7198,18 @@
   },
   "BQ-2543-7": {
    "id": "BQ-2543-7",
-   "species": "茄苳",
-   "english": "Bishop Wood",
-   "scientific": "Bischofia javanica",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "葉下珠科 Phyllanthaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
-    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -7223,13 +7223,13 @@
     127
    ],
    "dbh": 40.4,
-   "density": 0.602,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 782.7,
-   "carbon": 456.1,
-   "co2": 1672.4,
-   "comparison": 745.2,
+   "agb": 636.4,
+   "carbon": 370.9,
+   "co2": 1360,
+   "comparison": 602.8,
    "lat": 24.96814680109049,
    "lon": 121.2684275028395,
    "accuracy": 13,
