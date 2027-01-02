@@ -23308,18 +23308,18 @@
   },
   "YZ-2525-5": {
    "id": "YZ-2525-5",
-   "species": "黑板樹",
-   "english": "Blackboard Tree",
-   "scientific": "Alstonia scholaris",
+   "species": "鳳凰木",
+   "english": "Flame Tree",
+   "scientific": "Delonix regia",
    "type": "闊葉",
    "about": {
-    "family": "夾竹桃科 Apocynaceae",
+    "family": "豆科 Fabaceae",
     "origin": [
-     "外來（原產印度至東南亞）",
-     "Introduced, native to India and Southeast Asia"
+     "外來（原產馬達加斯加）",
+     "Introduced, native to Madagascar"
     ],
-    "zh": "葉輪生、枝條分層明顯；過去木材曾用來製作黑板。枝葉折斷會流出白色乳汁。",
-    "en": "Whorled leaves on clearly tiered branches; its wood was once used for blackboards; exudes white latex."
+    "zh": "初夏開滿火紅色花朵，葉為細緻的二回羽狀複葉；花期正逢畢業季。",
+    "en": "Covered in flame-red flowers in early summer, just in time for graduation; fine, feathery bipinnate leaves."
    },
    "zone": "YZ",
    "zoneName": "元智花園",
@@ -23333,13 +23333,13 @@
     67
    ],
    "dbh": 21.3,
-   "density": 0.382,
+   "density": 0.579,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 52.5,
-   "carbon": 30.6,
-   "co2": 112.2,
-   "comparison": 46.8,
+   "agb": 78.8,
+   "carbon": 45.9,
+   "co2": 168.3,
+   "comparison": 70.9,
    "lat": 24.96773146812427,
    "lon": 121.2662724561662,
    "accuracy": 2,
@@ -36224,18 +36224,18 @@
   },
   "YX-2512-4": {
    "id": "YX-2512-4",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "YX",
    "zoneName": "有庠花園",
@@ -36250,13 +36250,13 @@
     76
    ],
    "dbh": 37.7,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 263.2,
-   "carbon": 153.4,
-   "co2": 562.5,
-   "comparison": 244,
+   "agb": 291.9,
+   "carbon": 170.1,
+   "co2": 623.7,
+   "comparison": 271.3,
    "lat": 24.96839411734248,
    "lon": 121.2661641844843,
    "accuracy": 3,
