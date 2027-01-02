@@ -251,18 +251,18 @@
   },
   "G7-2342-15": {
    "id": "G7-2342-15",
-   "species": "榕樹",
-   "english": "Chinese Banyan",
-   "scientific": "Ficus microcarpa",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "桑科 Moraceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
-    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -276,13 +276,13 @@
     120
    ],
    "dbh": 38.2,
-   "density": 0.41,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.487,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 380.9,
-   "carbon": 222,
-   "co2": 814,
-   "comparison": 356.3,
+   "agb": 450.6,
+   "carbon": 262.6,
+   "co2": 962.9,
+   "comparison": 423.2,
    "lat": 24.967905880895913,
    "lon": 121.26639227898053,
    "accuracy": 5,
@@ -292,18 +292,18 @@
   },
   "G7-2342-17": {
    "id": "G7-2342-17",
-   "species": "榕樹",
-   "english": "Chinese Banyan",
-   "scientific": "Ficus microcarpa",
+   "species": "鳳凰木",
+   "english": "Flame Tree",
+   "scientific": "Delonix regia",
    "type": "闊葉",
    "about": {
-    "family": "桑科 Moraceae",
+    "family": "豆科 Fabaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產馬達加斯加）",
+     "Introduced, native to Madagascar"
     ],
-    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
-    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+    "zh": "初夏開滿火紅色花朵，葉為細緻的二回羽狀複葉；花期正逢畢業季。",
+    "en": "Covered in flame-red flowers in early summer, just in time for graduation; fine, feathery bipinnate leaves."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -319,13 +319,13 @@
     140
    ],
    "dbh": 56,
-   "density": 0.41,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.579,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 507.2,
-   "carbon": 295.6,
-   "co2": 1083.9,
-   "comparison": 477.7,
+   "agb": 710.3,
+   "carbon": 414,
+   "co2": 1518,
+   "comparison": 674.7,
    "lat": 24.967862189202148,
    "lon": 121.26645621239977,
    "accuracy": 6,
@@ -335,18 +335,18 @@
   },
   "G7-2342-18": {
    "id": "G7-2342-18",
-   "species": "榕樹",
-   "english": "Chinese Banyan",
-   "scientific": "Ficus microcarpa",
+   "species": "茄苳",
+   "english": "Bishop Wood",
+   "scientific": "Bischofia javanica",
    "type": "闊葉",
    "about": {
-    "family": "桑科 Moraceae",
+    "family": "葉下珠科 Phyllanthaceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
-    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
+    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -360,13 +360,13 @@
     117
    ],
    "dbh": 37.2,
-   "density": 0.41,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.602,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 319.4,
-   "carbon": 186.2,
-   "co2": 682.7,
-   "comparison": 297.5,
+   "agb": 464.7,
+   "carbon": 270.8,
+   "co2": 992.9,
+   "comparison": 436.8,
    "lat": 24.9678336444609,
    "lon": 121.26647769935842,
    "accuracy": 5,
