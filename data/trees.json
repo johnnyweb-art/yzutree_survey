@@ -22856,18 +22856,18 @@
   },
   "WQ-2542-5": {
    "id": "WQ-2542-5",
-   "species": "白玉蘭",
-   "english": "White Champaca",
-   "scientific": "Magnolia × alba",
+   "species": "茄苳",
+   "english": "Bishop Wood",
+   "scientific": "Bischofia javanica",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "葉下珠科 Phyllanthaceae",
     "origin": [
-     "栽培雜交種",
-     "Cultivated hybrid"
+     "臺灣原生",
+     "Native to Taiwan"
     ],
-    "zh": "花白色、花瓣細長，香氣濃郁，常被串成花串販售。",
-    "en": "Slender white flowers with a strong sweet scent, often sold strung as garlands."
+    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
+    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -22881,13 +22881,13 @@
     75
    ],
    "dbh": 23.9,
-   "density": 0.496,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.602,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 122.1,
-   "carbon": 71.2,
-   "co2": 261.1,
-   "comparison": 111,
+   "agb": 147.5,
+   "carbon": 86,
+   "co2": 315.3,
+   "comparison": 134.8,
    "lat": 24.96744948867484,
    "lon": 121.2666800323181,
    "accuracy": 3,
