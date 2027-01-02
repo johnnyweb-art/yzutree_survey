@@ -9993,18 +9993,18 @@
   },
   "G1-2311-1": {
    "id": "G1-2311-1",
-   "species": "羊蹄甲",
-   "english": "Purple Orchid Tree",
-   "scientific": "Bauhinia purpurea",
+   "species": "豔紫荊",
+   "english": "Hong Kong Orchid Tree",
+   "scientific": "Bauhinia × blakeana",
    "type": "闊葉",
    "about": {
     "family": "豆科 Fabaceae",
     "origin": [
-     "外來（原產印度、華南）",
-     "Introduced, native to India and southern China"
+     "雜交種（最早發現於香港）",
+     "Hybrid, first found in Hong Kong"
     ],
-    "zh": "葉先端二裂，像羊的蹄印；秋季開粉紫色花，會結扁長莢果。",
-    "en": "Two-lobed leaves shaped like a goat's hoof; pink-purple flowers in autumn followed by flat pods."
+    "zh": "花大、紫紅色，花期長；通常不結果，是香港的區花。",
+    "en": "Large magenta flowers over a long season; usually sets no fruit; the floral emblem of Hong Kong."
    },
    "zone": "G1",
    "zoneName": "元智一館",
@@ -10018,13 +10018,13 @@
     100
    ],
    "dbh": 31.8,
-   "density": 0.72,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.809,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 209.1,
-   "carbon": 121.9,
-   "co2": 447,
-   "comparison": 192.7,
+   "agb": 234.3,
+   "carbon": 136.5,
+   "co2": 500.5,
+   "comparison": 216.5,
    "lat": 24.97085064900805,
    "lon": 121.266959735035,
    "accuracy": 4,
@@ -10034,18 +10034,18 @@
   },
   "G1-2311-2": {
    "id": "G1-2311-2",
-   "species": "羊蹄甲",
-   "english": "Purple Orchid Tree",
-   "scientific": "Bauhinia purpurea",
+   "species": "豔紫荊",
+   "english": "Hong Kong Orchid Tree",
+   "scientific": "Bauhinia × blakeana",
    "type": "闊葉",
    "about": {
     "family": "豆科 Fabaceae",
     "origin": [
-     "外來（原產印度、華南）",
-     "Introduced, native to India and southern China"
+     "雜交種（最早發現於香港）",
+     "Hybrid, first found in Hong Kong"
     ],
-    "zh": "葉先端二裂，像羊的蹄印；秋季開粉紫色花，會結扁長莢果。",
-    "en": "Two-lobed leaves shaped like a goat's hoof; pink-purple flowers in autumn followed by flat pods."
+    "zh": "花大、紫紅色，花期長；通常不結果，是香港的區花。",
+    "en": "Large magenta flowers over a long season; usually sets no fruit; the floral emblem of Hong Kong."
    },
    "zone": "G1",
    "zoneName": "元智一館",
@@ -10059,13 +10059,13 @@
     123
    ],
    "dbh": 39.2,
-   "density": 0.72,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.809,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 385.2,
-   "carbon": 224.5,
-   "co2": 823.2,
-   "comparison": 360.4,
+   "agb": 431.6,
+   "carbon": 251.5,
+   "co2": 922.2,
+   "comparison": 405,
    "lat": 24.97083042569901,
    "lon": 121.2669153929027,
    "accuracy": 3,
@@ -10075,18 +10075,18 @@
   },
   "G1-2311-3": {
    "id": "G1-2311-3",
-   "species": "羊蹄甲",
-   "english": "Purple Orchid Tree",
-   "scientific": "Bauhinia purpurea",
+   "species": "豔紫荊",
+   "english": "Hong Kong Orchid Tree",
+   "scientific": "Bauhinia × blakeana",
    "type": "闊葉",
    "about": {
     "family": "豆科 Fabaceae",
     "origin": [
-     "外來（原產印度、華南）",
-     "Introduced, native to India and southern China"
+     "雜交種（最早發現於香港）",
+     "Hybrid, first found in Hong Kong"
     ],
-    "zh": "葉先端二裂，像羊的蹄印；秋季開粉紫色花，會結扁長莢果。",
-    "en": "Two-lobed leaves shaped like a goat's hoof; pink-purple flowers in autumn followed by flat pods."
+    "zh": "花大、紫紅色，花期長；通常不結果，是香港的區花。",
+    "en": "Large magenta flowers over a long season; usually sets no fruit; the floral emblem of Hong Kong."
    },
    "zone": "G1",
    "zoneName": "元智一館",
@@ -10100,13 +10100,13 @@
     66
    ],
    "dbh": 21,
-   "density": 0.72,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.809,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 82.5,
-   "carbon": 48.1,
-   "co2": 176.4,
-   "comparison": 74.3,
+   "agb": 92.5,
+   "carbon": 53.9,
+   "co2": 197.6,
+   "comparison": 83.5,
    "lat": 24.97079623091469,
    "lon": 121.2668527951151,
    "accuracy": 4,
