@@ -22773,18 +22773,18 @@
   },
   "WQ-2542-2": {
    "id": "WQ-2542-2",
-   "species": "白玉蘭",
-   "english": "White Champaca",
-   "scientific": "Magnolia × alba",
+   "species": "茄苳",
+   "english": "Bishop Wood",
+   "scientific": "Bischofia javanica",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "葉下珠科 Phyllanthaceae",
     "origin": [
-     "栽培雜交種",
-     "Cultivated hybrid"
+     "臺灣原生",
+     "Native to Taiwan"
     ],
-    "zh": "花白色、花瓣細長，香氣濃郁，常被串成花串販售。",
-    "en": "Slender white flowers with a strong sweet scent, often sold strung as garlands."
+    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
+    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -22798,13 +22798,13 @@
     44
    ],
    "dbh": 14,
-   "density": 0.496,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.602,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 47.9,
-   "carbon": 27.9,
-   "co2": 102.3,
-   "comparison": 42.6,
+   "agb": 57.8,
+   "carbon": 33.7,
+   "co2": 123.6,
+   "comparison": 51.6,
    "lat": 24.96748900231207,
    "lon": 121.2667709197547,
    "accuracy": 3,
@@ -22939,18 +22939,18 @@
   },
   "WQ-2546-1": {
    "id": "WQ-2546-1",
-   "species": "白玉蘭",
-   "english": "White Champaca",
-   "scientific": "Magnolia × alba",
+   "species": "小葉欖仁",
+   "english": "Madagascar Almond",
+   "scientific": "Terminalia mantaly",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "使君子科 Combretaceae",
     "origin": [
-     "栽培雜交種",
-     "Cultivated hybrid"
+     "外來（原產馬達加斯加）",
+     "Introduced, native to Madagascar"
     ],
-    "zh": "花白色、花瓣細長，香氣濃郁，常被串成花串販售。",
-    "en": "Slender white flowers with a strong sweet scent, often sold strung as garlands."
+    "zh": "側枝輪生、一層層水平展開，樹形像寶塔；冬季短暫落葉。",
+    "en": "Branches spread horizontally in neat tiers, giving a pagoda shape; briefly leafless in winter."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -22964,13 +22964,13 @@
     137
    ],
    "dbh": 43.6,
-   "density": 0.496,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.569,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 825.6,
-   "carbon": 481.1,
-   "co2": 1764,
-   "comparison": 787.1,
+   "agb": 944,
+   "carbon": 550.2,
+   "co2": 2017.4,
+   "comparison": 902.9,
    "lat": 24.96758316559783,
    "lon": 121.266631090849,
    "accuracy": 3,
@@ -36099,18 +36099,18 @@
   },
   "WQ-2542-4": {
    "id": "WQ-2542-4",
-   "species": "白玉蘭",
-   "english": "White Champaca",
-   "scientific": "Magnolia × alba",
+   "species": "小葉欖仁",
+   "english": "Madagascar Almond",
+   "scientific": "Terminalia mantaly",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "使君子科 Combretaceae",
     "origin": [
-     "栽培雜交種",
-     "Cultivated hybrid"
+     "外來（原產馬達加斯加）",
+     "Introduced, native to Madagascar"
     ],
-    "zh": "花白色、花瓣細長，香氣濃郁，常被串成花串販售。",
-    "en": "Slender white flowers with a strong sweet scent, often sold strung as garlands."
+    "zh": "側枝輪生、一層層水平展開，樹形像寶塔；冬季短暫落葉。",
+    "en": "Branches spread horizontally in neat tiers, giving a pagoda shape; briefly leafless in winter."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -36124,13 +36124,13 @@
     150
    ],
    "dbh": 47.7,
-   "density": 0.496,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.569,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 890.1,
-   "carbon": 518.7,
-   "co2": 1901.9,
-   "comparison": 850.2,
+   "agb": 1017.8,
+   "carbon": 593.2,
+   "co2": 2175.1,
+   "comparison": 975.3,
    "lat": 24.96767274414665,
    "lon": 121.2667158292438,
    "accuracy": 3,
