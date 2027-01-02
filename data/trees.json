@@ -26440,18 +26440,18 @@
   },
   "G3-2527-11": {
    "id": "G3-2527-11",
-   "species": "榕樹",
-   "english": "Chinese Banyan",
-   "scientific": "Ficus microcarpa",
+   "species": "鳳凰木",
+   "english": "Flame Tree",
+   "scientific": "Delonix regia",
    "type": "闊葉",
    "about": {
-    "family": "桑科 Moraceae",
+    "family": "豆科 Fabaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "外來（原產馬達加斯加）",
+     "Introduced, native to Madagascar"
     ],
-    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
-    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+    "zh": "初夏開滿火紅色花朵，葉為細緻的二回羽狀複葉；花期正逢畢業季。",
+    "en": "Covered in flame-red flowers in early summer, just in time for graduation; fine, feathery bipinnate leaves."
    },
    "zone": "G3",
    "zoneName": "元智三館",
@@ -26465,13 +26465,13 @@
     350
    ],
    "dbh": 111.4,
-   "density": 0.41,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.579,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 2974.5,
-   "carbon": 1733.5,
-   "co2": 6356.2,
-   "comparison": 2926.5,
+   "agb": 4165.9,
+   "carbon": 2427.9,
+   "co2": 8902.3,
+   "comparison": 4132.8,
    "lat": 24.96989687596735,
    "lon": 121.2661317080218,
    "accuracy": 3,
