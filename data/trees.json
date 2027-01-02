@@ -14104,18 +14104,18 @@
   },
   "G5-2320-5": {
    "id": "G5-2320-5",
-   "species": "樟樹",
-   "english": "Camphor Tree",
-   "scientific": "Camphora officinarum",
+   "species": "豔紫荊",
+   "english": "Hong Kong Orchid Tree",
+   "scientific": "Bauhinia × blakeana",
    "type": "闊葉",
    "about": {
-    "family": "樟科 Lauraceae",
+    "family": "豆科 Fabaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "雜交種（最早發現於香港）",
+     "Hybrid, first found in Hong Kong"
     ],
-    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
-    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
+    "zh": "花大、紫紅色，花期長；通常不結果，是香港的區花。",
+    "en": "Large magenta flowers over a long season; usually sets no fruit; the floral emblem of Hong Kong."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -14129,13 +14129,13 @@
     103
    ],
    "dbh": 32.8,
-   "density": 0.487,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.809,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 208.3,
-   "carbon": 121.4,
-   "co2": 445.1,
-   "comparison": 192,
+   "agb": 341.9,
+   "carbon": 199.3,
+   "co2": 730.8,
+   "comparison": 319,
    "lat": 24.9708177197194,
    "lon": 121.268588411361,
    "accuracy": 12,
@@ -14145,18 +14145,18 @@
   },
   "G5-2320-6": {
    "id": "G5-2320-6",
-   "species": "樟樹",
-   "english": "Camphor Tree",
-   "scientific": "Camphora officinarum",
+   "species": "豔紫荊",
+   "english": "Hong Kong Orchid Tree",
+   "scientific": "Bauhinia × blakeana",
    "type": "闊葉",
    "about": {
-    "family": "樟科 Lauraceae",
+    "family": "豆科 Fabaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "雜交種（最早發現於香港）",
+     "Hybrid, first found in Hong Kong"
     ],
-    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
-    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
+    "zh": "花大、紫紅色，花期長；通常不結果，是香港的區花。",
+    "en": "Large magenta flowers over a long season; usually sets no fruit; the floral emblem of Hong Kong."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -14170,13 +14170,13 @@
     150
    ],
    "dbh": 47.7,
-   "density": 0.487,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.809,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 1012.5,
-   "carbon": 590.1,
-   "co2": 2163.7,
-   "comparison": 970.1,
+   "agb": 1661.6,
+   "carbon": 968.4,
+   "co2": 3550.8,
+   "comparison": 1611.5,
    "lat": 24.97085983985557,
    "lon": 121.2685966261948,
    "accuracy": 5,
@@ -31987,18 +31987,18 @@
   },
   "G5-2320-1": {
    "id": "G5-2320-1",
-   "species": "樟樹",
-   "english": "Camphor Tree",
-   "scientific": "Camphora officinarum",
+   "species": "豔紫荊",
+   "english": "Hong Kong Orchid Tree",
+   "scientific": "Bauhinia × blakeana",
    "type": "闊葉",
    "about": {
-    "family": "樟科 Lauraceae",
+    "family": "豆科 Fabaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "雜交種（最早發現於香港）",
+     "Hybrid, first found in Hong Kong"
     ],
-    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
-    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
+    "zh": "花大、紫紅色，花期長；通常不結果，是香港的區花。",
+    "en": "Large magenta flowers over a long season; usually sets no fruit; the floral emblem of Hong Kong."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -32012,13 +32012,13 @@
     107
    ],
    "dbh": 34.1,
-   "density": 0.487,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.809,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 258.2,
-   "carbon": 150.5,
-   "co2": 551.8,
-   "comparison": 239.2,
+   "agb": 423.8,
+   "carbon": 247,
+   "co2": 905.7,
+   "comparison": 397.4,
    "lat": 24.9708811347087,
    "lon": 121.2686036848928,
    "accuracy": 10,
