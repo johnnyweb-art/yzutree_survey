@@ -4776,18 +4776,18 @@
   },
   "BQ-2517-5": {
    "id": "BQ-2517-5",
-   "species": "茄苳",
-   "english": "Bishop Wood",
-   "scientific": "Bischofia javanica",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "葉下珠科 Phyllanthaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
-    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -4801,13 +4801,13 @@
     72
    ],
    "dbh": 22.9,
-   "density": 0.602,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 68.1,
-   "carbon": 39.7,
-   "co2": 145.6,
-   "comparison": 61.1,
+   "agb": 55.4,
+   "carbon": 32.3,
+   "co2": 118.4,
+   "comparison": 49.4,
    "lat": 24.96856514528389,
    "lon": 121.2688436868861,
    "accuracy": 3,
@@ -32728,18 +32728,18 @@
   },
   "BQ-2517-6": {
    "id": "BQ-2517-6",
-   "species": "茄苳",
-   "english": "Bishop Wood",
-   "scientific": "Bischofia javanica",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "葉下珠科 Phyllanthaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
-    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -32753,13 +32753,13 @@
     42
    ],
    "dbh": 13.4,
-   "density": 0.602,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 39.2,
-   "carbon": 22.8,
-   "co2": 83.6,
-   "comparison": 34.7,
+   "agb": 31.9,
+   "carbon": 18.6,
+   "co2": 68.2,
+   "comparison": 28,
    "lat": 24.96850344431916,
    "lon": 121.2688455155529,
    "accuracy": 3,
@@ -32769,18 +32769,18 @@
   },
   "BQ-2517-8": {
    "id": "BQ-2517-8",
-   "species": "茄苳",
-   "english": "Bishop Wood",
-   "scientific": "Bischofia javanica",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "葉下珠科 Phyllanthaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
-    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -32794,13 +32794,13 @@
     78
    ],
    "dbh": 24.8,
-   "density": 0.602,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 156.5,
-   "carbon": 91.2,
-   "co2": 334.4,
-   "comparison": 143.2,
+   "agb": 127.3,
+   "carbon": 74.2,
+   "co2": 272.1,
+   "comparison": 115.9,
    "lat": 24.96840213068431,
    "lon": 121.2688104730252,
    "accuracy": 3,
@@ -32810,18 +32810,18 @@
   },
   "BQ-2517-9": {
    "id": "BQ-2517-9",
-   "species": "茄苳",
-   "english": "Bishop Wood",
-   "scientific": "Bischofia javanica",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "葉下珠科 Phyllanthaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
-    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -32835,13 +32835,13 @@
     20
    ],
    "dbh": 6.4,
-   "density": 0.602,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 8.5,
-   "carbon": 4.9,
-   "co2": 18,
-   "comparison": 7.3,
+   "agb": 6.9,
+   "carbon": 4,
+   "co2": 14.7,
+   "comparison": 5.9,
    "lat": 24.96832460896178,
    "lon": 121.2687845673204,
    "accuracy": 3,
