@@ -4612,18 +4612,18 @@
   },
   "BQ-2511-9": {
    "id": "BQ-2511-9",
-   "species": "青剛櫟",
-   "english": "Ring-cupped Oak",
-   "scientific": "Quercus glauca",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "殼斗科 Fagaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "葉背灰白、上半部有鋸齒；橡實的殼斗有一圈圈環紋，是松鼠與鳥類的食物。",
-    "en": "Leaves grey underneath and toothed near the tip; acorns sit in ringed cups and feed squirrels and birds."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -4637,13 +4637,13 @@
     41
    ],
    "dbh": 13.1,
-   "density": 0.733,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 32.7,
-   "carbon": 19,
-   "co2": 69.7,
-   "comparison": 28.8,
+   "agb": 22,
+   "carbon": 12.8,
+   "co2": 46.9,
+   "comparison": 19.1,
    "lat": 24.96794418841264,
    "lon": 121.2682285319746,
    "accuracy": 2,
