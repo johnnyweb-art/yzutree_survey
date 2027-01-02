@@ -4815,47 +4815,6 @@
    "inat": "",
    "heightMethod": "Excel 填寫（手機估測）"
   },
-  "BQ-2517-7": {
-   "id": "BQ-2517-7",
-   "species": "茄苳",
-   "english": "Bishop Wood",
-   "scientific": "Bischofia javanica",
-   "type": "闊葉",
-   "about": {
-    "family": "葉下珠科 Phyllanthaceae",
-    "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
-    ],
-    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
-    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
-   },
-   "zone": "BQ",
-   "zoneName": "棒球場",
-   "date": "2026-11-11",
-   "health": "良",
-   "recorder": "邱榆晴",
-   "height": 3.4,
-   "crownEW": 5.2,
-   "crownNS": 2.7,
-   "circumferences": [
-    45
-   ],
-   "dbh": 14.3,
-   "density": 0.602,
-   "densitySource": "文獻密度（種階層）",
-   "excluded": false,
-   "agb": 24.4,
-   "carbon": 14.2,
-   "co2": 52.1,
-   "comparison": 21.3,
-   "lat": 24.96846032032021,
-   "lon": 121.2688907216214,
-   "accuracy": 4,
-   "identification": "L0",
-   "inat": "",
-   "heightMethod": "手機感測器／鏡頭高度推距離"
-  },
   "BQ-2647-8": {
    "id": "BQ-2647-8",
    "species": "榕樹",
