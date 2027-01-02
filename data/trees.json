@@ -14163,26 +14163,26 @@
    "date": "2026-11-12",
    "health": "良",
    "recorder": "莊鈞媛",
-   "height": 17.2,
+   "height": 8.5,
    "crownEW": 9.8,
    "crownNS": 7.9,
    "circumferences": [
-    150
+    76
    ],
-   "dbh": 47.7,
+   "dbh": 24.2,
    "density": 0.809,
    "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 1661.6,
-   "carbon": 968.4,
-   "co2": 3550.8,
-   "comparison": 1611.5,
+   "agb": 222.1,
+   "carbon": 129.4,
+   "co2": 474.5,
+   "comparison": 205,
    "lat": 24.97085983985557,
    "lon": 121.2685966261948,
    "accuracy": 5,
    "identification": "L0",
    "inat": "",
-   "heightMethod": "Excel 填寫（手機估測）"
+   "heightMethod": "現場實測（2027-01-02）"
   },
   "G5-2320-7": {
    "id": "G5-2320-7",
