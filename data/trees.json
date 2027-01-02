@@ -8062,18 +8062,18 @@
   },
   "WQ-2533-4": {
    "id": "WQ-2533-4",
-   "species": "小葉欖仁",
-   "english": "Madagascar Almond",
-   "scientific": "Terminalia mantaly",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "使君子科 Combretaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產馬達加斯加）",
-     "Introduced, native to Madagascar"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "側枝輪生、一層層水平展開，樹形像寶塔；冬季短暫落葉。",
-    "en": "Branches spread horizontally in neat tiers, giving a pagoda shape; briefly leafless in winter."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -8087,13 +8087,13 @@
     92
    ],
    "dbh": 29.3,
-   "density": 0.569,
+   "density": 0.448,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 205.1,
-   "carbon": 119.5,
-   "co2": 438.2,
-   "comparison": 189,
+   "agb": 162.4,
+   "carbon": 94.7,
+   "co2": 347.2,
+   "comparison": 148.8,
    "lat": 24.96750705041388,
    "lon": 121.2680623102181,
    "accuracy": 4,
@@ -8103,18 +8103,18 @@
   },
   "WQ-2533-5": {
    "id": "WQ-2533-5",
-   "species": "小葉欖仁",
-   "english": "Madagascar Almond",
-   "scientific": "Terminalia mantaly",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "使君子科 Combretaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產馬達加斯加）",
-     "Introduced, native to Madagascar"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "側枝輪生、一層層水平展開，樹形像寶塔；冬季短暫落葉。",
-    "en": "Branches spread horizontally in neat tiers, giving a pagoda shape; briefly leafless in winter."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -8128,13 +8128,13 @@
     86
    ],
    "dbh": 27.4,
-   "density": 0.569,
+   "density": 0.448,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 193.8,
-   "carbon": 112.9,
-   "co2": 414,
-   "comparison": 178.3,
+   "agb": 153.5,
+   "carbon": 89.4,
+   "co2": 327.8,
+   "comparison": 140.4,
    "lat": 24.96752192235715,
    "lon": 121.2680242463894,
    "accuracy": 4,
@@ -34660,18 +34660,18 @@
   },
   "WQ-2507-2": {
    "id": "WQ-2507-2",
-   "species": "小葉欖仁",
-   "english": "Madagascar Almond",
-   "scientific": "Terminalia mantaly",
+   "species": "掌葉蘋婆",
+   "english": "Wild Almond",
+   "scientific": "Sterculia foetida",
    "type": "闊葉",
    "about": {
-    "family": "使君子科 Combretaceae",
+    "family": "錦葵科 Malvaceae",
     "origin": [
-     "外來（原產馬達加斯加）",
-     "Introduced, native to Madagascar"
+     "外來（原產熱帶亞洲、非洲、澳洲）",
+     "Introduced, native to the Old World tropics"
     ],
-    "zh": "側枝輪生、一層層水平展開，樹形像寶塔；冬季短暫落葉。",
-    "en": "Branches spread horizontally in neat tiers, giving a pagoda shape; briefly leafless in winter."
+    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
+    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -34685,13 +34685,13 @@
     127.5
    ],
    "dbh": 40.6,
-   "density": 0.569,
+   "density": 0.448,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 407.6,
-   "carbon": 237.5,
-   "co2": 870.8,
-   "comparison": 381.9,
+   "agb": 322.8,
+   "carbon": 188.1,
+   "co2": 689.7,
+   "comparison": 300.7,
    "lat": 24.9675267,
    "lon": 121.267966,
    "accuracy": 3,
