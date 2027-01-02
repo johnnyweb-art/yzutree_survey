@@ -22980,18 +22980,18 @@
   },
   "WQ-2546-3": {
    "id": "WQ-2546-3",
-   "species": "白玉蘭",
-   "english": "White Champaca",
-   "scientific": "Magnolia × alba",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
-     "栽培雜交種",
-     "Cultivated hybrid"
+     "臺灣原生",
+     "Native to Taiwan"
     ],
-    "zh": "花白色、花瓣細長，香氣濃郁，常被串成花串販售。",
-    "en": "Slender white flowers with a strong sweet scent, often sold strung as garlands."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -23005,13 +23005,13 @@
     140
    ],
    "dbh": 44.6,
-   "density": 0.496,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.487,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 584.4,
-   "carbon": 340.6,
-   "co2": 1248.9,
-   "comparison": 552.4,
+   "agb": 574,
+   "carbon": 334.5,
+   "co2": 1226.5,
+   "comparison": 542.4,
    "lat": 24.96769863648803,
    "lon": 121.2666993309942,
    "accuracy": 4,
@@ -23062,18 +23062,18 @@
   },
   "WQ-2546-5": {
    "id": "WQ-2546-5",
-   "species": "白玉蘭",
-   "english": "White Champaca",
-   "scientific": "Magnolia × alba",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
-     "栽培雜交種",
-     "Cultivated hybrid"
+     "臺灣原生",
+     "Native to Taiwan"
     ],
-    "zh": "花白色、花瓣細長，香氣濃郁，常被串成花串販售。",
-    "en": "Slender white flowers with a strong sweet scent, often sold strung as garlands."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -23087,13 +23087,13 @@
     83
    ],
    "dbh": 26.4,
-   "density": 0.496,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.487,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 275,
-   "carbon": 160.3,
-   "co2": 587.8,
-   "comparison": 255.1,
+   "agb": 270.1,
+   "carbon": 157.4,
+   "co2": 577.1,
+   "comparison": 250.5,
    "lat": 24.96772799203842,
    "lon": 121.2666732348704,
    "accuracy": 2,
@@ -23103,18 +23103,18 @@
   },
   "WQ-2546-6": {
    "id": "WQ-2546-6",
-   "species": "白玉蘭",
-   "english": "White Champaca",
-   "scientific": "Magnolia × alba",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
-     "栽培雜交種",
-     "Cultivated hybrid"
+     "臺灣原生",
+     "Native to Taiwan"
     ],
-    "zh": "花白色、花瓣細長，香氣濃郁，常被串成花串販售。",
-    "en": "Slender white flowers with a strong sweet scent, often sold strung as garlands."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -23128,13 +23128,13 @@
     132
    ],
    "dbh": 42,
-   "density": 0.496,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.487,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 482.8,
-   "carbon": 281.4,
-   "co2": 1031.8,
-   "comparison": 454.3,
+   "agb": 474.3,
+   "carbon": 276.4,
+   "co2": 1013.5,
+   "comparison": 446,
    "lat": 24.96775409578241,
    "lon": 121.2666143562129,
    "accuracy": 3,
@@ -36140,18 +36140,18 @@
   },
   "WQ-2546-2": {
    "id": "WQ-2546-2",
-   "species": "白玉蘭",
-   "english": "White Champaca",
-   "scientific": "Magnolia × alba",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
-     "栽培雜交種",
-     "Cultivated hybrid"
+     "臺灣原生",
+     "Native to Taiwan"
     ],
-    "zh": "花白色、花瓣細長，香氣濃郁，常被串成花串販售。",
-    "en": "Slender white flowers with a strong sweet scent, often sold strung as garlands."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -36165,13 +36165,13 @@
     112
    ],
    "dbh": 35.7,
-   "density": 0.496,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.487,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 328,
-   "carbon": 191.1,
-   "co2": 700.7,
-   "comparison": 305.7,
+   "agb": 322.2,
+   "carbon": 187.8,
+   "co2": 688.6,
+   "comparison": 300.1,
    "lat": 24.96767615083299,
    "lon": 121.2667145922651,
    "accuracy": 3,
