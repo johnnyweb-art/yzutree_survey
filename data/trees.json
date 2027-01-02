@@ -1816,18 +1816,18 @@
   },
   "G7-2529-3": {
    "id": "G7-2529-3",
-   "species": "苦楝",
-   "english": "Chinaberry",
-   "scientific": "Melia azedarach",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "楝科 Meliaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "春季開淡紫色小花，帶有香氣；葉為二至三回羽狀複葉，果實熟時黃色、冬季掛滿枝頭。",
-    "en": "Fragrant lilac flowers in spring; finely divided leaves; yellow berries hang on into winter."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -1841,13 +1841,13 @@
     138
    ],
    "dbh": 43.9,
-   "density": 0.438,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 811.6,
-   "carbon": 473,
-   "co2": 1734.3,
-   "comparison": 773.4,
+   "agb": 900.1,
+   "carbon": 524.6,
+   "co2": 1923.5,
+   "comparison": 859.9,
    "lat": 24.967837639705643,
    "lon": 121.26659886226119,
    "accuracy": 2,
@@ -8678,18 +8678,18 @@
   },
   "G7-2342-16": {
    "id": "G7-2342-16",
-   "species": "榕樹",
-   "english": "Chinese Banyan",
-   "scientific": "Ficus microcarpa",
+   "species": "茄苳",
+   "english": "Bishop Wood",
+   "scientific": "Bischofia javanica",
    "type": "闊葉",
    "about": {
-    "family": "桑科 Moraceae",
+    "family": "葉下珠科 Phyllanthaceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
-    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
+    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
+    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
    },
    "zone": "G7",
    "zoneName": "元智七館",
@@ -8703,13 +8703,13 @@
     124
    ],
    "dbh": 39.5,
-   "density": 0.41,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.602,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 338.6,
-   "carbon": 197.4,
-   "co2": 723.8,
-   "comparison": 315.8,
+   "agb": 492.7,
+   "carbon": 287.1,
+   "co2": 1052.7,
+   "comparison": 463.7,
    "lat": 24.96787613181513,
    "lon": 121.2664093029691,
    "accuracy": 6,
