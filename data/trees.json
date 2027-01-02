@@ -9870,18 +9870,18 @@
   },
   "G1-2306-4": {
    "id": "G1-2306-4",
-   "species": "茄苳",
-   "english": "Bishop Wood",
-   "scientific": "Bischofia javanica",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "葉下珠科 Phyllanthaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
-    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "G1",
    "zoneName": "元智一館",
@@ -9895,13 +9895,13 @@
     205
    ],
    "dbh": 65.3,
-   "density": 0.602,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 2089.8,
-   "carbon": 1218,
-   "co2": 4466,
-   "comparison": 2038.3,
+   "agb": 1699.2,
+   "carbon": 990.3,
+   "co2": 3631.1,
+   "comparison": 1648.9,
    "lat": 24.97087738945033,
    "lon": 121.2671740819809,
    "accuracy": 3,
