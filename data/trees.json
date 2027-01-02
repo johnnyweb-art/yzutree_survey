@@ -22814,18 +22814,18 @@
   },
   "WQ-2542-3": {
    "id": "WQ-2542-3",
-   "species": "白玉蘭",
-   "english": "White Champaca",
-   "scientific": "Magnolia × alba",
+   "species": "茄苳",
+   "english": "Bishop Wood",
+   "scientific": "Bischofia javanica",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "葉下珠科 Phyllanthaceae",
     "origin": [
-     "栽培雜交種",
-     "Cultivated hybrid"
+     "臺灣原生",
+     "Native to Taiwan"
     ],
-    "zh": "花白色、花瓣細長，香氣濃郁，常被串成花串販售。",
-    "en": "Slender white flowers with a strong sweet scent, often sold strung as garlands."
+    "zh": "三出複葉，老樹樹幹常有瘤狀突起；長壽樹種，許多廟宇旁的神木都是茄苳。",
+    "en": "Leaves in threes; old trunks become knobbly; long-lived, often found as sacred trees beside temples."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -22840,13 +22840,13 @@
     60
    ],
    "dbh": 23,
-   "density": 0.496,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.602,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 113.3,
-   "carbon": 66,
-   "co2": 242,
-   "comparison": 102.8,
+   "agb": 136.8,
+   "carbon": 79.7,
+   "co2": 292.2,
+   "comparison": 124.8,
    "lat": 24.96744541463734,
    "lon": 121.2668199058952,
    "accuracy": 3,
@@ -22897,18 +22897,18 @@
   },
   "WQ-2542-6": {
    "id": "WQ-2542-6",
-   "species": "白玉蘭",
-   "english": "White Champaca",
-   "scientific": "Magnolia × alba",
+   "species": "小葉欖仁",
+   "english": "Madagascar Almond",
+   "scientific": "Terminalia mantaly",
    "type": "闊葉",
    "about": {
-    "family": "木蘭科 Magnoliaceae",
+    "family": "使君子科 Combretaceae",
     "origin": [
-     "栽培雜交種",
-     "Cultivated hybrid"
+     "外來（原產馬達加斯加）",
+     "Introduced, native to Madagascar"
     ],
-    "zh": "花白色、花瓣細長，香氣濃郁，常被串成花串販售。",
-    "en": "Slender white flowers with a strong sweet scent, often sold strung as garlands."
+    "zh": "側枝輪生、一層層水平展開，樹形像寶塔；冬季短暫落葉。",
+    "en": "Branches spread horizontally in neat tiers, giving a pagoda shape; briefly leafless in winter."
    },
    "zone": "WQ",
    "zoneName": "網球場",
@@ -22923,13 +22923,13 @@
     81
    ],
    "dbh": 35.6,
-   "density": 0.496,
-   "densitySource": "文獻密度（屬階層）",
+   "density": 0.569,
+   "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 346.3,
-   "carbon": 201.8,
-   "co2": 739.9,
-   "comparison": 323.2,
+   "agb": 396,
+   "carbon": 230.8,
+   "co2": 846.3,
+   "comparison": 370.7,
    "lat": 24.96748045239259,
    "lon": 121.2667344982377,
    "accuracy": 3,
