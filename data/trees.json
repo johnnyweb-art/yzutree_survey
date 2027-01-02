@@ -31740,18 +31740,18 @@
   },
   "G5-2331-4": {
    "id": "G5-2331-4",
-   "species": "掌葉蘋婆",
-   "english": "Wild Almond",
-   "scientific": "Sterculia foetida",
+   "species": "榕樹",
+   "english": "Chinese Banyan",
+   "scientific": "Ficus microcarpa",
    "type": "闊葉",
    "about": {
-    "family": "錦葵科 Malvaceae",
+    "family": "桑科 Moraceae",
     "origin": [
-     "外來（原產熱帶亞洲、非洲、澳洲）",
-     "Introduced, native to the Old World tropics"
+     "臺灣原生",
+     "Native to Taiwan"
     ],
-    "zh": "掌狀複葉輪生於枝端；花有特殊氣味，果實為鮮紅色的木質蓇葖果。",
-    "en": "Palmately compound leaves at branch tips; strong-smelling flowers; bright red woody fruit pods."
+    "zh": "常綠大喬木，枝幹長出許多氣生根，落地後成為支柱根；榕果全年可見，是最常見的庇蔭樹。",
+    "en": "Evergreen shade tree with hanging aerial roots that become prop roots; figs appear year-round."
    },
    "zone": "G5",
    "zoneName": "元智五、六館",
@@ -31765,13 +31765,13 @@
     114.3
    ],
    "dbh": 36.4,
-   "density": 0.448,
-   "densitySource": "文獻密度（種階層）",
+   "density": 0.41,
+   "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 396.9,
-   "carbon": 231.3,
-   "co2": 848.1,
-   "comparison": 371.6,
+   "agb": 364,
+   "carbon": 212.2,
+   "co2": 778.1,
+   "comparison": 340.1,
    "lat": 24.97088941602153,
    "lon": 121.2684659751018,
    "accuracy": 7,
