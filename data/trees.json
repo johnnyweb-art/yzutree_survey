@@ -4446,18 +4446,18 @@
   },
   "BQ-2511-3": {
    "id": "BQ-2511-3",
-   "species": "青剛櫟",
-   "english": "Ring-cupped Oak",
-   "scientific": "Quercus glauca",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "殼斗科 Fagaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "葉背灰白、上半部有鋸齒；橡實的殼斗有一圈圈環紋，是松鼠與鳥類的食物。",
-    "en": "Leaves grey underneath and toothed near the tip; acorns sit in ringed cups and feed squirrels and birds."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -4471,13 +4471,13 @@
     41
    ],
    "dbh": 13.1,
-   "density": 0.733,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 27.7,
-   "carbon": 16.1,
-   "co2": 59,
-   "comparison": 24.3,
+   "agb": 18.6,
+   "carbon": 10.9,
+   "co2": 40,
+   "comparison": 16.2,
    "lat": 24.96777276556743,
    "lon": 121.2681454606501,
    "accuracy": 3,
@@ -4487,18 +4487,18 @@
   },
   "BQ-2511-5": {
    "id": "BQ-2511-5",
-   "species": "青剛櫟",
-   "english": "Ring-cupped Oak",
-   "scientific": "Quercus glauca",
+   "species": "樟樹",
+   "english": "Camphor Tree",
+   "scientific": "Camphora officinarum",
    "type": "闊葉",
    "about": {
-    "family": "殼斗科 Fagaceae",
+    "family": "樟科 Lauraceae",
     "origin": [
      "臺灣原生",
      "Native to Taiwan"
     ],
-    "zh": "葉背灰白、上半部有鋸齒；橡實的殼斗有一圈圈環紋，是松鼠與鳥類的食物。",
-    "en": "Leaves grey underneath and toothed near the tip; acorns sit in ringed cups and feed squirrels and birds."
+    "zh": "全株有樟腦香氣，葉具三出脈、脈腋有小腺點；早年樟腦是臺灣重要的外銷產品。",
+    "en": "Whole tree smells of camphor; leaves have three main veins with tiny glands; camphor was once a major Taiwanese export."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -4514,13 +4514,13 @@
     32
    ],
    "dbh": 20.9,
-   "density": 0.733,
+   "density": 0.487,
    "densitySource": "文獻密度（種階層）",
    "excluded": false,
-   "agb": 61.9,
-   "carbon": 36.1,
-   "co2": 132.4,
-   "comparison": 55.4,
+   "agb": 41.6,
+   "carbon": 24.3,
+   "co2": 89.1,
+   "comparison": 36.8,
    "lat": 24.96783401209772,
    "lon": 121.2681279092775,
    "accuracy": 2,
@@ -4530,18 +4530,18 @@
   },
   "BQ-2511-6": {
    "id": "BQ-2511-6",
-   "species": "雀榕",
-   "english": "Superb Fig",
-   "scientific": "Ficus superba var. japonica",
+   "species": "豔紫荊",
+   "english": "Hong Kong Orchid Tree",
+   "scientific": "Bauhinia × blakeana",
    "type": "闊葉",
    "about": {
-    "family": "桑科 Moraceae",
+    "family": "豆科 Fabaceae",
     "origin": [
-     "臺灣原生",
-     "Native to Taiwan"
+     "雜交種（最早發現於香港）",
+     "Hybrid, first found in Hong Kong"
     ],
-    "zh": "一年可換葉數次，新芽包在紅色托葉裡、萌發時十分醒目；榕果直接長在枝幹上，鳥類喜食。",
-    "en": "Sheds and renews its leaves several times a year from striking red bud sheaths; figs grow on the branches and feed many birds."
+    "zh": "花大、紫紅色，花期長；通常不結果，是香港的區花。",
+    "en": "Large magenta flowers over a long season; usually sets no fruit; the floral emblem of Hong Kong."
    },
    "zone": "BQ",
    "zoneName": "棒球場",
@@ -4555,13 +4555,13 @@
     70.5
    ],
    "dbh": 22.4,
-   "density": 0.41,
+   "density": 0.809,
    "densitySource": "文獻密度（屬階層）",
    "excluded": false,
-   "agb": 56.3,
-   "carbon": 32.8,
-   "co2": 120.3,
-   "comparison": 50.3,
+   "agb": 109.3,
+   "carbon": 63.7,
+   "co2": 233.6,
+   "comparison": 99.2,
    "lat": 24.96785629322335,
    "lon": 121.2681832147886,
    "accuracy": 3,
